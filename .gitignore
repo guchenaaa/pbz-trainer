@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+settings.json
+positions.json
+backups/
+analysis/
+loader/
+build/
+build_onedir/
+dist/
+release/
+*.spec
+tools/github_sync.json
+tools/github_sync_state.json
+tools/github_sync.log
