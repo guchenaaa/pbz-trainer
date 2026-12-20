@@ -27,11 +27,20 @@ jobs:
       - name: Zip portable build
         run: |
           Compress-Archive -Path "release\影之刃零修改器" -DestinationPath release\PBZTrainer-win64.zip -Force
+      - name: Archive source
+        run: |
+          git archive --format=zip -o release/PBZTrainer-source.zip HEAD
+      - name: Move latest tag
+        run: |
+          git tag -f latest ${{ github.sha }}
+          git push origin refs/tags/latest --force
       - name: Publish latest release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: latest
           name: Latest Build
           body: Automatic build from the latest source.
-          files: release/PBZTrainer-win64.zip
+          files: |
+            release/PBZTrainer-win64.zip
+            release/PBZTrainer-source.zip
           make_latest: true
