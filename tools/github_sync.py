@@ -3,6 +3,7 @@
 """把本地修改通过 GitHub REST API 提交到指定仓库，不依赖 git 命令。"""
 import argparse
 import base64
+import contextlib
 import hashlib
 import json
 import os
@@ -258,9 +259,18 @@ def main():
     parser.add_argument("--message", default="")
     parser.add_argument("--auto", action="store_true", help="quiet no-token exit for scheduled task")
     args = parser.parse_args()
-    files = collect_files()
     if args.dry_run:
-        return dry_run(files)
+        return dry_run(collect_files())
+    if args.auto:
+        with open(TOOLS_DIR / "github_sync.log", "a", encoding="utf-8") as logf:
+            with contextlib.redirect_stdout(logf), contextlib.redirect_stderr(logf):
+                logf.write("\n[" + time.strftime("%Y-%m-%d %H:%M:%S") + "]\n")
+                return run_sync(args)
+    return run_sync(args)
+
+
+def run_sync(args):
+    files = collect_files()
     cfg = load_config()
     token = get_token(cfg)
     if not token:
