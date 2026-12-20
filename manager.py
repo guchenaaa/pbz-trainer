@@ -34,13 +34,13 @@ DATA_DIR = os.path.join(BUNDLE_DIR, "data")
 SETTINGS_PATH = os.path.join(APP_DIR, "settings.json")
 POSITIONS_PATH = os.path.join(APP_DIR, "positions.json")
 
-BG = "#eef1f6"
+BG = "#eef3fb"
 CARD = "#ffffff"
-SIDEBAR = "#f7f9fc"
-BORDER = "#dfe5ee"
-ACCENT = "#2f7df6"
-TEXT = "#1f2733"
-MUTED = "#7a8595"
+SIDEBAR = "#f8faff"
+BORDER = "#e1e8f3"
+ACCENT = "#3d7cf6"
+TEXT = "#263247"
+MUTED = "#8793a8"
 FONT = "Microsoft YaHei UI"
 
 FOV_LOOP_CODE = r'''
@@ -219,6 +219,15 @@ NAV_ITEMS = [
     ("button", "探测 / 高级", "probe", {"keyword": ""}),
     ("button", "设置", "settings", {}),
 ]
+
+NAV_ICONS = {
+    "角色属性": "◆", "金币资源": "●", "成就管理": "★", "任务管理": "≡",
+    "状态管理": "✦", "生物召唤": "◈", "首领挑战": "♛", "武器": "⚔",
+    "防具": "◇", "道具": "○", "物品图鉴": "▣", "装备强化": "⚒",
+    "记忆之花": "✿", "外观解锁": "❖", "角色信息": "☺", "技能 / 能力": "✧",
+    "常用": "⚙", "透视": "◎", "世界传送": "➤", "存档备份": "▤",
+    "探测 / 高级": "⌕", "设置": "⚙",
+}
 
 
 # ---------------- 基础工具 ----------------
@@ -497,10 +506,11 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         self.item_current = []
 
         root.title("影之刃零修改器")
-        root.geometry("1180x780")
-        root.minsize(980, 640)
+        root.geometry("1240x820")
+        root.minsize(1040, 680)
         root.configure(bg=BG)
 
+        self._setup_style()
         self._make_vars()
         self._build_layout()
         self._build_pages()
@@ -587,40 +597,63 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         return ent
 
     # ---------- 布局 ----------
+    def _setup_style(self):
+        style = ttk.Style(self.root)
+        try:
+            style.theme_use("clam")
+        except tk.TclError:
+            pass
+        style.configure("TCombobox", fieldbackground=CARD, background=CARD, foreground=TEXT,
+                        bordercolor=BORDER, lightcolor=BORDER, darkcolor=BORDER,
+                        arrowcolor=ACCENT, padding=4)
+        style.map("TCombobox", fieldbackground=[("readonly", CARD), ("disabled", BG)],
+                  foreground=[("readonly", TEXT), ("disabled", MUTED)],
+                  selectbackground=[("readonly", CARD)], selectforeground=[("readonly", TEXT)])
+        style.configure("TNotebook", background=BG, borderwidth=0)
+        style.configure("TNotebook.Tab", background="#e7eefb", foreground=MUTED,
+                        padding=(14, 7), borderwidth=0)
+        style.map("TNotebook.Tab", background=[("selected", CARD)],
+                  foreground=[("selected", ACCENT)])
+        style.configure("Vertical.TScrollbar", background="#dbe5f4", troughcolor=BG,
+                        bordercolor=BG, arrowcolor=MUTED, darkcolor="#dbe5f4", lightcolor="#dbe5f4")
+
     def _build_layout(self):
         self.root.grid_rowconfigure(0, weight=1)
+        self.root.grid_rowconfigure(1, weight=0)
         self.root.grid_columnconfigure(1, weight=1)
         self._build_sidebar()
         main = tk.Frame(self.root, bg=BG)
         main.grid(row=0, column=1, sticky="nsew")
-        header = tk.Frame(main, bg=CARD, height=56)
+        header = tk.Frame(main, bg=BG, height=64)
         header.pack(fill="x")
         header.pack_propagate(False)
-        tk.Label(header, text="影之刃零修改器", bg=CARD, fg=ACCENT, font=(FONT, 14, "bold")).pack(side="left", padx=18)
-        self.page_title = tk.Label(header, text="", bg=CARD, fg=TEXT, font=(FONT, 11))
-        self.page_title.pack(side="left", padx=10)
-        tk.Label(header, text=self.version_warn, bg=CARD, fg="#c0392b", font=(FONT, 9)).pack(side="right", padx=14)
-
+        self.page_title = tk.Label(header, text="", bg=BG, fg=TEXT, font=(FONT, 16, "bold"))
+        self.page_title.pack(side="left", padx=20)
+        tk.Label(header, text="版本 2.4", bg="#e8f1ff", fg=ACCENT,
+                 font=(FONT, 9, "bold"), padx=10, pady=3).pack(side="right", padx=20)
+        tk.Label(header, textvariable=self.version_warn, bg=BG, fg="#c0392b",
+                 font=(FONT, 9)).pack(side="right", padx=4)
         self.content = tk.Frame(main, bg=BG)
         self.content.pack(fill="both", expand=True)
         self.content.grid_rowconfigure(0, weight=1)
         self.content.grid_columnconfigure(0, weight=1)
-
-        status = tk.Frame(self.root, bg="#e3e9f2", height=28)
+        status = tk.Frame(self.root, bg=SIDEBAR, height=30,
+                          highlightbackground=BORDER, highlightthickness=1)
         status.grid(row=1, column=0, columnspan=2, sticky="ew")
         status.pack_propagate(False)
-        tk.Label(status, textvariable=self.status_var, bg="#e3e9f2", fg=TEXT, font=(FONT, 9)).pack(side="left", padx=12)
+        tk.Label(status, textvariable=self.status_var, bg=SIDEBAR, fg=MUTED,
+                 font=(FONT, 9)).pack(side="left", padx=16)
 
     def _build_sidebar(self):
-        side = tk.Frame(self.root, bg=SIDEBAR)
+        side = tk.Frame(self.root, bg=SIDEBAR, highlightbackground=BORDER, highlightthickness=1)
         side.grid(row=0, column=0, sticky="ns")
-        canvas = tk.Canvas(side, width=190, bg=SIDEBAR, highlightthickness=0)
+        canvas = tk.Canvas(side, width=198, bg=SIDEBAR, highlightthickness=0, bd=0)
         scroll = ttk.Scrollbar(side, orient="vertical", command=canvas.yview)
         canvas.configure(yscrollcommand=scroll.set)
         canvas.pack(side="left", fill="y")
         scroll.pack(side="right", fill="y")
         inner = tk.Frame(canvas, bg=SIDEBAR)
-        canvas.create_window((0, 0), window=inner, anchor="nw", width=190)
+        canvas.create_window((0, 0), window=inner, anchor="nw", width=198)
         inner.bind("<Configure>", lambda e: canvas.configure(scrollregion=canvas.bbox("all")))
 
         def on_wheel(event):
@@ -629,23 +662,43 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         inner.bind("<MouseWheel>", on_wheel)
 
         brand = tk.Frame(inner, bg=SIDEBAR)
-        brand.pack(fill="x", padx=8, pady=(8, 4))
-        tk.Label(brand, text="影之刃零", bg=SIDEBAR, fg=ACCENT, font=(FONT, 13, "bold")).pack(anchor="w")
-        tk.Label(brand, text="修改器 版本 2.4", bg=SIDEBAR, fg=MUTED, font=(FONT, 8)).pack(anchor="w")
+        brand.pack(fill="x", padx=10, pady=(12, 6))
+        try:
+            image = tk.PhotoImage(file=os.path.join(BUNDLE_DIR, "assets", "app.png")).subsample(4)
+            self._brand_image = image
+            tk.Label(brand, image=image, bg=SIDEBAR).pack(side="left")
+        except Exception:
+            self._brand_image = None
+        brand_text = tk.Frame(brand, bg=SIDEBAR)
+        brand_text.pack(side="left", padx=10)
+        tk.Label(brand_text, text="影之刃零", bg=SIDEBAR, fg=TEXT, font=(FONT, 11, "bold")).pack(anchor="w")
+        tk.Label(brand_text, text="修改器 · 版本 2.4", bg=SIDEBAR, fg=ACCENT, font=(FONT, 8)).pack(anchor="w", pady=(2, 0))
+        tk.Frame(inner, bg=BORDER, height=1).pack(fill="x", padx=12, pady=(4, 2))
 
         for item in NAV_ITEMS:
             if item[0] == "section":
-                tk.Label(inner, text=item[1], bg=SIDEBAR, fg=MUTED, font=(FONT, 8), anchor="w").pack(fill="x", padx=12, pady=(6, 1))
+                tk.Label(inner, text=item[1], bg=SIDEBAR, fg=MUTED, font=(FONT, 8),
+                         anchor="w").pack(fill="x", padx=14, pady=(10, 3))
                 continue
             _, label, page, kwargs = item
-            btn = tk.Button(inner, text=label, anchor="w", relief="flat", bd=0, bg=SIDEBAR, fg=TEXT,
-                            activebackground="#e7eefb", activeforeground=ACCENT,
-                            font=(FONT, 10), padx=14, pady=3,
+            glyph = NAV_ICONS.get(label, "•")
+            btn = tk.Button(inner, text="%s   %s" % (glyph, label), anchor="w", relief="flat", bd=0,
+                            bg=SIDEBAR, fg=TEXT, activebackground="#e8f1ff", activeforeground=ACCENT,
+                            font=(FONT, 10), padx=10, pady=6, cursor="hand2", highlightthickness=0,
                             command=lambda p=page, k=kwargs: self.show_page(p, **k))
-            btn.pack(fill="x", padx=4, pady=0)
+            btn.pack(fill="x", padx=8, pady=1)
             btn.bind("<MouseWheel>", on_wheel)
             self._nav_buttons = getattr(self, "_nav_buttons", {})
             self._nav_buttons[(page, tuple(sorted(kwargs.items())))] = btn
+        tk.Frame(inner, bg=BORDER, height=1).pack(fill="x", padx=12, pady=(10, 4))
+        tk.Label(inner, text="影之刃零修改器", bg=SIDEBAR, fg=MUTED, font=(FONT, 8)).pack(anchor="w", padx=14, pady=(0, 10))
+
+    def _set_active_nav(self, key):
+        for k, btn in getattr(self, "_nav_buttons", {}).items():
+            if k == key:
+                btn.config(bg="#e8f1ff", fg=ACCENT, font=(FONT, 10, "bold"))
+            else:
+                btn.config(bg=SIDEBAR, fg=TEXT, font=(FONT, 10))
 
     def show_page(self, name, **kwargs):
         page = self.pages.get(name)
@@ -653,8 +706,9 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
             return
         for p in self.pages.values():
             p.grid_remove()
-        page.grid(row=0, column=0, sticky="nsew", padx=14, pady=12)
+        page.grid(row=0, column=0, sticky="nsew", padx=20, pady=(2, 14))
         self.current_page = name
+        self._set_active_nav((name, tuple(sorted(kwargs.items()))))
         titles = {
             "attr": "角色属性", "money": "金币资源", "item": "物品", "common": "常用",
             "teleport": "世界传送", "probe": "探测 / 高级", "settings": "设置",
