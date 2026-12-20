@@ -816,7 +816,7 @@ return {
         names = {0: "普通形态", 1: "过场形态"}
         hun = val.get("hun_type")
         hun_text = names.get(hun) or ("未知（%s）" % val.get("hun_raw"))
-        self.character_info_var.set("CharacterId：%s\nCurrentHunType：%s" % (
+        self.character_info_var.set("角色标识：%s\n当前形态：%s" % (
             val.get("character_id") or "?", hun_text))
 
     def _character_set_hun(self, hun_type):

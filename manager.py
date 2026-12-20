@@ -1465,7 +1465,7 @@ return { ok = true }
         self.actor_listbox.delete(0, tk.END)
         for a in out[:1500]:
             name = a.get("desc") or a.get("class") or "?"
-            self.actor_listbox.insert(tk.END, "%s  [%s]  %sm" % (name, a.get("class") or "?", fmt_num(a.get("distance"))))
+            self.actor_listbox.insert(tk.END, "%s  [%s]  %s米" % (name, a.get("class") or "?", fmt_num(a.get("distance"))))
         self.teleport_info_var.set("%d 个对象 / 世界 %s" % (len(out), data.get("world") or "?"))
 
     # ---------- 探测 ----------

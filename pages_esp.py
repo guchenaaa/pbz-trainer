@@ -549,7 +549,7 @@ class EspMixin:
                     frac = max(0.0, min(1.0, float(hp) / float(hp_max)))
                     canvas.create_rectangle(sx - bar_w / 2, y, sx - bar_w / 2 + bar_w * frac, y + 4,
                                             fill=color, outline=color)
-                text = "%s  %.0fm" % (display_name, dist / 100.0)
+                text = "%s  %.0f米" % (display_name, dist / 100.0)
                 canvas.create_text(sx, sy - box_h / 2 - 16, text=text, fill=label_color,
                                    font=(FONT, 8), anchor="s")
             else:
@@ -558,7 +558,7 @@ class EspMixin:
                 label = desc if desc else short
                 if len(label) > 28:
                     label = label[:27] + "…"
-                text = "%s  %.0fm" % (label, dist / 100.0)
+                text = "%s  %.0f米" % (label, dist / 100.0)
                 canvas.create_text(sx, sy - 10, text=text, fill=label_color, font=(FONT, 8), anchor="s")
             drawn += 1
             counts[cat] += 1

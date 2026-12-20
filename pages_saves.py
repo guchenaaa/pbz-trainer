@@ -45,10 +45,10 @@ class SavesMixin:
     @staticmethod
     def _saves_format_size(size):
         if size >= 1024 * 1024:
-            return "%.2f MB" % (size / 1048576.0)
+            return "%.2f 兆字节" % (size / 1048576.0)
         if size >= 1024:
-            return "%.1f KB" % (size / 1024.0)
-        return "%d B" % size
+            return "%.1f 千字节" % (size / 1024.0)
+        return "%d 字节" % size
 
     @staticmethod
     def _saves_game_running():
@@ -107,7 +107,7 @@ class SavesMixin:
                   bg="#fff1e6", fg=TEXT, relief="flat", padx=12, pady=4).pack(anchor="w", padx=12, pady=(0, 10))
         tk.Label(right, textvariable=self.save_status_var, bg=CARD, fg=MUTED, font=(FONT, 8),
                  wraplength=330, justify="left").pack(anchor="w", padx=12, pady=(2, 0))
-        tk.Label(right, text="备份包含整个 SaveGames 目录。任务完成/分支完成/重置前会自动创建 pre-quest-* 快照，可用“还原最近任务快照”回退。还原前必须完全退出游戏；还原会自动先把当前存档备份为 pre-restore-时间戳，再覆盖存档目录。游戏运行中禁止还原。",
+        tk.Label(right, text="备份包含整个存档目录。任务完成、分支完成、重置前会自动创建任务快照，可用“还原最近任务快照”回退。还原前必须完全退出游戏；还原会自动先把当前存档备份为还原前安全备份，再覆盖存档目录。游戏运行中禁止还原。",
                  bg=CARD, fg=MUTED, font=(FONT, 8), wraplength=330, justify="left").pack(anchor="w", padx=12, pady=(8, 0))
         self._saves_refresh()
         return f
@@ -191,7 +191,7 @@ class SavesMixin:
         candidates = [i for i, b in enumerate(self.save_backups)
                       if b["name"].startswith("pre-quest-") and os.path.isdir(b["path"])]
         if not candidates:
-            messagebox.showinfo("提示", "没有找到任务操作快照（pre-quest-*）。")
+            messagebox.showinfo("提示", "没有找到任务操作快照。")
             return
         idx = max(candidates, key=lambda i: os.path.getmtime(self.save_backups[i]["path"]))
         self.save_backup_listbox.selection_clear(0, tk.END)
@@ -208,7 +208,7 @@ class SavesMixin:
             messagebox.showinfo("提示", "先选择一份备份")
             return
         if self._saves_game_running():
-            messagebox.showwarning("先退出游戏", "还原存档前必须完全退出 Phantom Blade Zero（PBZ.exe）。")
+            messagebox.showwarning("先退出游戏", "还原存档前必须完全退出影之刃零游戏。")
             return
         b = self.save_backups[sel[0]]
         save_root, base = self._saves_paths()
@@ -219,7 +219,7 @@ class SavesMixin:
             return
         if not messagebox.askyesno(
                 "确认还原存档",
-                "将用以下备份覆盖当前存档：\n%s\n\n当前 SaveGames 会先自动备份为 pre-restore-...。\n继续？" % b["name"]):
+                "将用以下备份覆盖当前存档：\n%s\n\n当前存档会先自动创建还原前安全备份。\n继续？" % b["name"]):
             return
         safety = self._saves_create_backup("pre-restore")
         if not safety:
@@ -291,7 +291,7 @@ class SavesMixin:
                 reverse=True)
             for name in names[10:]:
                 shutil.rmtree(os.path.join(base, name), ignore_errors=True)
-            self.save_status_var.set("启动自动备份：%s（仅自动保留最近 10 份 auto 备份）" % os.path.basename(dest))
+            self.save_status_var.set("启动自动备份：%s（仅自动保留最近 10 份自动备份）" % os.path.basename(dest))
             if hasattr(self, "save_backup_listbox"):
                 self._saves_refresh()
         except OSError:

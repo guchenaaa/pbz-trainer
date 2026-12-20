@@ -159,7 +159,7 @@ return out
         for it in self.weapon_filtered:
             kind = self._weapon_kind_label(it.get("kind"))
             suffix = "  [已铸魂]" if it.get("kind") in ("main", "shaqi") and it.get("snapped") else ""
-            self.weapon_listbox.insert(tk.END, "[%s] %s  Lv.%s / %s%s" % (
+            self.weapon_listbox.insert(tk.END, "[%s] %s  等级%s / %s%s" % (
                 kind, self._weapon_display_name(it), it.get("level", 0), it.get("max", 0), suffix))
         self.weapon_count_var.set("%d 件装备" % len(self.weapon_filtered))
         self.weapon_status_var.set("已读取 %d 件装备" % len(self.weapon_filtered))
