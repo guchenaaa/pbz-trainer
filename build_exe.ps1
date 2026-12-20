@@ -29,7 +29,7 @@ Copy-Item -LiteralPath (Join-Path $root "manager.py") -Destination $out
 Get-ChildItem -LiteralPath $root -Filter "pages_*.py" -File | Copy-Item -Destination $out
 Copy-Item -LiteralPath (Join-Path $root "settings.example.json") -Destination $out
 New-Item -ItemType Directory -Path (Join-Path $out "data"), (Join-Path $out "assets") -Force | Out-Null
-Copy-Item -LiteralPath (Join-Path $root "data\*") -Destination (Join-Path $out "data") -Recurse -Force
+Copy-Item -Path (Join-Path $root "data\*") -Destination (Join-Path $out "data") -Recurse -Force
 Copy-Item -LiteralPath (Join-Path $root "assets\app.ico"), (Join-Path $root "assets\app.png") -Destination (Join-Path $out "assets") -Force
 
 $pyCommand = Get-Command $Python -ErrorAction Stop
