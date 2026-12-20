@@ -446,6 +446,8 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         self.inventory_request = safe_int(prev.get("inventoryRequest"), 0)
         self.discover_request = safe_int(prev.get("discoverRequest"), 0)
         self.actor_request = safe_int(prev.get("actorRequest"), 0)
+        self.inventory_request_ts = 0.0
+        self.actor_request_ts = 0.0
         self.telemetry = {}
         self.autoexec_sent = 0
         self.autocombo_sent = 0
@@ -667,9 +669,8 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         if name == "item":
             self.item_filter_var.set(kwargs.get("filter", "全部"))
             self.page_title.config(text="物品 / " + self.item_filter_var.get())
-            if self.inventory is None and not os.path.exists(os.path.join(self.runtime, "inventory.json")):
-                self.inventory_request += 1
-                self.write_config()
+            self._request_inventory()
+            self.load_inventory(force=True)
             self.refresh_item_list()
         elif name == "probe":
             kw = kwargs.get("keyword", "")
@@ -710,6 +711,11 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         elif name == "saves":
             self.page_title.config(text=titles[name])
             self.saves_reload()
+        elif name == "teleport":
+            self.page_title.config(text=titles[name])
+            self.load_actors(force=True)
+            if not ((self.actors or {}).get("actors")):
+                self._scan_actors()
         else:
             self.page_title.config(text=titles.get(name, ""))
 
@@ -1159,6 +1165,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
 
     def _request_inventory(self):
         self.inventory_request += 1
+        self.inventory_request_ts = time.time()
         self.write_config()
 
     def _fill_materials(self):
@@ -1430,6 +1437,7 @@ return { ok = true }
 
     def _scan_actors(self):
         self.actor_request += 1
+        self.actor_request_ts = time.time()
         self.write_config()
         self.teleport_info_var.set("已请求扫描，稍等...")
         self.root.after(1200, lambda: self.load_actors(force=True))
@@ -1642,7 +1650,21 @@ return { ok = true }
         self._update_battle_auto_status()
         self.load_inventory(force=False)
         self.load_actors(force=False)
+        self._ensure_page_data()
         self.root.after(250, self.refresh)
+
+    def _ensure_page_data(self):
+        now = time.time()
+        if self.current_page == "item":
+            inv = self.inventory or {}
+            if not inv.get("items") and now - getattr(self, "inventory_request_ts", 0.0) > 3.0:
+                self._request_inventory()
+        elif self.current_page == "teleport":
+            data = self.actors or {}
+            if not data.get("actors") and now - getattr(self, "actor_request_ts", 0.0) > 3.0:
+                self.actor_request += 1
+                self.actor_request_ts = now
+                self.write_config()
 
     def _autoexecute_tick(self):
         try:

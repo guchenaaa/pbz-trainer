@@ -221,7 +221,7 @@ class SkillsMixin:
         prefix = r'''
 local UEHelpers = require("UEHelpers")
 local pc = UEHelpers.GetPlayerController()
-local pawn = pc and PBZ.safe(function() return pc.角色实体 end) or nil
+local pawn = pc and PBZ.safe(function() return pc.Pawn end) or nil
 if not pawn then return { ok = false, error = "未进入存档" } end
 local asc = nil
 for _, c in ipairs(FindAllOf("PBZAbilitySystemComponent") or {}) do

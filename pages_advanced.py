@@ -377,7 +377,7 @@ for _, q in ipairs(asList(PBZ.safe(function() return comp:GetQuests() end))) do
       if br and PBZ.isValid(br) then
         branch_items[#branch_items + 1] = {
           index = bi,
-          id = PBZ.safe(function() return br.编号:ToString() end) or "",
+          id = PBZ.safe(function() return br.ID:ToString() end) or "",
           desc_key = PBZ.safe(function() return br.FlowLocDesc.Key:ToString() end) or "",
           target_key = PBZ.safe(function() return br.FlowLocTarget.Key:ToString() end) or "",
           state = PBZ.safe(function() return br:GetBranchState() end),
@@ -535,7 +535,7 @@ if idx < 1 or idx > n then return { error = "分支索引无效，请刷新" } e
 local raw = arr[idx]
 local br = PBZ.safe(function() return raw:get() end) or raw
 if not br or not PBZ.isValid(br) then return { error = "分支对象无效" } end
-local ids = { br.编号 }
+local ids = { br.ID }
 local ok, err = pcall(function() comp:FinishQuestBranch(q:GetClass(), ids, true) end)
 return { ok = ok, err = err and tostring(err) or nil }
 ''' % (int(q.get("handle") or 0), int(b.get("index") or 0))
@@ -575,7 +575,7 @@ for i = 1, n do
   local br = PBZ.safe(function() return raw:get() end) or raw
   if br and PBZ.isValid(br) then
     local st = PBZ.safe(function() return br:GetBranchState() end)
-    if st ~= 2 then ids[#ids + 1] = br.编号 end
+    if st ~= 2 then ids[#ids + 1] = br.ID end
   end
 end
 if #ids == 0 then return { error = "没有未完成分支" } end
@@ -794,8 +794,8 @@ for _, c in ipairs(comps) do
 end
 if not comp then comp = comps[1] end
 if not comp then return { error = "未找到外观组件" } end
-local cid = PBZ.safe(function() return comp.角色标识 end)
-local hun = PBZ.safe(function() return comp.当前形态 end)
+local cid = PBZ.safe(function() return comp.CharacterId end)
+local hun = PBZ.safe(function() return comp.CurrentHunType end)
 return {
   character_id = PBZ.safe(function() return cid:ToString() end) or tostring(cid),
   hun_type = type(hun) == "number" and hun or -1,
@@ -832,10 +832,10 @@ for _, c in ipairs(comps) do
 end
 if not comp then comp = comps[1] end
 if not comp then return { error = "未找到外观组件" } end
-local before = PBZ.safe(function() return comp.当前形态 end)
-local ok, err = pcall(function() comp:设置形态(%d) end)
+local before = PBZ.safe(function() return comp.CurrentHunType end)
+local ok, err = pcall(function() comp:SetHunType(%d) end)
 if not ok then return { error = tostring(err) } end
-local after = PBZ.safe(function() return comp.当前形态 end)
+local after = PBZ.safe(function() return comp.CurrentHunType end)
 return { ok = true, before = before, after = after }
 ''' % int(hun_type)
         self._rpc_enqueue_eval(code, self._character_hun_done, 12.0)
@@ -901,7 +901,7 @@ return out
 local UEHelpers = require("UEHelpers")
 local pc = PBZ.safe(function() return UEHelpers.GetPlayerController() end)
 local world = PBZ.safe(function() return UEHelpers.GetWorld() end)
-local original = pc and PBZ.safe(function() return pc.角色实体 end) or nil
+local original = pc and PBZ.safe(function() return pc.Pawn end) or nil
 if not pc or not world or not original then return { error = "未进入存档" } end
 local target = __CLASS__
 local cls = nil
@@ -920,11 +920,11 @@ local to = { X = loc.X + fwd.X * 350, Y = loc.Y + fwd.Y * 350, Z = loc.Z + 20 }
 local okSpawn, actor = pcall(function() return world:SpawnActor(cls, to, { Pitch = 0, Yaw = rot and rot.Yaw or 0, Roll = 0 }) end)
 if not okSpawn or not actor then return { error = okSpawn and "生成返回空对象" or tostring(actor) } end
 local okPos, errPos = pcall(function() return pc:Possess(actor) end)
-local after = PBZ.safe(function() return pc.角色实体:GetFullName() end)
+local after = PBZ.safe(function() return pc.Pawn:GetFullName() end)
 local actorFull = PBZ.safe(function() return actor:GetFullName() end)
 if not okPos or not after or after ~= actorFull then
   pcall(function() actor:K2_DestroyActor() end)
-  return { error = "附身失败：" .. (okPos and "角色实体 未切换" or tostring(errPos)) }
+  return { error = "附身失败：" .. (okPos and "角色实体未切换" or tostring(errPos)) }
 end
 return { ok = true, original_handle = PBZ.addHandle(original), actor_handle = PBZ.addHandle(actor),
   original = PBZ.safe(function() return original:GetFullName() end), actor = after, class = target }
@@ -952,13 +952,13 @@ return { ok = true, original_handle = PBZ.addHandle(original), actor_handle = PB
         code = r'''
 local UEHelpers = require("UEHelpers")
 local pc = PBZ.safe(function() return UEHelpers.GetPlayerController() end)
-if not pc then return { error = "未找到 玩家控制器" } end
-local current = PBZ.safe(function() return pc.角色实体 end)
+if not pc then return { error = "未找到玩家控制器" } end
+local current = PBZ.safe(function() return pc.Pawn end)
 local original = nil
 local h = __HANDLE__
 if h > 0 then original = PBZ.handles[h] end
 if not original or not PBZ.isValid(original) then
-  for _, a in ipairs(FindAllOf("角色对象") or {}) do
+  for _, a in ipairs(FindAllOf("Actor") or {}) do
     if PBZ.isValid(a) then
       local cname = PBZ.safe(function() return a:GetClass():GetFName():ToString() end) or ""
       if cname == "BP_Renewal_Hun_C" then original = a; break end
@@ -967,9 +967,9 @@ if not original or not PBZ.isValid(original) then
 end
 if not original then return { error = "找不到原始 魂 角色" } end
 local ok, err = pcall(function() return pc:Possess(original) end)
-local after = PBZ.safe(function() return pc.角色实体:GetFullName() end)
+local after = PBZ.safe(function() return pc.Pawn:GetFullName() end)
 if not ok or not after or after ~= PBZ.safe(function() return original:GetFullName() end) then
-  return { error = "恢复失败：" .. (ok and "角色实体 未切换" or tostring(err)) }
+  return { error = "恢复失败：" .. (ok and "角色实体未切换" or tostring(err)) }
 end
 local destroyed = false
 if current and current ~= original and PBZ.isValid(current) then
@@ -1339,7 +1339,7 @@ local name = %s
 local loc = pawn:K2_GetActorLocation()
 local fwd = pawn:GetActorForwardVector()
 local best, bestD = nil, nil
-for _, a in ipairs(FindAllOf("角色对象") or {}) do
+for _, a in ipairs(FindAllOf("Actor") or {}) do
   local cls = PBZ.safe(function() return a:GetClass():GetFName():ToString() end)
   if cls == name or cls == name .. "_C" then
     local hp = PBZ.safe(function() return a.AttributeSetBase.Health.CurrentValue end)
