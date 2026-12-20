@@ -23,7 +23,7 @@ ROOT_FILES = [
     ".gitignore", "README.md", "manager.py", "requirements-build.txt",
     "build_exe.ps1", "settings.example.json",
 ]
-INCLUDE_DIRS = ["assets", "data", "mod", "tools", ".github"]
+INCLUDE_DIRS = ["assets", "data", "launcher", "mod", "tools", ".github"]
 EXCLUDED_NAMES = {"__pycache__", ".git", "backups", "analysis", "loader", "build", "build_onedir", "dist", "release"}
 EXCLUDED_FILES = {
     "settings.json", "positions.json", "tools/github_sync.json",

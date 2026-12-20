@@ -251,15 +251,13 @@ def write_json_atomic(path, obj):
     try:
         with open(tmp, "w", encoding="utf-8") as f:
             json.dump(obj, f, ensure_ascii=False, separators=(",", ":"))
-    except OSError as e:
-        _ui_debug("write_json_atomic open failed path=%r error=%r" % (path, e))
+    except OSError:
         return False
     for _ in range(6):
         try:
             os.replace(tmp, path)
             return True
-        except OSError as e:
-            _ui_debug("write_json_atomic replace failed path=%r error=%r" % (path, e))
+        except OSError:
             time.sleep(0.02)
     return False
 
@@ -1337,11 +1335,8 @@ return { ok = true }
 
     def write_config(self):
         cfg = self.build_config()
-        ok = write_json_atomic(os.path.join(self.runtime, "config.json"), cfg)
-        if ok:
+        if write_json_atomic(os.path.join(self.runtime, "config.json"), cfg):
             self.revision += 1
-        else:
-            _ui_debug("write_config failed runtime=%r revision=%r" % (self.runtime, self.revision))
 
     def reset_all(self):
         for var in self.attr_vars.values():
@@ -2057,24 +2052,12 @@ def acquire_single_instance():
         return True, None
 
 
-def _ui_debug(message):
-    if not os.environ.get("PBZ_UI_DEBUG"):
-        return
-    try:
-        with open(os.path.join(APP_DIR, "ui_debug.log"), "a", encoding="utf-8") as f:
-            f.write(message + "\n")
-    except OSError:
-        pass
-
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--runtime", help="游戏模组运行目录")
     args = parser.parse_args()
 
-    _ui_debug("start APP_DIR=%r BUNDLE_DIR=%r SETTINGS=%r settings=%r admin=%r cwd=%r" % (
-        APP_DIR, BUNDLE_DIR, SETTINGS_PATH, load_settings(),
-        bool(ctypes.windll.shell32.IsUserAnAdmin()) if os.name == "nt" else False, os.getcwd()))
     root = tk.Tk()
     try:
         icon = os.path.join(BUNDLE_DIR, "assets", "app.ico")
@@ -2089,34 +2072,6 @@ def main():
         root.destroy()
         return 0
     runtime = pick_runtime_dir(args.runtime, root)
-    if os.environ.get("PBZ_UI_DEBUG") and runtime:
-        for probe in (
-            os.path.join(runtime, "_ui_write_test.txt"),
-            os.path.join(APP_DIR, "_ui_write_test.txt"),
-            os.path.join(os.environ.get("TEMP", APP_DIR), "_ui_write_test.txt"),
-        ):
-            try:
-                with open(probe, "w", encoding="utf-8") as f:
-                    f.write("ok")
-                _ui_debug("probe write ok %r" % probe)
-                try:
-                    os.remove(probe)
-                except OSError:
-                    pass
-            except OSError as e:
-                _ui_debug("probe write failed %r error=%r" % (probe, e))
-        try:
-            import subprocess
-            probe_ps = (
-                "$ErrorActionPreference='Stop'; "
-                "try { [IO.File]::WriteAllText('%s\\\\_child_ps_probe.txt','ok'); 'runtime_ok' } "
-                "catch { 'runtime_fail:'+$_.Exception.Message }" % runtime.replace("'", "''")
-            )
-            r = subprocess.run(["powershell.exe", "-NoProfile", "-Command", probe_ps],
-                               capture_output=True, text=True, timeout=20)
-            _ui_debug("child_ps rc=%r out=%r err=%r" % (r.returncode, r.stdout.strip(), r.stderr.strip()[:200]))
-        except Exception as e:
-            _ui_debug("child_ps failed: %r" % (e,))
     if not runtime:
         messagebox.showwarning("未找到", "未自动找到游戏模组运行目录，请手动选择。")
         runtime = filedialog.askdirectory(parent=root, title="选择游戏模组的运行文件夹")
@@ -2124,9 +2079,7 @@ def main():
         root.destroy()
         return 1
     root.deiconify()
-    _ui_debug("runtime=%r" % runtime)
     app = App(root, runtime)
-    _ui_debug("app_init_done")
     root.mainloop()
     return 0
 
