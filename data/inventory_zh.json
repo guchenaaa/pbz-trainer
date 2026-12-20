@@ -1,0 +1,5762 @@
+[
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 5,
+  "inum": 0,
+  "name_key": "Item_Common_001",
+  "key": "黑石",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 5,
+  "inum": 4,
+  "name_key": "UI_Map_02",
+  "key": "黑石碎片",
+  "iid": "Item_001"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 5,
+  "inum": 0,
+  "name_key": "Item_Common_002",
+  "key": "杀气琥珀",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 5,
+  "inum": 4,
+  "name_key": "UI_Map_01",
+  "key": "杀气琥珀碎片",
+  "iid": "Item_002"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 5,
+  "inum": 0,
+  "name_key": "Item_Consumable_006",
+  "key": "杀气核心",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Temp_Placeholder_1",
+  "key": "白头客所需收集物1",
+  "iid": "None"
+ },
+ {
+  "material": 7,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Common_003",
+  "key": "榕树之心",
+  "iid": "None"
+ },
+ {
+  "material": 1,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_MainWeapon_Upgrade_SingleBlade_1",
+  "key": "铸造金属",
+  "iid": "None"
+ },
+ {
+  "material": 1,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_MainWeapon_Upgrade_SingleBlade_2",
+  "key": "抛光铸造金属",
+  "iid": "None"
+ },
+ {
+  "material": 1,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_MainWeapon_Upgrade_SingleBlade_3",
+  "key": "无暇铸造金属",
+  "iid": "None"
+ },
+ {
+  "material": 1,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_MainWeapon_Upgrade_DoubleBlade_1",
+  "key": "双生金属",
+  "iid": "None"
+ },
+ {
+  "material": 1,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_MainWeapon_Upgrade_DoubleBlade_2",
+  "key": "抛光双生金属",
+  "iid": "None"
+ },
+ {
+  "material": 1,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_MainWeapon_Upgrade_DoubleBlade_3",
+  "key": "无暇双生金属",
+  "iid": "None"
+ },
+ {
+  "material": 1,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_MainWeapon_Upgrade_GreatBlade_1",
+  "key": "长板金属",
+  "iid": "None"
+ },
+ {
+  "material": 1,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_MainWeapon_Upgrade_GreatBlade_2",
+  "key": "抛光长板金属",
+  "iid": "None"
+ },
+ {
+  "material": 1,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_MainWeapon_Upgrade_GreatBlade_3",
+  "key": "无暇长板金属",
+  "iid": "None"
+ },
+ {
+  "material": 1,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_MainWeapon_Upgrade_Common_1",
+  "key": "溶剂",
+  "iid": "None"
+ },
+ {
+  "material": 1,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_MainWeapon_Upgrade_Common_2",
+  "key": "浓缩溶剂",
+  "iid": "None"
+ },
+ {
+  "material": 1,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_MainWeapon_Upgrade_Common_3",
+  "key": "熔合万物之溶剂",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_CombatSkill_1",
+  "key": "异铜锭",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_CombatSkill_2",
+  "key": "天外异铜",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_CombatSkill_3",
+  "key": "万锻天外异铜",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_Damage_1",
+  "key": "魔火碳",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_Damage_2",
+  "key": "热魔火碳",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_Damage_3",
+  "key": "极热魔火碳",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_Stunt_1",
+  "key": "机关齿轮",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_Stunt_2",
+  "key": "精密机关齿轮",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_Stunt_3",
+  "key": "赢式机关齿轮",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_MagicTricks_1",
+  "key": "古木",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_MagicTricks_2",
+  "key": "禁忌天樟古木",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_MagicTricks_3",
+  "key": "禁忌天樟香木",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_Common_1",
+  "key": "招魂香灰",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_Common_2",
+  "key": "迷幻香灰",
+  "iid": "None"
+ },
+ {
+  "material": 2,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Name_ShaChiWeapon_Upgrade_Common_3",
+  "key": "供奉圣母的香灰",
+  "iid": "None"
+ },
+ {
+  "material": 5,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Ac_Material_1",
+  "key": "污秽残晶",
+  "iid": "None"
+ },
+ {
+  "material": 5,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Ac_Material_2",
+  "key": "提纯靛晶",
+  "iid": "None"
+ },
+ {
+  "material": 6,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Medi_Material_1",
+  "key": "学徒药师记忆",
+  "iid": "None"
+ },
+ {
+  "material": 6,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Medi_Material_2",
+  "key": "熟练药师记忆",
+  "iid": "None"
+ },
+ {
+  "material": 6,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Medi_Material_3",
+  "key": "大师药师记忆",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 5,
+  "inum": 0,
+  "name_key": "Item_Return_Weapon_1",
+  "key": "兵刃逆炼符",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 5,
+  "inum": 0,
+  "name_key": "Item_Return_ShaqiWeapon_1",
+  "key": "影之消退符",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Traversing",
+  "key": "穿行符",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Xigu_001",
+  "key": "怒放的双生血肉花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Xigu_003",
+  "key": "怒放的血肉花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Pangzhen_001",
+  "key": "血肉花（假）",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Xigu_007",
+  "key": "玉儿需要的药材1-金创草",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Xigu_008",
+  "key": "玉儿需要的药材2-凝脂叶",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Xigu_009",
+  "key": "玉儿需要的药材3-止血藤",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_FJZL_006",
+  "key": "玉儿的保命丹",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Xigu_010",
+  "key": "三头小娃娃",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Xigu_004",
+  "key": "一串念珠",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Xigu_005",
+  "key": "彩色的风车",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Xigu_006",
+  "key": "断弦的羽弓",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Xigu_002",
+  "key": "浑源石",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Xigu_001",
+  "key": "锈蚀钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Xigu_002",
+  "key": "杀气塔底层开关",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Xigu_003",
+  "key": "地洞小牢门钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Xigu_004",
+  "key": "杀气塔底营地外门钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_FJZL_002",
+  "key": "飞贼的秘籍",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_FJZL_005",
+  "key": "诡异的坑开关",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_FJZL_006",
+  "key": "飞贼营地旁地牢钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_FJZL_002",
+  "key": "林中驿站院门钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_FJZL_003",
+  "key": "洞窟监牢牢房钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_FJZL_001",
+  "key": "山尖破屋地窖开关",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_FJZL_004",
+  "key": "山尖小屋机关密室钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_XSSL_001",
+  "key": "血色森林杀气塔缺失的开关",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_FJZL_001",
+  "key": "破损的幻术琵琶",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_rongqi_001",
+  "key": "幻术琵琶背板",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_LJC_001",
+  "key": "幻术琵琶琴头",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Meigu_002",
+  "key": "幻术琵琶的琴弦",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_FJZL_001",
+  "key": "染血印章",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_FJZL_002",
+  "key": "掌门鼻烟壶",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_FJZL_003",
+  "key": "古代弩机",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_LJC_001",
+  "key": "洞房花烛",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_LJC_002",
+  "key": "双童玉佩",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_LJC_003",
+  "key": "尚未蒙花的雕像",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_PZHJ_001",
+  "key": "玉笔架",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_PZHJ_002",
+  "key": "虎型镇纸",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_PZHJ_003",
+  "key": "墨",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_PZHJ_004",
+  "key": "雕龙边砚",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_MeiGu_001",
+  "key": "观浊星盘",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_MeiGu_002",
+  "key": "无常日晷",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_MeiGu_003",
+  "key": "蓝花司南",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_XSSL_001",
+  "key": "将军铜镜",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_XSSL_002",
+  "key": "金银香囊",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 4,
+  "inum": 0,
+  "name_key": "Item_Treasure_XSSL_003",
+  "key": "楼阁金簪",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_LJC_003",
+  "key": "小铃铛",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_FZMD_001",
+  "key": "小翠的红头绳",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_LJC_004",
+  "key": "老根头家的黄铜钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_LJC_006",
+  "key": "坑道牢笼小钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_LJC_001",
+  "key": "飞贼的钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Pangzhen_010",
+  "key": "落灰的老旧木梳子",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_LJC_003",
+  "key": "炎茹的炽焰面具",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_HFZ_001",
+  "key": "雷婷的霹雳面具",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Meigu_001",
+  "key": "蛊鹤的剧毒面具",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_DHSD_001",
+  "key": "寒岁的坚冰面具",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_LJC_002",
+  "key": "四十四号-单眼珠",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_ROZS_001",
+  "key": "水晶人偶眼珠【阴】",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_HFZ_002",
+  "key": "水晶人偶眼珠【阳】",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_ROZS_002",
+  "key": "人偶舌头",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Pangzhen_004",
+  "key": "八卦阁楼顶钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Pangzhen_002",
+  "key": "兰家大宅大门钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Pangzhen_009",
+  "key": "天香阁钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Pangzhen_010",
+  "key": "黄家大宅钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Pangzhen_006",
+  "key": "暗淡侠胆",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Pangzhen_007",
+  "key": "头牌花旦的脂粉",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Pangzhen_009",
+  "key": "残破的舞扇",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Pangzhen_003",
+  "key": "失去光彩的破损玉佩",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Pangzhen_005",
+  "key": "厚重的狮门钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Pangzhen_004",
+  "key": "熄火烈焰狮头",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Pangzhen_011",
+  "key": "后街秘密地窖开关",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 1,
+  "name_key": "Item_Key_Pangzhen_006",
+  "key": "龙形令牌·阴",
+  "iid": "K_06005"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 1,
+  "name_key": "Item_Key_Pangzhen_007",
+  "key": "龙形令牌·阳",
+  "iid": "K_06005"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 2,
+  "name_key": "Item_Key_Pangzhen_008",
+  "key": "龙形令牌",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_QSD_004",
+  "key": "红色蛇信",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_QSD_005",
+  "key": "黑色蛇牙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_QSD_003",
+  "key": "白色蛇眼",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_ZDDY_002",
+  "key": "正道大营外门钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_ZDDY_001",
+  "key": "营前山谷神秘大门钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_ZDDY_005",
+  "key": "墨玑子房门钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_ZDDY_004",
+  "key": "校场大门钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_ZDDY_001",
+  "key": "正道的遗物1",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_ZDDY_002",
+  "key": "正道的遗物2",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_ZDDY_003",
+  "key": "正道的遗物3",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Meigu_002",
+  "key": "挂着红布木门的钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Other_All_Item_valuables_001",
+  "key": "无根仙露",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Other_All_Item_valuables_008",
+  "key": "升降铁笼缺失的拉杆",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Other_All_Item_valuables_003",
+  "key": "沾血的项链",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Pangzhen_003",
+  "key": "庞镇后街小院钥匙（白雪儿）",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Other_All_Item_valuables_004",
+  "key": "墨玑子染血剑",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Other_All_Item_valuables_005",
+  "key": "登顶山道升降机缺失的开关",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Other_All_Item_valuables_006",
+  "key": "通往宗祠的钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Ximeng_001",
+  "key": "戏票",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Ximeng_002",
+  "key": "戏梦山庄后山钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Ximeng_003",
+  "key": "吹火楼钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_End_001",
+  "key": "无限煌心",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_LJC_005",
+  "key": "陆家村村舍地窖钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_FZMD_002",
+  "key": "催心琵琶",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_Pangzhen_002",
+  "key": "开光玉佩",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Plot_DuanHun_001",
+  "key": "无名大师的断指",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_DHSD_002",
+  "key": "断魂山工具间钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Bell_Item_01",
+  "key": "回到最近铃铛",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 2,
+  "inum": 0,
+  "name_key": "Item_Key_Pangzhen_012",
+  "key": "染坊外院钥匙",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_013_1",
+  "key": "食物防腐护符（下半部分）",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_013_2",
+  "key": "食物防腐护符（上半部分）",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_031_1",
+  "key": "药罐残片·口",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_031_2",
+  "key": "药罐残片·肩",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_031_3",
+  "key": "药罐残片·腹",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_031_4",
+  "key": "药罐残片·足",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_041_1",
+  "key": "力士神像·头",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_041_2",
+  "key": "力士神像·臂",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_041_3",
+  "key": "力士神像·身",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_041_4",
+  "key": "力士神像·腿",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_052_1",
+  "key": "暗源方块·榫",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_052_2",
+  "key": "暗源方块·卯",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_061_1",
+  "key": "傩面碎片·喜",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_061_2",
+  "key": "傩面碎片·怒",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 6,
+  "inum": 0,
+  "name_key": "Item_Piece_Accessory_061_3",
+  "key": "傩面碎片·哀",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_ZuZhi_Book_01",
+  "key": "“组织”",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "“组织”就是“组织”",
+  "iid": "Book_XC_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "冥主与冥使们",
+  "iid": "Book_XC_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "组织高手",
+  "iid": "Book_XC_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "十一人阁",
+  "iid": "Book_XC_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "机关船和船坞",
+  "iid": "Book_XC_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "灭龙魔",
+  "iid": "Book_XC_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "鬼差和楔子",
+  "iid": "Book_XC_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "秘密酒馆",
+  "iid": "Book_XC_01"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "船老大的制作笔录",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "四大蛇屋",
+  "iid": "Book_XC_01"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_ChenSi_Book_02",
+  "key": "沉思杂记",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "影境武林",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "正道联盟",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "庞镇",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "驿站，难得的休憩之所",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "杀气塔废墟",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "龙柱封着何物？",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "里武林",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "血色森林",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "妙手小张是何许人？",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "白山派",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "镜林游记",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "陆家村",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "龙氏家族",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "暗魔天堡",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "八卦阁",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "缺损的《山道地图》",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "梅谷六景",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "断魂山地志",
+  "iid": "Book_CS_01"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_YiWen_Book_03",
+  "key": "江湖异闻线索",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "队长陈柱的密信",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "给副官的手令",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "玉儿的药方",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "龙氏大学士的立碑报告",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "《白赤练的手记》",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "失散贼兄记录",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "“滑溜手”的血书",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "缉凶谱：四怪面头目",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "歌女人偶的书信",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "废弃人偶的留书",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "娘娘的嘱托",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "哥哥的来信（阿袖亲启）",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "小雪的物品清单",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "赎罪名单",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "周平子的遗书（致雨玲书）",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "陆三迁绝笔：解元亲启",
+  "iid": "Book_03"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_YiWu_Book_04",
+  "key": "村民遗物调查",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "绝望血书",
+  "iid": "Book_04"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "废弃田契",
+  "iid": "Book_04"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "村民借据",
+  "iid": "Book_04"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "山村布告",
+  "iid": "Book_04"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "寻子启事",
+  "iid": "Book_04"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "与家人联络的信件（与伯父的联络信）",
+  "iid": "Book_04"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "保护小姐的嘱托",
+  "iid": "Book_04"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "《水井封锁告示》",
+  "iid": "Book_04"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【坚守村民的日志】中秋",
+  "iid": "Book_04"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【坚守村民的日志】霜降",
+  "iid": "Book_04"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "治丧簿",
+  "iid": "Book_04"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_PangZhen_Book_05",
+  "key": "庞镇众生相",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "无人理会的诉状",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "画押的契据",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "仓促写就的血书",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "未能寄出的书信",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "酒馆账簿",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "致爹爹长青",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "故人的绝笔信",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "镇民的日记·残页",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "签字的契据",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "给弟弟的道歉信",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "问诊簿",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "武生词",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "青衣词",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "字迹纤细的日记",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "潦草的日记",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "华美的请帖",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "给京城孟大人的信",
+  "iid": "Book_05"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_LianMeng_Book_06",
+  "key": "正道联盟拾遗",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "正道弟子伤病录簿",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "物资清点记录",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "战报",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "驻守簿录",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "江湖客的投奔书信",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "求援回信",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "正道榜文",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "阵亡名簿",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "正道联盟军令状",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【谢园往事】其一",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【谢园往事】其二",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "字迹潦草的信件",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "弟子家书",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "独眼弓客的留书",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "《沾血的日记》",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "《夹着鸟羽的急信》（鸡毛文书）",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "《升降梯开关遭劫》",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "封山令",
+  "iid": "Book_06"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_XiongFu_Book_07",
+  "key": "“四凶斧”案卷",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "《斧老大的绝笔信》",
+  "iid": "Book_XiongFu"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "四凶斧之乱·祸乱",
+  "iid": "Book_XiongFu"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "四凶斧之乱·混乱",
+  "iid": "Book_XiongFu"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "四凶斧之乱·惑乱",
+  "iid": "Book_XiongFu"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "顾凌然上书明大掌门（文稿）",
+  "iid": "Book_XiongFu"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "《武队长绝笔信》",
+  "iid": "Book_XiongFu"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "谋士许丰的密信",
+  "iid": "Book_XiongFu"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "明大掌门的回信",
+  "iid": "Book_XiongFu"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_GaiZao_Book_08",
+  "key": "杀气改造之谜",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "杀气是什么？",
+  "iid": "Book_08"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "杀气改造",
+  "iid": "Book_08"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "机关术",
+  "iid": "Book_08"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "《浑源石志·龙体改造篇》",
+  "iid": "Book_08"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "杀气炉操作须知事项",
+  "iid": "Book_08"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "杀气塔勘探调查",
+  "iid": "Book_08"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "心脉经注",
+  "iid": "Book_08"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "医者的手记残页",
+  "iid": "Book_08"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_AHua_Book_09",
+  "key": "新娘阿花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "媒婆的信",
+  "iid": "Book_09"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "阿花父亲回信",
+  "iid": "Book_09"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "阿辉的书信",
+  "iid": "Book_09"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "轻佻的召集令",
+  "iid": "Book_09"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "给相公柳上励的信",
+  "iid": "Book_09"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "给相公黄妙的信",
+  "iid": "Book_09"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "给相公贾千秋的信",
+  "iid": "Book_09"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_SanJie_Book_10",
+  "key": "昆仑三杰",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "昆仑三杰是谁？",
+  "iid": "Book_10"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "弟子们对三杰的评价",
+  "iid": "Book_10"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "联剿策论",
+  "iid": "Book_10"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "正道联盟委任状",
+  "iid": "Book_10"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "正道大营工事图",
+  "iid": "Book_10"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "六宗门书",
+  "iid": "Book_10"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "琴谱札记",
+  "iid": "Book_10"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "女弟子文书",
+  "iid": "Book_10"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "抗敌檄文",
+  "iid": "Book_10"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_DiZi_Book_11",
+  "key": "墨玑子的弟子们",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "给倩倩的密信",
+  "iid": "Book_11"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "武学答疑",
+  "iid": "Book_11"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "满月请帖",
+  "iid": "Book_11"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "诗歌切磋函",
+  "iid": "Book_11"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "未完成的论剑",
+  "iid": "Book_11"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "爱管闲事弟子的遗书",
+  "iid": "Book_11"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "赵笛的来信",
+  "iid": "Book_11"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "赵笛三人的抵抗檄文",
+  "iid": "Book_11"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_BeiPan_Book_12",
+  "key": "荒行子的背叛",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "荒行子手谕",
+  "iid": "Book_12"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "公子来信",
+  "iid": "Book_12"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "《龙体之术详解》的残页",
+  "iid": "Book_12"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "“龙体之术”执行令",
+  "iid": "Book_12"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "不具名的字条",
+  "iid": "Book_12"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_MoJiZi_Book_13",
+  "key": "墨玑子绝笔信",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【墨玑子绝笔信】其一",
+  "iid": "Book_MoJiZi"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【墨玑子绝笔信】其二",
+  "iid": "Book_MoJiZi"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【墨玑子绝笔信】其三",
+  "iid": "Book_MoJiZi"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【墨玑子绝笔信】其四",
+  "iid": "Book_MoJiZi"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【墨玑子绝笔信】其五",
+  "iid": "Book_MoJiZi"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【墨玑子绝笔信】潦草标记的地图",
+  "iid": "Book_MoJiZi"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_XiaoZhang_Book_14",
+  "key": "妙手小张珍宝清单",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "血色森林流失珍宝清单",
+  "iid": "Book_14"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "陆家村流失珍宝清单",
+  "iid": "Book_14"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "庞镇流失珍宝清单",
+  "iid": "Book_14"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "梅谷湖域流失珍宝清单",
+  "iid": "Book_14"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "戏梦山庄流失珍宝清单",
+  "iid": "Book_14"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_QiJu_Book_15",
+  "key": "左殇棋局",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "命令函",
+  "iid": "Book_15"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "联合讨贼盟誓",
+  "iid": "Book_15"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "一首未署名的诗",
+  "iid": "Book_15"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "一封未署名的信",
+  "iid": "Book_15"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "紫色碎片手札",
+  "iid": "Book_15"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "青蛇屋密道图",
+  "iid": "Book_15"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "“无限煌心“的设计图样",
+  "iid": "Book_15"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_QiuMing_Book_16",
+  "key": "囚命",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "移魂人偶",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "幻术要纪",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "关外草木图志",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "关外门派通考",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "人偶基地营造图释",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "七巧药典",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【人偶基地簿书】第一处实验基地",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【人偶基地簿书】空间拓展",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "记录：七巧玲珑与七巧星",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "记录：七巧解药",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "关于“花”的手札",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "移魂散配方手稿",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "囚命移魂法",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "第七十九批废弃品清单",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "邪主的来信",
+  "iid": "Book_16"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_MengChai_Book_17",
+  "key": "梦差",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "梦差给至高者的信",
+  "iid": "Book_17"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "尚未完成的《圣母经》",
+  "iid": "Book_17"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "囚命者信函",
+  "iid": "Book_17"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "“至高者”来信",
+  "iid": "Book_17"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "关于“荡秽”的密报",
+  "iid": "Book_17"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "《哑巴人偶图纸》",
+  "iid": "Book_17"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "煌心工坊的规矩",
+  "iid": "Book_17"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "未发出的信函",
+  "iid": "Book_17"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "冷荼亲信的回报",
+  "iid": "Book_17"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "宠物",
+  "iid": "Book_17"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "带有三种字迹的残页",
+  "iid": "Book_17"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "关于“玉琮”的研究笔录",
+  "iid": "Book_17"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_ShiYan_Book_18",
+  "key": "梦差实验手札",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【梦差实验手札】娘娘圣躯",
+  "iid": "Book_MengChai"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【梦差实验手札】零号人偶",
+  "iid": "Book_MengChai"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【梦差实验手札】煌心",
+  "iid": "Book_MengChai"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【梦差实验手札】圣躯完成",
+  "iid": "Book_MengChai"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【梦差实验手札】装载煌心",
+  "iid": "Book_MengChai"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【梦差实验手札】裂缝准备",
+  "iid": "Book_MengChai"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【梦差实验手札】备用圣躯",
+  "iid": "Book_MengChai"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_ShengMu_Book_19",
+  "key": "圣母娘娘之谜",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "圣母告谕",
+  "iid": "Book_19"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "法事榜文：如何面见圣母娘娘？",
+  "iid": "Book_19"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【圣母宝卷】其一：庞声遇圣",
+  "iid": "Book_19"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【圣母宝卷】其二：木人换心",
+  "iid": "Book_19"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "近卫队信神疏",
+  "iid": "Book_19"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "幻术师的手记残页",
+  "iid": "Book_19"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "至高尊者法旨",
+  "iid": "Book_19"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "凌乱的字条",
+  "iid": "Book_19"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "圣母娘娘真身图",
+  "iid": "Book_19"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "星表",
+  "iid": "Book_19"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_FaYuan_Book_20",
+  "key": "各式发愿文",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "给圣母的祷文",
+  "iid": "Book_20"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "周川发愿文",
+  "iid": "Book_20"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "李幺妹发愿文",
+  "iid": "Book_20"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "王益仁发愿文",
+  "iid": "Book_20"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "不肖子孙三迁发愿文",
+  "iid": "Book_20"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "被武当派涂抹的发愿文",
+  "iid": "Book_20"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "无名的发愿文",
+  "iid": "Book_20"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "血刀门发愿文",
+  "iid": "Book_20"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "霹雳堂陈虎头发愿",
+  "iid": "Book_20"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_XiMeng_Book_21",
+  "key": "戏梦山庄的过往",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "戏梦山庄图释",
+  "iid": "Book_21"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "商会名录",
+  "iid": "Book_21"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "三杰赋",
+  "iid": "Book_21"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "废弃的武训",
+  "iid": "Book_21"
+ },
+ {
+  "material": 0,
+  "item_type": 1,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Reading_ShuiXing_Book_22",
+  "key": "水行帮拾遗",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "讨贼告示",
+  "iid": "Book_22"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【停水忆录】其一：比试",
+  "iid": "Book_22"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【停水忆录】其二：盼头",
+  "iid": "Book_22"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "【停水忆录】其三：输赢",
+  "iid": "Book_22"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "水行帮武帖",
+  "iid": "Book_22"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "水行帮簿册",
+  "iid": "Book_22"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "琐碎的游记残页",
+  "iid": "Book_22"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "满是勾画的地图",
+  "iid": "Book_22"
+ },
+ {
+  "material": 0,
+  "item_type": 2,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "搁浅的纸船",
+  "iid": "Book_22"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_Inanis_001",
+  "key": "虚空留下的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "白赤练的残存记忆·其一",
+  "iid": "FA_0201"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "白赤练的残存记忆·其二",
+  "iid": "FA_0201"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_BaiChiLianALL_001",
+  "key": "白赤练的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "有关“龙体”的残存记忆·其一",
+  "iid": "FA_0202"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "有关“龙体”的残存记忆·其二",
+  "iid": "FA_0202"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "有关“龙体”的残存记忆·其三",
+  "iid": "FA_0202"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "有关“龙体”的残存记忆·其四",
+  "iid": "FA_0202"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_FJZLzhengdaoALL_001",
+  "key": "有关“龙体之术”的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "有关“同门”的残存记忆·其一",
+  "iid": "FA_0203"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "有关“同门”的残存记忆·其二",
+  "iid": "FA_0203"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "有关“同门”的残存记忆·其三",
+  "iid": "FA_0203"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_FJZLTongMenALL_001",
+  "key": "有关“同门“的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "虚空的记忆之花1",
+  "iid": "FA_0205"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "虚空的记忆之花2",
+  "iid": "FA_0205"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "虚空的记忆之花3",
+  "iid": "FA_0205"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "虚空的记忆之花4",
+  "iid": "FA_0205"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "虚空的记忆之花5",
+  "iid": "FA_0205"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "虚空的记忆之花6",
+  "iid": "FA_0205"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_FJZLInanisALL_001",
+  "key": "虚空的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "拳痴铁狂1",
+  "iid": "FA_0206"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "拳痴铁狂2",
+  "iid": "FA_0206"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_FJZLGuaiMianALL_001",
+  "key": "铁狂的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "二师兄的残存记忆",
+  "iid": "FA_0300"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "三师兄的残存记忆",
+  "iid": "FA_0300"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "四师兄的残存记忆",
+  "iid": "FA_0300"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "五师弟的残存记忆",
+  "iid": "FA_0300"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "六师弟的残存记忆",
+  "iid": "FA_0300"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "七师弟的残存记忆",
+  "iid": "FA_0300"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 5,
+  "inum": 0,
+  "name_key": "Item_Memo_QXJZAll_001",
+  "key": "七星弟子的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "红衣女剑客的残存记忆",
+  "iid": "FA_0310"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "大师兄的残存记忆",
+  "iid": "FA_0310"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_ShuangXiaALL_001",
+  "key": "双侠的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "倩倩的残存记忆·其一",
+  "iid": "FA_0301"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "倩倩的残存记忆·其二",
+  "iid": "FA_0301"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "倩倩的残存记忆·其三",
+  "iid": "FA_0301"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_QianQianALL_001",
+  "key": "倩倩的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "荒行子部下.追杀",
+  "iid": "FA_0303"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "赵笛·分道扬镳",
+  "iid": "FA_0303"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_FanKangZheALL_001",
+  "key": "“龙体”反抗者的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "村妇.绝望",
+  "iid": "FA_0401"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "女剑客.癫狂",
+  "iid": "FA_0401"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "女掌门.解脱",
+  "iid": "FA_0401"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_ShiYanALL_001",
+  "key": "实验受害者的残存记忆",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "幻术师萤火.湖心秘密一",
+  "iid": "FA_0501"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "幻术师萤火.湖心秘密二",
+  "iid": "FA_0501"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "幻术师萤火.湖心秘密三",
+  "iid": "FA_0501"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "幻术师萤火.湖心秘密四",
+  "iid": "FA_0501"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "幻术师萤火.湖心秘密五",
+  "iid": "FA_0501"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "幻术师萤火.湖心秘密六",
+  "iid": "FA_0501"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_YingHuoALL_001",
+  "key": "萤火的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "理性的武林人士",
+  "iid": "FA_0502"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "飞贼三兄弟.同生死！",
+  "iid": "FA_0502"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_LJCJiangHuRenALL_001",
+  "key": "江湖人士的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "陆家村民.爱人重逢",
+  "iid": "FA_0503"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "陆家村民.是我儿吗？",
+  "iid": "FA_0503"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "陆家村民.孑然一身的解脱",
+  "iid": "FA_0503"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "陆家村民.那不是我爹！",
+  "iid": "FA_0503"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_LJCCunMinALL_001",
+  "key": "陆家村村民的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "大师的记忆之花1",
+  "iid": "FA_0505"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "大师的记忆之花2",
+  "iid": "FA_0505"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "大师的记忆之花3",
+  "iid": "FA_0505"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_LJCZhangMenALL_001",
+  "key": "大师们的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "含辛茹苦的母亲：慈母心",
+  "iid": "FA_0600"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "离家游子：建功立业",
+  "iid": "FA_0600"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_PZHJ_CiMuXinALL_001",
+  "key": "慈母心·记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "白雪儿：青梅竹马",
+  "iid": "FA_0602"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "陈柱：用心悔过",
+  "iid": "FA_0602"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_BaiXueErALL_001",
+  "key": "白雪儿",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "正道弟子.山庄实验一",
+  "iid": "FA_0601"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "正道弟子.山庄实验二",
+  "iid": "FA_0601"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "正道弟子.山庄实验三",
+  "iid": "FA_0601"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_PZShiYanALL_001",
+  "key": "正道弟子调查镇中实验的记忆",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "骨婉约的残存记忆",
+  "iid": "FA_0304"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "魏三船·错误",
+  "iid": "FA_0304"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_ShuiJingALL_001",
+  "key": "骨婉约与魏三船",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "舞狮尊主的记忆1",
+  "iid": "FA_0603"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "舞狮尊主的记忆2",
+  "iid": "FA_0603"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "舞狮尊主的记忆3",
+  "iid": "FA_0603"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "舞狮尊主的记忆4",
+  "iid": "FA_0603"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "舞狮尊主的记忆5",
+  "iid": "FA_0603"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "舞狮尊主的记忆6",
+  "iid": "FA_0603"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_LieYanALL_001",
+  "key": "舞狮尊主的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "紫衣双剑1（后街）",
+  "iid": "FA_0604"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "紫衣双剑2（大营）",
+  "iid": "FA_0604"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "紫衣刀卫1（大营）",
+  "iid": "FA_0604"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "紫衣刀卫2（后街）",
+  "iid": "FA_0604"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "白山剑护法1（后街）",
+  "iid": "FA_0604"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "白山剑护法2（大营）",
+  "iid": "FA_0604"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_TouLingALL_001",
+  "key": "众正道头领的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "高员外：囚命",
+  "iid": "FA_0701"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "高员外：妙参造化",
+  "iid": "FA_0701"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "高员外：独占",
+  "iid": "FA_0701"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_GaoYuanWaiALL_001",
+  "key": "高员外的残存记忆",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "囚命弟子：冷荼？之一",
+  "iid": "FA_0702"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "囚命弟子：冷荼？之二",
+  "iid": "FA_0702"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "囚命弟子：梦差真身？",
+  "iid": "FA_0702"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "囚命弟子：梦差真身！",
+  "iid": "FA_0702"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_QiuMingALL_001",
+  "key": "关于冷荼的残存记忆",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "其一：挣扎",
+  "iid": "FA_0704"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "其二：煌心实验",
+  "iid": "FA_0704"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "其三：圣躯",
+  "iid": "FA_0704"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_YuErALL_001",
+  "key": "玉儿的残存记忆",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "烟儿：浮华引",
+  "iid": "FA_0801"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "明大掌门：血脉",
+  "iid": "FA_0801"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "烟儿：投湖",
+  "iid": "FA_0801"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "烟儿：烟千岁",
+  "iid": "FA_0801"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "至高者：供奉",
+  "iid": "FA_0801"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "烟儿：物是人非",
+  "iid": "FA_0801"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_YQSALL_001",
+  "key": "烟儿的残存记忆",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "荒行子1",
+  "iid": "FA_7000"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "荒行子2",
+  "iid": "FA_7000"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "荒行子3",
+  "iid": "FA_7000"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "荒行子4",
+  "iid": "FA_7000"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "荒行子5",
+  "iid": "FA_7000"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "荒行子6",
+  "iid": "FA_7000"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_HuangXingZiALL_001",
+  "key": "关于“荒行子”的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "女性高手的记忆1",
+  "iid": "FA_0804"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "女性高手的记忆2",
+  "iid": "FA_0804"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "女性高手的记忆3",
+  "iid": "FA_0804"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_YuCongALL_001",
+  "key": "女性高手的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "镇中农户：相煎何急",
+  "iid": "FA_1100"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "腐坏暴徒：歧途",
+  "iid": "FA_1100"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_XiangJianHeJiALL_001",
+  "key": "相煎何急",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "左殇与冷荼：紫色碎片1",
+  "iid": "FA_1200"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "左殇与冷荼：紫色碎片2",
+  "iid": "FA_1200"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "左殇与冷荼：紫色碎片3",
+  "iid": "FA_1200"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "左殇与冷荼：紫色碎片4",
+  "iid": "FA_1200"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "冷荼与至高者1：镜子和遗迹",
+  "iid": "FA_1200"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "冷荼与至高者2：枯骨裂缝",
+  "iid": "FA_1200"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_LengTuALL_001",
+  "key": "冷荼的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "白河帮众：捕鱼",
+  "iid": "FA_1201"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "白河帮众：游龙帮主",
+  "iid": "FA_1201"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "白河帮众：自愿改造",
+  "iid": "FA_1201"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "白河帮众：捕旱鱼",
+  "iid": "FA_1201"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_BaiHeBangALL_001",
+  "key": "白河帮众的残存记忆",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "大家闺秀：再会兄长",
+  "iid": "FA_1300"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "怪面：牵挂胞妹",
+  "iid": "FA_1300"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_ZaiHuiXiongZhangALL_001",
+  "key": "再会兄长",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "正道受害者：怪力之一",
+  "iid": "FA_1301"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "正道受害者：怪力之二",
+  "iid": "FA_1301"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "正道受害者：怪力之三",
+  "iid": "FA_1301"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_ShouHaiZheALL_001",
+  "key": "关于“怪物”的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "左殇与玄礼1",
+  "iid": "FA_1800"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "左殇与玄礼2",
+  "iid": "FA_1800"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "左殇与玄礼3",
+  "iid": "FA_1800"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "左殇与玄礼4",
+  "iid": "FA_1800"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "左殇与玄礼5",
+  "iid": "FA_1800"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "左殇与玄礼6",
+  "iid": "FA_1800"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_XuanLiALL_001",
+  "key": "玄礼的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "闯入者：外围突破",
+  "iid": "FA_1804"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "闯入者：探寻",
+  "iid": "FA_1804"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_ChuangRuZheALL_001",
+  "key": "有关“闯入者”的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "囚命外围队长：白影",
+  "iid": "FA_1802"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "风雪刀客：探寻",
+  "iid": "FA_1802"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "幸存幻术师：刀客",
+  "iid": "FA_1802"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "风雪刀客：中计",
+  "iid": "FA_1802"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "风雪刀客：最后的安排",
+  "iid": "FA_1802"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "白影6：封印",
+  "iid": "FA_1802"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_FengXueDaoKeALL_001",
+  "key": "风雪刀客的残存记忆",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "禁忌浊经：之一",
+  "iid": "FA_1803"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "禁忌浊经：之二",
+  "iid": "FA_1803"
+ },
+ {
+  "material": 0,
+  "item_type": 5,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "",
+  "key": "禁忌浊经：之三",
+  "iid": "FA_1803"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_ZhuoJingALL_001",
+  "key": "关于禁忌浊经的残存记忆",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 4,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Memo_LaoGenTou_001",
+  "key": "老根头的记忆之花",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_000",
+  "key": "铸魂道具占位",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_001",
+  "key": "鸽饲料",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_002",
+  "key": "离别悲歌",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_003_1",
+  "key": "拳心碎片1",
+  "iid": "TU_1302"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_003_2",
+  "key": "拳心碎片2",
+  "iid": "TU_1302"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_003",
+  "key": "灭世拳心",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_004",
+  "key": "戍边旗帜",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_005",
+  "key": "戍边诗集",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_006",
+  "key": "金色弹药",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_008",
+  "key": "鞋跟加固零件",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_010",
+  "key": "雷霆电核",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_014",
+  "key": "妙手心经",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_015",
+  "key": "烈焰的训练狮头",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_017",
+  "key": "义结金兰之歃血刀",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_018",
+  "key": "老旧的木制梳子",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_020",
+  "key": "锋锐乌金",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_021",
+  "key": "强韧弓弦",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_022",
+  "key": "舞者丝带",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_012_1",
+  "key": "残缺执念1",
+  "iid": "TU_0701"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_012_2",
+  "key": "残缺执念2",
+  "iid": "TU_0701"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_012",
+  "key": "痴者执念",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_024",
+  "key": "朴素的剑穗",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_011",
+  "key": "强化电锯",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_025",
+  "key": "铁杀面具",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_026_1",
+  "key": "宝鼎碎片1",
+  "iid": "TU_0901"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_026_2",
+  "key": "宝鼎碎片2",
+  "iid": "TU_0901"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_026_3",
+  "key": "宝鼎碎片3",
+  "iid": "TU_0901"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_026",
+  "key": "复原的宝鼎",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_029",
+  "key": "超合金镰头",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_030",
+  "key": "白河帮规",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_031",
+  "key": "强力水泵",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_033",
+  "key": "青铜精华",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_034",
+  "key": "六道门缉拿令",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_036",
+  "key": "工匠的工具组",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_037",
+  "key": "绣花鞋",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_038",
+  "key": "白山派头带",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_016_1",
+  "key": "蛇尸体1",
+  "iid": "TU_1101"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_016_2",
+  "key": "蛇尸体2",
+  "iid": "TU_1101"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_016_3",
+  "key": "蛇尸体3",
+  "iid": "TU_1101"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_016_4",
+  "key": "蛇尸体4",
+  "iid": "TU_1101"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_016",
+  "key": "蛇的记忆",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_042",
+  "key": "养护机油",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_043",
+  "key": "长明灯火",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_045",
+  "key": "合金钢片",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_046",
+  "key": "郎君的玉面",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_049",
+  "key": "忠义英雄像",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_054",
+  "key": "梦差的丝线残余",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_059",
+  "key": "暗魔天堡面具",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_058",
+  "key": "最初的混沌容器",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_065",
+  "key": "破碎龙体",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_066",
+  "key": "男孩全套旧衣物",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_066_1",
+  "key": "男孩的衣服",
+  "iid": "TU_18009"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_066_2",
+  "key": "男孩的裤子",
+  "iid": "TU_18009"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_066_3",
+  "key": "男孩的鞋",
+  "iid": "TU_18009"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_066_4",
+  "key": "男孩的帽子",
+  "iid": "TU_18009"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_068",
+  "key": "圣母头冠",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_071",
+  "key": "洞察之眼",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_072",
+  "key": "组织至高令牌",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_074",
+  "key": "苦叶寺经卷",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_075",
+  "key": "紫金之花",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_076",
+  "key": "不灭侠胆",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_055",
+  "key": "炎火之握",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_055_1",
+  "key": "冷却的炎火之握",
+  "iid": "TU_15001"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_055_2",
+  "key": "炽热炎火",
+  "iid": "TU_15001"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_009",
+  "key": "混沌双铁",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_009_1",
+  "key": "混沌残铁之一",
+  "iid": "TU_15002"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 1,
+  "name_key": "Item_Piece_TierUp_009_2",
+  "key": "混沌残铁之二",
+  "iid": "TU_15002"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_067",
+  "key": "魔杀令",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_069",
+  "key": "紫火缭绕的披风",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_047",
+  "key": "残留的头颅记忆",
+  "iid": "None"
+ },
+ {
+  "material": 0,
+  "item_type": 0,
+  "detail": 0,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_073",
+  "key": "少年回忆",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_053",
+  "key": "寒冰印",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_044",
+  "key": "犬类的记忆",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_032",
+  "key": "夜明珠",
+  "iid": "None"
+ },
+ {
+  "material": 3,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_035",
+  "key": "烧焦的掌门头颅",
+  "iid": "None"
+ },
+ {
+  "material": 4,
+  "item_type": 0,
+  "detail": 1,
+  "inum": 0,
+  "name_key": "Item_Weapon_TierUp_070",
+  "key": "义体之核",
+  "iid": "None"
+ }
+]

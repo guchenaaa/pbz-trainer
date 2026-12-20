@@ -1,0 +1,326 @@
+[
+ {
+  "id": "Hun_OutFit_Default",
+  "type": 4,
+  "name_key": "Appearance_Name_1",
+  "name": "黑伤（逃亡）"
+ },
+ {
+  "id": "Hun_OutFit_Climax",
+  "type": 4,
+  "name_key": "Weapon_001",
+  "name": "黑伤"
+ },
+ {
+  "id": "Hun_OutFit_MoTian",
+  "type": 4,
+  "name_key": "Appearance_Name_6",
+  "name": "传承"
+ },
+ {
+  "id": "Hun_OutFit_YaYu",
+  "type": 4,
+  "name_key": "Appearance_Name_3",
+  "name": "武林传说"
+ },
+ {
+  "id": "Hun_OutFit_FengXue",
+  "type": 4,
+  "name_key": "Appearance_Name_8",
+  "name": "风雪"
+ },
+ {
+  "id": "Hun_OutFit_ZhuiMing",
+  "type": 4,
+  "name_key": "Character_XG_34",
+  "name": "追命"
+ },
+ {
+  "id": "Hun_OutFit_GuYou",
+  "type": 4,
+  "name_key": "Appearance_Name_7",
+  "name": "故友"
+ },
+ {
+  "id": "Hun_OutFit_JiGuanMoQu",
+  "type": 4,
+  "name_key": "Appearance_Name_4",
+  "name": "机械魔躯"
+ },
+ {
+  "id": "Hun_OutFit_Climax_Hat",
+  "type": 4,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "普通服装",
+  "type": 0,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "10年前服装",
+  "type": 0,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "魔天套装",
+  "type": 0,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "HunBodyYaYu",
+  "type": 0,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "Hat_Default",
+  "type": 1,
+  "name_key": "Appearance_PlaceHold_4",
+  "name": "普通斗笠"
+ },
+ {
+  "id": "Hat_Default_Climax",
+  "type": 1,
+  "name_key": "Appearance_PlaceHold_4",
+  "name": "普通斗笠"
+ },
+ {
+  "id": "Hat_MoTian",
+  "type": 1,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "Hat_YaYu",
+  "type": 1,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "Hat_Fengxue",
+  "type": 1,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "DefaultHairStyle",
+  "type": 3,
+  "name_key": "Appearance_PlaceHold_6",
+  "name": "普通发型"
+ },
+ {
+  "id": "DefaultHairStyle_Seq",
+  "type": 3,
+  "name_key": "Appearance_PlaceHold_6",
+  "name": "普通发型"
+ },
+ {
+  "id": "HairStyle_Climax",
+  "type": 3,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "HairStyle_Climax_Seq",
+  "type": 3,
+  "name_key": "Appearance_PlaceHold_6",
+  "name": "普通发型"
+ },
+ {
+  "id": "HairStyle_MoTian",
+  "type": 3,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "HairStyle_MoTian_Seq",
+  "type": 3,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "Neck_Default",
+  "type": 5,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "Neck_Climax",
+  "type": 5,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "Neck_MoTian",
+  "type": 5,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "MeshBand_Default",
+  "type": 6,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "MeshBand_Climax",
+  "type": 6,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "MeshBand_MoTian",
+  "type": 6,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "HunBodyGuYou",
+  "type": 0,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "HunBodyZhuiMing",
+  "type": 0,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "HunBodyFengXue",
+  "type": 0,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "MeshBand_YaYu",
+  "type": 6,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "HairStyle_YaYu",
+  "type": 3,
+  "name_key": "Appearance_PlaceHold_6",
+  "name": "普通发型"
+ },
+ {
+  "id": "HairStyle_YaYu_Seq",
+  "type": 3,
+  "name_key": "Appearance_PlaceHold_6",
+  "name": "普通发型"
+ },
+ {
+  "id": "MeshBand_GuYou",
+  "type": 6,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "MeshBand_ZhuiMing",
+  "type": 6,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "MeshBand_FengXue",
+  "type": 6,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "Neck_YaYu",
+  "type": 5,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "HairStyle_GuYou",
+  "type": 3,
+  "name_key": "Appearance_PlaceHold_6",
+  "name": "普通发型"
+ },
+ {
+  "id": "HairStyle_GuYou_Seq",
+  "type": 3,
+  "name_key": "Appearance_PlaceHold_6",
+  "name": "普通发型"
+ },
+ {
+  "id": "HairStyle_ZhuiMing",
+  "type": 3,
+  "name_key": "Appearance_PlaceHold_6",
+  "name": "普通发型"
+ },
+ {
+  "id": "HairStyle_ZhuiMing_Seq",
+  "type": 3,
+  "name_key": "Appearance_PlaceHold_6",
+  "name": "普通发型"
+ },
+ {
+  "id": "HairStyle_FengXue",
+  "type": 3,
+  "name_key": "Appearance_PlaceHold_6",
+  "name": "普通发型"
+ },
+ {
+  "id": "HairStyle_FengXue_Seq",
+  "type": 3,
+  "name_key": "Appearance_PlaceHold_6",
+  "name": "普通发型"
+ },
+ {
+  "id": "Hat_GuYou",
+  "type": 1,
+  "name_key": "Appearance_PlaceHold_4",
+  "name": "普通斗笠"
+ },
+ {
+  "id": "Hat_ZhuiMing",
+  "type": 1,
+  "name_key": "Appearance_PlaceHold_4",
+  "name": "普通斗笠"
+ },
+ {
+  "id": "HunBodyJiGuanMoQu",
+  "type": 0,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "Neck_JiGuanMoQu",
+  "type": 5,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "HairStyle_JiGuanMoQu",
+  "type": 3,
+  "name_key": "Appearance_PlaceHold_6",
+  "name": "普通发型"
+ },
+ {
+  "id": "HairStyle_JiGuanMoQu_Seq",
+  "type": 3,
+  "name_key": "Appearance_PlaceHold_6",
+  "name": "普通发型"
+ },
+ {
+  "id": "BrowLashCard_Default",
+  "type": 7,
+  "name_key": "",
+  "name": ""
+ },
+ {
+  "id": "BrowLashCard_JiGuanMoQu",
+  "type": 7,
+  "name_key": "",
+  "name": ""
+ }
+]

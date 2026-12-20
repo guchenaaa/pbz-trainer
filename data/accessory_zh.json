@@ -1,0 +1,440 @@
+[
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_048",
+  "key": "Loot",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "QuestRumor_028",
+  "key": "SummonDuration",
+  "attr": 1
+ },
+ {
+  "max_refine": 2,
+  "name_key": "Item_Accessory_007",
+  "key": "PerfectFrame",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_023",
+  "key": "BreakRegen",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_022",
+  "key": "Execution",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_019",
+  "key": "Health",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_017",
+  "key": "Shachi",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_028",
+  "key": "ShachiRegen",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_055",
+  "key": "ShachiCool",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_020",
+  "key": "BreakRecover",
+  "attr": 1
+ },
+ {
+  "max_refine": 2,
+  "name_key": "Item_Accessory_067",
+  "key": "UltimateCharge",
+  "attr": 1
+ },
+ {
+  "max_refine": 2,
+  "name_key": "Item_Accessory_026",
+  "key": "SpiritShadow",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_001",
+  "key": "Attack",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_043",
+  "key": "ShachiAttack",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_016",
+  "key": "Stealth",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_057",
+  "key": "ExecutionSwitchCool",
+  "attr": 1
+ },
+ {
+  "max_refine": 2,
+  "name_key": "Item_Accessory_018",
+  "key": "Stance",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_004",
+  "key": "Deflect",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_005",
+  "key": "HeavyAttackCost",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_039",
+  "key": "HeavyAttackDamage",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_014",
+  "key": "HeavyAttackShachi",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_060",
+  "key": "EvadePhantom",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_047",
+  "key": "SwitchEndure",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_044",
+  "key": "UltimateBreak",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_009",
+  "key": "Double",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_010",
+  "key": "Long",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_008",
+  "key": "Tang",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_040",
+  "key": "LowShachi",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_045",
+  "key": "LowHealth",
+  "attr": 2
+ },
+ {
+  "max_refine": 2,
+  "name_key": "Item_Accessory_030",
+  "key": "Combo",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_032",
+  "key": "AnimMovement",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_056",
+  "key": "ActHit",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_037",
+  "key": "Counter",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_049",
+  "key": "Ranged",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_058",
+  "key": "Elemental",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_024",
+  "key": "Control",
+  "attr": 2
+ },
+ {
+  "max_refine": 2,
+  "name_key": "Item_Accessory_050",
+  "key": "HealthResistance",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_051",
+  "key": "TimerEndure",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_042",
+  "key": "BigHit",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "",
+  "key": "ActHitShachi",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_002",
+  "key": "BreakAttack",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_006",
+  "key": "ResistNonBreak",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_038",
+  "key": "Rider",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_012",
+  "key": "BreakShield",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_025",
+  "key": "ResistRanged",
+  "attr": 0
+ },
+ {
+  "max_refine": 2,
+  "name_key": "Item_Accessory_052",
+  "key": "ShachiWeapon",
+  "attr": 2
+ },
+ {
+  "max_refine": 2,
+  "name_key": "Item_Accessory_061",
+  "key": "MagicWeapon",
+  "attr": 1
+ },
+ {
+  "max_refine": 2,
+  "name_key": "Item_Accessory_041",
+  "key": "PowerWeapon",
+  "attr": 2
+ },
+ {
+  "max_refine": 2,
+  "name_key": "Item_Accessory_036",
+  "key": "RangedWeapon",
+  "attr": 1
+ },
+ {
+  "max_refine": 2,
+  "name_key": "Item_Accessory_046",
+  "key": "MartialWeapon",
+  "attr": 1
+ },
+ {
+  "max_refine": 2,
+  "name_key": "Item_Accessory_063",
+  "key": "ElementRegen",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_034",
+  "key": "Ignite",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_059",
+  "key": "Electrified",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_062",
+  "key": "Frost",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_033",
+  "key": "Bleed",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_054",
+  "key": "Poison",
+  "attr": 2
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_027",
+  "key": "ResistFire",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_053",
+  "key": "ResistThunder",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_064",
+  "key": "ResistIce",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_029",
+  "key": "ResistBleed",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_013",
+  "key": "ResistPoison",
+  "attr": 0
+ },
+ {
+  "max_refine": 2,
+  "name_key": "Item_Accessory_066",
+  "key": "Chaos",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_003",
+  "key": "Drink",
+  "attr": 0
+ },
+ {
+  "max_refine": 2,
+  "name_key": "Item_Accessory_035",
+  "key": "RandomDrink",
+  "attr": 1
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_031",
+  "key": "DrinkCost",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_015",
+  "key": "BreakDrink",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "Item_Accessory_068",
+  "key": "PoisonRegen",
+  "attr": 0
+ },
+ {
+  "max_refine": 2,
+  "name_key": "",
+  "key": "Summon",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "",
+  "key": "Regen",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "",
+  "key": "Resistance",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "",
+  "key": "PhysicalResistance",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "",
+  "key": "ElementalResistance",
+  "attr": 0
+ },
+ {
+  "max_refine": 1,
+  "name_key": "",
+  "key": "EasyExecution",
+  "attr": 0
+ }
+]

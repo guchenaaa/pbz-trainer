@@ -1,0 +1,1241 @@
+[
+ {
+  "eclass": "",
+  "name": "少年左殇",
+  "boss": true,
+  "key": "BP_Monster_ZuoShang_Young_Tutorial",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "组织冥主：左殇",
+  "boss": true,
+  "key": "BP_Monster_ZuoShang",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "鬼差火枪骑兵",
+  "boss": false,
+  "key": "BP_Monster_GuiChai_Black_Gun_Rider_HorseCartCombat_L",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "鬼差骑兵",
+  "boss": false,
+  "key": "BP_Monster_GuiChai_Black_TwinBlade_Rider_HorseCartCombat_L",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "猎杀者：追命（序章版）",
+  "boss": true,
+  "key": "BP_Monster_HookMan_HorseCartCombat",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "暴徒",
+  "boss": false,
+  "key": "BP_Monster_MaleThug_Sword_Blue",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "投掷暴徒",
+  "boss": false,
+  "key": "BP_Monster_MaleThug_Throw_Rock_Blue",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "长枪暴徒",
+  "boss": false,
+  "key": "BP_Monster_MaleThug_Spear_Blue",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "大盾暴徒",
+  "boss": false,
+  "key": "BP_Monster_MaleThug_BigShield",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "刀盾暴徒",
+  "boss": false,
+  "key": "BP_Monster_MaleThug_Sword_Blue_Shield",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "黄袍暴徒",
+  "boss": false,
+  "key": "BP_Monster_MaleThug_Club_Yellow",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "双斧暴徒",
+  "boss": false,
+  "key": "BP_Monster_MaleThug_TwinAxe",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "疯妇",
+  "boss": false,
+  "key": "BP_Monster_FemaleThug_Hoe",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "纵火疯妇",
+  "boss": false,
+  "key": "BP_Monster_FemaleThug_Molotov",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "双镐疯妇",
+  "boss": false,
+  "key": "BP_Monster_FemaleThug_TwinHoe",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "痴狂暴徒：残钢",
+  "boss": true,
+  "key": "BP_Monster_MobMan_Elite_Sword",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "斧老大：彭猛",
+  "boss": true,
+  "key": "BP_Monster_PengMeng_Axe",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "三张脸的诡异魔偶",
+  "boss": true,
+  "key": "BP_Monster_YuCong_FirstTime",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "爆弹客",
+  "boss": false,
+  "key": "BP_Monster_BombMan",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "活铜人.拳",
+  "boss": false,
+  "key": "BP_Monster_HuoTongRen_Fist",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "荆棘暴徒",
+  "boss": false,
+  "key": "BP_Monster_MaleThug_Club_Yellow_Shield",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "鬼差",
+  "boss": false,
+  "key": "BP_Monster_GuiChai_Black_TwinBlade",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "无面剑客",
+  "boss": false,
+  "key": "BP_Monster_HuaShan_Normal_White",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "无面枪兵",
+  "boss": false,
+  "key": "BP_Monster_SpearMan_Spear_White",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "羽弓客",
+  "boss": false,
+  "key": "BP_Monster_ArrowMan_Bow",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "追命：六绝凶镰",
+  "boss": true,
+  "key": "BP_Monster_HookMan_P2",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "新娘阿花",
+  "boss": true,
+  "key": "BP_Monster_AHua_GuiTouDao",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "活人偶清道夫",
+  "boss": true,
+  "key": "BP_Monster_Scavenger",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "灭法之法：寒岁",
+  "boss": true,
+  "key": "BP_Monster_QiShu_Bing",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "金面具黑衣人",
+  "boss": true,
+  "key": "BP_Monster_MoTian_LongZhu_01",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "暗魔天堡之主：魔渊",
+  "boss": true,
+  "key": "BP_Monster_MoTian",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "狂犬",
+  "boss": false,
+  "key": "BP_Monster_Dog",
+  "etype": 1
+ },
+ {
+  "eclass": "",
+  "name": "腐坏暴徒",
+  "boss": false,
+  "key": "BP_Monster_MaleThug_Axe_Corrupted",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "腐坏纵火狂",
+  "boss": false,
+  "key": "BP_Monster_MaleThug_Throw_Molotov_Corrupted",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "飞刀疯妇",
+  "boss": false,
+  "key": "BP_Monster_FemaleThug_Dart",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "腐坏疯妇",
+  "boss": false,
+  "key": "BP_Monster_FemaleThug_Fuhuai",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "山贼",
+  "boss": false,
+  "key": "BP_Monster_Bandit_Sword_ShieldBroken",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "山贼高手",
+  "boss": false,
+  "key": "BP_Monster_Bandit_Sword",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "马匪",
+  "boss": false,
+  "key": "BP_Monster_Bandit_Sword_Horse",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "狂焰山贼",
+  "boss": false,
+  "key": "BP_Monster_Bandit_Sword_Fire",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "飞贼",
+  "boss": false,
+  "key": "BP_Monster_FeiZei_Normal",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "火蒺藜飞贼",
+  "boss": false,
+  "key": "BP_Monster_FeiZei_ZongHuoZei",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "白河弟子（水行弟子）",
+  "boss": false,
+  "key": "BP_Monster_BaiheDisciple_Knife",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "乌鸦",
+  "boss": false,
+  "key": "BP_Monster_IllnessCrow_Claw",
+  "etype": 1
+ },
+ {
+  "eclass": "",
+  "name": "人屠子",
+  "boss": false,
+  "key": "BP_Monster_RenTuZi",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "白山女徒",
+  "boss": false,
+  "key": "BP_Monster_EMei_EMeiCi",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "“机灵鬼”",
+  "boss": false,
+  "key": "BP_Monster_Vessel_Child",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "驯犬客",
+  "boss": false,
+  "key": "BP_Monster_DogTamer",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "剑痴：花千笑",
+  "boss": true,
+  "key": "BP_Monster_HuaQianXIao",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "拳痴：铁狂",
+  "boss": true,
+  "key": "BP_Monster_LuanShi",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "亡命徒：荆野",
+  "boss": true,
+  "key": "BP_Monster_JingYe",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "双蛇夫人：白赤练",
+  "boss": true,
+  "key": "BP_Monster_ChiLian",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "白赤练：献祭之蛇",
+  "boss": true,
+  "key": "BP_Monster_ChiLian_P2",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "“憨哥哥”",
+  "boss": false,
+  "key": "BP_Monster_Vessel_Man",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "“村花姐”",
+  "boss": false,
+  "key": "BP_Monster_Vessel_Woman",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "“和事佬”",
+  "boss": false,
+  "key": "BP_Monster_Vessel_Elder",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "“癫秀才”",
+  "boss": false,
+  "key": "BP_Monster_Vessel_Vagrant",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "“村中长老”",
+  "boss": false,
+  "key": "BP_Monster_Vessel_Elder_Poison",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "“大娘亲”",
+  "boss": false,
+  "key": "BP_Monster_Vessel_Giant",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "阴体人偶",
+  "boss": false,
+  "key": "BP_Monster_FemaleDoll_Weaponless",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "阳体人偶",
+  "boss": false,
+  "key": "BP_Monster_MaleDoll_Weaponless",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "阳体人偶：上半身",
+  "boss": false,
+  "key": "BP_Monster_MaleDoll_Half_Up",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "阳体人偶：下半身",
+  "boss": false,
+  "key": "BP_Monster_MaleDoll_Half_Down",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "剑盾人偶",
+  "boss": false,
+  "key": "BP_Monster_FemaleDoll_Sword",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "枪盾人偶",
+  "boss": false,
+  "key": "BP_Monster_MaleDoll_QiangDun",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "守门人拙壁",
+  "boss": true,
+  "key": "BP_Monster_Zhuobi",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "苦叶寺：碧海大师残躯",
+  "boss": true,
+  "key": "BP_Monster_CanQu_BiHai",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "天玄派：毕远掌门残躯",
+  "boss": true,
+  "key": "BP_Monster_BiYuan",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "三号.乐师偶：“玉瓒”",
+  "boss": true,
+  "key": "BP_Monster_FemaleVessel_YuZan",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "灭法之法：炎茹",
+  "boss": true,
+  "key": "BP_Monster_QiShu_Huo",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "操偶师：荡秽",
+  "boss": true,
+  "key": "BP_Monster_Danghui",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "组织少主：沐小葵",
+  "boss": true,
+  "key": "BP_Monster_MuXiaoKui",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "沐小葵：铁玉女王",
+  "boss": true,
+  "key": "BP_Monster_MuXiaoKui_P2",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "少主护卫：玉妖",
+  "boss": true,
+  "key": "BP_Monster_Yuu",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "少主护卫：铁鬼",
+  "boss": true,
+  "key": "BP_Monster_TieGui",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "无面剑客队长",
+  "boss": false,
+  "key": "BP_Monster_HuaShan_Normal_Blue",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "无面枪兵队长",
+  "boss": false,
+  "key": "BP_Monster_SpearMan_Spear_Blue",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "无面枪骑兵",
+  "boss": false,
+  "key": "BP_Monster_SpearMan_Spear_Blue_Rider",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "失心医者",
+  "boss": false,
+  "key": "BP_Monster_MadDoctor",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "琴女人偶",
+  "boss": false,
+  "key": "BP_Monster_FemaleDoll_QinNv",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "歌女人偶",
+  "boss": false,
+  "key": "BP_Monster_FemaleDoll_GeNv",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "白山女探",
+  "boss": false,
+  "key": "BP_Monster_EMei_Crossbow",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "白山双刺护法",
+  "boss": false,
+  "key": "BP_Monster_EMei_ShuangCi",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "巨刃疯妇",
+  "boss": false,
+  "key": "BP_Monster_FemaleThug_BigKnife",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "白衣鬼差",
+  "boss": false,
+  "key": "BP_Monster_GuiChai_White",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "鬼差火枪手",
+  "boss": false,
+  "key": "BP_Monster_GuiChai_Black_Gun",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "哈哈哈",
+  "boss": false,
+  "key": "BP_Monster_DaTouWaWa_HaHaHa_Sword",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "嘿嘿嘿",
+  "boss": false,
+  "key": "BP_Monster_DaTouWaWa_HeiHeiHei_LingGu",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "哼哼哼",
+  "boss": false,
+  "key": "BP_Monster_DaTouWaWa_HengHengHeng_FengChe",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "鬼差队长：火流星",
+  "boss": true,
+  "key": "BP_Monster_GuiChai_Red",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "火流星：磷火意识",
+  "boss": true,
+  "key": "BP_Monster_GuiChai_Red_P2",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "鬼差高手：斩骑",
+  "boss": true,
+  "key": "BP_Monster_GuiChai_Yellow_MoDao",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "鬼差高手：勾魂",
+  "boss": true,
+  "key": "BP_Monster_GuiChai_Yellow_ShuangGou",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "火刀：祝原",
+  "boss": true,
+  "key": "BP_Monster_HuoDaoDuiZhang",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "火弓客",
+  "boss": false,
+  "key": "BP_Monster_ArrowMan_FireBow",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "血剑客",
+  "boss": false,
+  "key": "BP_Monster_HuaShan_Normal_Red",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "紫衣双剑客",
+  "boss": false,
+  "key": "BP_Monster_HuaShan_TwinSword",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "紫衣刀卫",
+  "boss": false,
+  "key": "BP_Monster_SpearMan_Purple",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "雷铳鬼差",
+  "boss": false,
+  "key": "BP_Monster_HuWei",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "野火鬼差",
+  "boss": false,
+  "key": "BP_Monster_GuiChai_Red_TwinBlade",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "白山剑护法",
+  "boss": false,
+  "key": "BP_Monster_EMei_Sword_DouLi",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "吼吼吼",
+  "boss": false,
+  "key": "BP_Monster_DaTouWaWa_HouHouHou",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "堕落将军武轩",
+  "boss": true,
+  "key": "BP_Monster_WuXuan",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "女妖骨婉约",
+  "boss": true,
+  "key": "BP_Monster_GuWanYue",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "神医：谢秋冬",
+  "boss": true,
+  "key": "BP_Monster_Maddoctor_Elite",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "水行帮主：游龙",
+  "boss": true,
+  "key": "BP_Monster_YouLong_SecondBrother",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "灭法之法：雷婷",
+  "boss": true,
+  "key": "BP_Monster_QiShu_Lei",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "组织高手：长鸿",
+  "boss": true,
+  "key": "BP_Monster_ChangHong_Spear",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "长鸿：雷电枪骑",
+  "boss": true,
+  "key": "BP_Monster_ChangHong_P2",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "舞狮尊主",
+  "boss": true,
+  "key": "BP_Monster_LionDancer",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "舞狮尊主：烈焰",
+  "boss": true,
+  "key": "BP_Monster_LionDancer_P2",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "重弩客——颜色，紫绿（重弩客）",
+  "boss": false,
+  "key": "BP_Monster_CrossBow",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "戎装疯妇",
+  "boss": false,
+  "key": "BP_Monster_FemaleThug_RongZhuang",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "吞噬尸体的小雪",
+  "boss": true,
+  "key": "BP_Monster_XiaoXue",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "巨锤客：万钧",
+  "boss": true,
+  "key": "BP_Monster_WanJun_JinGua",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "红衣女剑客",
+  "boss": true,
+  "key": "BP_Monster_EMei_Sword_Top",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "七星剑阵：大师兄",
+  "boss": true,
+  "key": "BP_Monster_HuaShan_Blue",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "大师兄的绝望剑意",
+  "boss": true,
+  "key": "BP_Monster_HuaShan_JianOu",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "软剑乌冷霜",
+  "boss": true,
+  "key": "BP_Monster_WuLengShuang",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "廿一号.剑偶：“玉璧”",
+  "boss": true,
+  "key": "BP_Monster_YuBi",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "猎人",
+  "boss": false,
+  "key": "BP_Monster_ArrowMan_Sword",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "金面",
+  "boss": false,
+  "key": "BP_Monster_GoldMaskMan",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "铁面",
+  "boss": false,
+  "key": "BP_Monster_IronMaskMan",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "癫狂暴徒铁杀",
+  "boss": true,
+  "key": "BP_Monster_MobMan_Elite",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "横刀：毕峰",
+  "boss": true,
+  "key": "BP_Monster_GreatBladeMan",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "疯婆子奎艳艳",
+  "boss": true,
+  "key": "BP_Monster_YanYan_Club",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "玉面郎君",
+  "boss": true,
+  "key": "BP_Monster_JadeMaskMan",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "昆仑叛教者：荒行子",
+  "boss": true,
+  "key": "BP_Monster_MBoss",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "荒行子：撕裂锯轮",
+  "boss": true,
+  "key": "BP_Monster_MBossVariants",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "白河钓者（水行钓者）",
+  "boss": false,
+  "key": "BP_Monster_BaiheDisciple_FishRod",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "白河网者（水行网者）",
+  "boss": false,
+  "key": "BP_Monster_BaiheDisciple_FishingNet",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "溺水贼",
+  "boss": false,
+  "key": "BP_Monster_FeiZei_NiShuiZei",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "水行潜者",
+  "boss": false,
+  "key": "BP_Monster_AquaKiller_YuCha",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "长刀水行潜者",
+  "boss": false,
+  "key": "BP_Monster_AquaKiller_ZhaoDao",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "毒爆客",
+  "boss": false,
+  "key": "BP_Monster_BombManPoison",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "活铁人.拳",
+  "boss": false,
+  "key": "BP_Monster_HuoTongRen_Iron_Fist",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "活铁人.刀",
+  "boss": false,
+  "key": "BP_Monster_HuoTongRen_Iron_jiuHuanDao",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "活铁人.棍",
+  "boss": false,
+  "key": "BP_Monster_HuoTongRen_iron_TongGun",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "鬼差高手：断肠",
+  "boss": true,
+  "key": "BP_Monster_GuiChai_Cyan_ShuangYue",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "灭法之法：蛊鹤",
+  "boss": true,
+  "key": "BP_Monster_QiShu_Du",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "悲痛欲绝的阿瑾",
+  "boss": true,
+  "key": "BP_Monster_HuaShan_RedTroop_BigBro",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "独眼弓客",
+  "boss": true,
+  "key": "BP_Monster_DuYanBoss",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "发狂的水行帮主：游龙",
+  "boss": true,
+  "key": "BP_Monster_YouLong_Harpoon",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "琴女烟千岁",
+  "boss": true,
+  "key": "BP_Monster_YanQianSui",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "影魅杀手",
+  "boss": false,
+  "key": "BP_Monster_YingMei",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "合金炮偶",
+  "boss": false,
+  "key": "BP_Monster_MaleDoll_Cannon",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "黄金刺杀偶",
+  "boss": false,
+  "key": "BP_Monster_FemaleDoll_Golden",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "铁齿伞偶",
+  "boss": false,
+  "key": "BP_Monster_FemaleDoll_TieChiSan",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "鬼枪盾偶",
+  "boss": false,
+  "key": "BP_Monster_MaleDoll_GuiQiangDun",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "画戟战偶",
+  "boss": false,
+  "key": "BP_Monster_MaleDoll_Ice",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "漂浮之头",
+  "boss": false,
+  "key": "BP_Monster_FemaleDoll_Head",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "幽怨女娃:呜呜呜",
+  "boss": false,
+  "key": "BP_Monster_DaTouWaWa_WuWuWu_Special",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "赤影骨刃：囚锋",
+  "boss": true,
+  "key": "BP_Monster_YingMei_RedShadowBoneBlade",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "十二号.偃月刀偶“玉鼎”",
+  "boss": true,
+  "key": "BP_Monster_FemaleVessel_YuDing",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "组织高手：雷当",
+  "boss": true,
+  "key": "BP_Monster_LeiDang",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "雷当：独臂虎",
+  "boss": true,
+  "key": "BP_Monster_LeiDang_P2",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "雪隐潜者",
+  "boss": false,
+  "key": "BP_Monster_SnowKiller_Sickle",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "寒冰乐师偶",
+  "boss": false,
+  "key": "BP_Monster_MaleDoll_YuGu",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "冰雪琴女",
+  "boss": false,
+  "key": "BP_Monster_FemaleDoll_QinNv_Ice",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "冰雪歌女",
+  "boss": false,
+  "key": "BP_Monster_FemaleDoll_GeNv_Ice",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "风雪刀客",
+  "boss": true,
+  "key": "BP_Monster_FengXueDaoKe",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "哇哇哇",
+  "boss": false,
+  "key": "BP_Monster_DaTouWaWa_WaWaWa_Ice",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "冰封人屠",
+  "boss": false,
+  "key": "BP_Monster_RenTuZi_Ice",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "冰爆客",
+  "boss": false,
+  "key": "BP_Monster_BombManIce",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "活金人.拳",
+  "boss": false,
+  "key": "BP_Monster_HuoJinRen_Fist",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "活金人.刀",
+  "boss": false,
+  "key": "BP_Monster_HuoJinRen_JiuHuanDao",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "活金人.棍",
+  "boss": false,
+  "key": "BP_Monster_HuoJinRen_TongGun",
+  "etype": 2
+ },
+ {
+  "eclass": "",
+  "name": "卅四号.混沌魔偶：“玉琮”",
+  "boss": true,
+  "key": "BP_Monster_YuCong_P1",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "“玉琮”：钢刃",
+  "boss": true,
+  "key": "BP_Monster_YuCong_WuLi",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "“玉琮”：寒冰",
+  "boss": true,
+  "key": "BP_Monster_YuCong_Bing",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "“玉琮”：混沌",
+  "boss": true,
+  "key": "BP_Monster_YuCong_HunDun",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "力者和锯者",
+  "boss": true,
+  "key": "BP_Monster_PowerMan",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "力者：石破天惊之态",
+  "boss": true,
+  "key": "BP_Monster_PowerMan_P2",
+  "etype": 3
+ },
+ {
+  "eclass": "",
+  "name": "梦差：冷荼",
+  "boss": true,
+  "key": "BP_Monster_LengTu",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "救苦救难梦华圣母娘娘",
+  "boss": true,
+  "key": "BP_Monster_MengHua",
+  "etype": 5
+ },
+ {
+  "eclass": "",
+  "name": "组织冥主：左殇（银发）",
+  "boss": true,
+  "key": "BP_Monster_ZuoShang_Ending",
+  "etype": 4
+ },
+ {
+  "eclass": "",
+  "name": "龙体左殇",
+  "boss": true,
+  "key": "BP_Monster_ZuoShang_P2",
+  "etype": 5
+ }
+]

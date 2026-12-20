@@ -1,0 +1,37 @@
+name: Build Portable EXE
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install build dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-build.txt
+      - name: Build portable folder
+        run: |
+          python -m PyInstaller --noconfirm --clean --onedir --windowed --name PBZTrainer --distpath release --workpath build_onedir --add-data "data;data" manager.py
+          Copy-Item settings.example.json release\PBZTrainer\settings.example.json
+      - name: Zip portable build
+        run: |
+          Compress-Archive -Path release\PBZTrainer -DestinationPath release\PBZTrainer-win64.zip -Force
+      - name: Publish latest release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Latest Build
+          body: Automatic build from the latest source.
+          files: release/PBZTrainer-win64.zip
+          make_latest: true
