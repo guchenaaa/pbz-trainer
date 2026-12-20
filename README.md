@@ -150,7 +150,7 @@ python tools\rpc.py eval --code 'return 1 + 1'
 
 ## 便携 EXE
 
-- 直接运行 `release\PBZTrainer\PBZTrainer.exe`，不需要通过 Python 调用管理器。
+- 直接运行 `release\影之刃零修改器\影之刃零修改器.exe`，不需要通过 Python 调用管理器。
 - 首次运行若没有找到 runtime，会在界面提示选择 `...\ue4ss\Mods\PBZTrainer\runtime`；也可以在 exe 同目录放置 `settings.json`（格式参考 `settings.example.json`）。
 - 重新构建：先安装 `requirements-build.txt`，再运行 `build_exe.ps1`；GitHub Actions 也会在每次推送后自动构建并更新 `latest` Release 的 `PBZTrainer-win64.zip`。
 - `loader/` 下的第三方 UE4SS 文件不纳入 GitHub 仓库。

@@ -22,11 +22,11 @@ jobs:
           python -m pip install -r requirements-build.txt
       - name: Build portable folder
         run: |
-          python -m PyInstaller --noconfirm --clean --onedir --windowed --name PBZTrainer --distpath release --workpath build_onedir --add-data "data;data" manager.py
-          Copy-Item settings.example.json release\PBZTrainer\settings.example.json
+          python -m PyInstaller --noconfirm --clean --onedir --windowed --name "影之刃零修改器" --icon "assets/app.ico" --distpath release --workpath build_onedir --add-data "data;data" --add-data "assets/app.ico;assets" manager.py
+          Copy-Item settings.example.json "release\影之刃零修改器\settings.example.json"
       - name: Zip portable build
         run: |
-          Compress-Archive -Path release\PBZTrainer -DestinationPath release\PBZTrainer-win64.zip -Force
+          Compress-Archive -Path "release\影之刃零修改器" -DestinationPath release\PBZTrainer-win64.zip -Force
       - name: Publish latest release
         uses: softprops/action-gh-release@v2
         with:

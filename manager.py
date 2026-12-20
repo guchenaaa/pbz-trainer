@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-影之刃零 修改器 2.2 —— 外部管理器，配合 UE4SS 模组 PBZTrainer 2.2。
+影之刃零修改器 2.2 —— 外部管理器，配合 UE4SS 模组 PBZTrainer 2.2。
 写 runtime/config.json，读 telemetry-*.jsonl / inventory.json / actors.json / discover.txt / parry-cmd.txt。
 仅使用 Python 标准库。
 """
@@ -494,7 +494,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         self.attr_cur = {}
         self.item_current = []
 
-        root.title("影之刃零 修改器")
+        root.title("影之刃零修改器")
         root.geometry("1180x780")
         root.minsize(980, 640)
         root.configure(bg=BG)
@@ -594,7 +594,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         header = tk.Frame(main, bg=CARD, height=56)
         header.pack(fill="x")
         header.pack_propagate(False)
-        tk.Label(header, text="影之刃零 修改器", bg=CARD, fg=ACCENT, font=(FONT, 14, "bold")).pack(side="left", padx=18)
+        tk.Label(header, text="影之刃零修改器", bg=CARD, fg=ACCENT, font=(FONT, 14, "bold")).pack(side="left", padx=18)
         self.page_title = tk.Label(header, text="", bg=CARD, fg=TEXT, font=(FONT, 11))
         self.page_title.pack(side="left", padx=10)
         tk.Label(header, text=self.version_warn, bg=CARD, fg="#c0392b", font=(FONT, 9)).pack(side="right", padx=14)
@@ -2036,6 +2036,12 @@ def main():
     args = parser.parse_args()
 
     root = tk.Tk()
+    try:
+        icon = os.path.join(BUNDLE_DIR, "assets", "app.ico")
+        if os.path.isfile(icon):
+            root.iconbitmap(icon)
+    except Exception:
+        pass
     root.withdraw()
     ok, mutex = acquire_single_instance()
     if not ok:
