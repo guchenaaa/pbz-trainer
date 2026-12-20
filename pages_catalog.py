@@ -49,12 +49,23 @@ class CatalogMixin:
             item_id = str(rec.get("id") or "")
             if not item_id:
                 continue
-            name = self.loc.get(name_key) or name_key or item_id
+            localized = self.loc.get(name_key) if name_key else ""
+            if localized:
+                name = localized
+                has_name = True
+            else:
+                category = self._catalog_category(rec)
+                seq = len(out) + 1
+                if "placeholder" in item_id.lower():
+                    name = "占位物品 %03d" % seq
+                else:
+                    name = "未命名%s %03d" % (category, seq)
+                has_name = False
             out.append({
                 "id": item_id,
                 "name": name,
                 "name_key": name_key,
-                "has_name": bool(name_key),
+                "has_name": has_name,
                 "type": rec.get("type"),
                 "detail": rec.get("detail"),
                 "material": rec.get("material"),
@@ -150,8 +161,8 @@ class CatalogMixin:
         self.catalog_filtered = out
         self.catalog_listbox.delete(0, tk.END)
         for rec in out:
-            self.catalog_listbox.insert(tk.END, "%s  [%s]  (%s)" % (
-                rec.get("name"), rec.get("category"), rec.get("id")))
+            self.catalog_listbox.insert(tk.END, "%s  [%s]" % (
+                rec.get("name"), rec.get("category")))
         self.catalog_count_var.set("图鉴 %d 条 · 显示 %d 条" % (len(self.catalog_data), len(out)))
 
     def _catalog_selected(self, _event=None):
@@ -159,9 +170,10 @@ class CatalogMixin:
         if not sel or sel[0] >= len(self.catalog_filtered):
             return
         rec = self.catalog_filtered[sel[0]]
-        self.catalog_detail_var.set('名称：%s\n编号：%s\n分类：%s\n类型：%s / 详情：%s / 材料类型：%s\n名称键：%s' % (
-            rec.get("name"), rec.get("id"), rec.get("category"), rec.get("type"),
-            rec.get("detail"), rec.get("material"), rec.get("name_key") or "-"))
+        source = "游戏已提供中文名称" if rec.get("has_name") else "游戏数据表未提供中文名称，已使用中文占位名"
+        self.catalog_detail_var.set("名称：%s\n分类：%s\n等级：%s\n说明：%s" % (
+            rec.get("name"), rec.get("category"), rec.get("level"),
+            source))
 
     def _catalog_add_selected(self):
         sel = self.catalog_listbox.curselection()
