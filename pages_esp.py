@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""ESP 叠加层：读取 telemetry 相机 + actors.json，把敌人/NPC/任务/物品投影到游戏画面上。"""
+"""透视 叠加层：读取 telemetry 相机 + actors.json，把敌人/人物/任务/物品投影到游戏画面上。"""
 import ctypes
 import json
 import math
@@ -249,7 +249,7 @@ class EspMixin:
         self.esp_show_item = tk.BooleanVar(value=True)
         self.esp_show_radar = tk.BooleanVar(value=True)
         self.esp_range_var = tk.StringVar(value="150")
-        self.esp_status_var = tk.StringVar(value="未开启：勾选“启用 ESP 叠加层”后显示")
+        self.esp_status_var = tk.StringVar(value="未开启：勾选“启用透视叠加层”后显示")
         self.esp_win = None
         self.esp_canvas = None
         self.esp_last_scan = 0.0
@@ -258,17 +258,17 @@ class EspMixin:
         self.esp_last_heartbeat = 0.0
 
         f = tk.Frame(self.content, bg=BG)
-        tk.Label(f, text="ESP 叠加层", bg=BG, fg=TEXT, font=(FONT, 13, "bold")).pack(anchor="w")
-        tk.Label(f, text="读取当前感知到的相机与场景 Actor，把目标投影为屏幕标记；只读数据，不改游戏状态。",
+        tk.Label(f, text="透视叠加层", bg=BG, fg=TEXT, font=(FONT, 13, "bold")).pack(anchor="w")
+        tk.Label(f, text="读取当前相机的场景角色，将目标投影为屏幕标记；只读数据，不修改游戏状态。",
                  bg=BG, fg=MUTED, font=(FONT, 9)).pack(anchor="w", pady=(2, 8))
         card = tk.Frame(f, bg=CARD, highlightbackground=BORDER, highlightthickness=1)
         card.pack(fill="x")
-        tk.Checkbutton(card, text="启用 ESP 叠加层（游戏内按游戏全屏覆盖，鼠标穿透）",
+        tk.Checkbutton(card, text="启用透视叠加层（游戏内全屏覆盖，鼠标穿透）",
                        variable=self.esp_enabled_var, command=self._esp_toggle,
                        bg=CARD, activebackground=CARD, font=(FONT, 10)).pack(anchor="w", padx=14, pady=(12, 6))
         row = tk.Frame(card, bg=CARD)
         row.pack(anchor="w", padx=14, pady=4)
-        for label, var in (("敌人", self.esp_show_enemy), ("NPC", self.esp_show_npc),
+        for label, var in (("敌人", self.esp_show_enemy), ("人物", self.esp_show_npc),
                            ("任务/机关", self.esp_show_quest), ("物品/铃铛", self.esp_show_item),
                            ("小地图（雷达）", self.esp_show_radar)):
             tk.Checkbutton(row, text=label, variable=var, command=self._esp_redraw,
@@ -281,8 +281,8 @@ class EspMixin:
                   relief="flat", padx=10).pack(side="left", padx=6)
         tk.Label(f, textvariable=self.esp_status_var, bg=BG, fg=MUTED, font=(FONT, 9),
                  wraplength=900, justify="left").pack(anchor="w", pady=8)
-        tk.Label(f, text="说明：ESP 开启时通过 RPC 启动一个 16ms 的游戏内循环：缓存相关 Actor 引用，约每 4 秒重扫一次场景，位置/相机写入 esp3.json；\n"
-                         "管理器以 16ms 读取并重绘。只更新已发现的 Actor；“立即扫描目标”让循环重新扫描场景。Monster→敌人，BP_NPC*→NPC，Flow/Quest→任务，Bell/Item/Pickup→物品。",
+        tk.Label(f, text="说明：开启透视后通过通信启动一个 16 毫秒的游戏内循环：缓存相关角色引用，约每 4 秒重扫一次场景，位置与相机数据写入透视数据文件；\n"
+                         "管理器以 16 毫秒读取并重绘。只更新已发现的角色；“立即扫描目标”会让循环重新扫描场景。",
                  bg=BG, fg=MUTED, font=(FONT, 8), justify="left").pack(anchor="w")
         self.root.after(150, self._esp_tick)
         return f
@@ -325,11 +325,11 @@ class EspMixin:
 
     def _esp_loop_started(self, res):
         if not res.get("ok"):
-            self.esp_status_var.set("ESP 数据循环启动失败：" + str(res.get("error")))
+            self.esp_status_var.set("透视数据循环启动失败：" + str(res.get("error")))
         elif str(res.get("value")) == "already":
-            self.esp_status_var.set("ESP 数据循环已在运行")
+            self.esp_status_var.set("透视数据循环已在运行")
         else:
-            self.esp_status_var.set("ESP 数据循环已启动")
+            self.esp_status_var.set("透视数据循环已启动")
 
     def _esp_load_data(self):
         self._esp_new_data = False
@@ -380,7 +380,7 @@ class EspMixin:
         self.esp_data_mtime = 0.0
         self.esp_last_heartbeat = time.time()
         self._esp_request_scan()
-        self.esp_status_var.set("ESP 已开启，正在启动数据循环...")
+        self.esp_status_var.set("透视已开启，正在启动数据循环...")
         self._rpc_enqueue_eval(ESP_LOOP_CODE, self._esp_loop_started, 20.0)
         self.root.after(350, focus_game_window)
 
@@ -394,7 +394,7 @@ class EspMixin:
                 pass
         self.esp_win = None
         self.esp_canvas = None
-        self.esp_status_var.set("ESP 已关闭")
+        self.esp_status_var.set("透视已关闭")
 
     def _esp_redraw(self):
         if self.esp_win is not None:
@@ -402,10 +402,10 @@ class EspMixin:
 
     def _esp_scan_now(self):
         if self.esp_win is None:
-            self.esp_status_var.set("先勾选“启用 ESP 叠加层”，再扫描目标")
+            self.esp_status_var.set("先勾选“启用透视叠加层”，再扫描目标")
             return
         self._esp_request_scan()
-        self.esp_status_var.set("已请求重新扫描场景 Actor...")
+        self.esp_status_var.set("已请求重新扫描场景角色...")
 
     def _esp_tick(self):
         try:
@@ -464,7 +464,7 @@ class EspMixin:
         data = getattr(self, "esp_data", None) or {}
         cam = data.get("camera")
         if not isinstance(cam, dict) or not cam.get("location"):
-            self.esp_status_var.set("ESP 已开启：等待 esp.json 数据...")
+            self.esp_status_var.set("透视已开启：等待透视数据...")
             return
         try:
             canvas.delete("all")
@@ -564,7 +564,7 @@ class EspMixin:
             counts[cat] += 1
         if self.esp_show_radar.get():
             self._esp_draw_radar(canvas, w, h, cam, player, actors)
-        self.esp_status_var.set("ESP 显示 %d 个目标（敌 %d / NPC %d / 任务 %d / 物品 %d）" % (
+        self.esp_status_var.set("透视显示 %d 个目标（敌人 %d / 人物 %d / 任务 %d / 物品 %d）" % (
             drawn, counts["enemy"], counts["npc"], counts["quest"], counts["item"]))
 
     def _esp_draw_radar(self, canvas, w, h, cam, player, actors):
@@ -581,7 +581,7 @@ class EspMixin:
                            outline="#8fc7ff", width=2)
         canvas.create_line(cx - radius, cy, cx + radius, cy, fill="#45627f")
         canvas.create_line(cx, cy - radius, cx, cy + radius, fill="#45627f")
-        canvas.create_text(cx, cy - radius - 16, text="小地图 100m", fill="#b9dcff", font=(FONT, 8))
+        canvas.create_text(cx, cy - radius - 16, text="小地图 100米", fill="#b9dcff", font=(FONT, 8))
         canvas.create_oval(cx - 3, cy - 3, cx + 3, cy + 3, fill="#ffffff", outline="#ffffff")
         sin_y, cos_y = math.sin(yaw), math.cos(yaw)
         for a in actors:

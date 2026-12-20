@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Buff 状态管理：使用 DT_BuffStatus 行与已加载的 GE 类。"""
+"""状态效果管理：使用 DT_BuffStatus 行与已加载的 效果类。"""
 import json
 import os
 import tkinter as tk
@@ -22,10 +22,10 @@ NAME_MAP = {
     "GE_HeiMoShang_RebornLoseHealth_C": "黑魔伤·复生失血",
     "GE_Hun_HeiMoShang_Buff_C": "黑魔伤·武器增益",
     "GE_Hun_HeiMoShang_Buff_Infinity_C": "黑魔伤·无限增益",
-    "GE_Weapon_Long_Buff_Lv1_C": "长兵·武器增益 Lv1",
-    "GE_Weapon_Long_Buff_Lv2_C": "长兵·武器增益 Lv2",
-    "GE_Weapon_Long_Buff_Lv3_C": "长兵·武器增益 Lv3",
-    "GE_Weapon_Tang_Buff_Lv1_C": "唐门·武器增益 Lv1",
+    "GE_Weapon_Long_Buff_Lv1_C": "长兵·武器增益 等级1",
+    "GE_Weapon_Long_Buff_Lv2_C": "长兵·武器增益 等级2",
+    "GE_Weapon_Long_Buff_Lv3_C": "长兵·武器增益 等级3",
+    "GE_Weapon_Tang_Buff_Lv1_C": "唐门·武器增益 等级1",
     "GE_Weapon_Double_Buff_C": "双武器·增益",
     "GE_BaiYing_Buff_C": "白鹰·武器增益",
     "GE_Medicine_Buff_08_Sub_01_C": "药品·增益 08-01",
@@ -44,20 +44,20 @@ NAME_MAP = {
     "GE_Medicine_RemoveDebuff_HealthRegen_C": "药品·净除减益并回血",
     "GE_Medicine_KuYeLu_HealthRegen_C": "药品·枯叶露回血",
     "GE_Medicine_LingYao_ShachiRegen_C": "药品·灵药杀气回复",
-    "GE_Accessory_Execution_Effect_C": "饰品·处决增益 Lv1",
-    "GE_Accessory_Execution_Effect_Lv2_C": "饰品·处决增益 Lv2",
-    "GE_Accessory_Combo_DamageBuff_Lv1_C": "饰品·连招伤害增益 Lv1",
-    "GE_Accessory_Combo_DamageBuff_Lv2_C": "饰品·连招伤害增益 Lv2",
-    "GE_Accessory_Combo_DamageBuff_Lv3_C": "饰品·连招伤害增益 Lv3",
+    "GE_Accessory_Execution_Effect_C": "饰品·处决增益 等级1",
+    "GE_Accessory_Execution_Effect_Lv2_C": "饰品·处决增益 等级2",
+    "GE_Accessory_Combo_DamageBuff_Lv1_C": "饰品·连招伤害增益 等级1",
+    "GE_Accessory_Combo_DamageBuff_Lv2_C": "饰品·连招伤害增益 等级2",
+    "GE_Accessory_Combo_DamageBuff_Lv3_C": "饰品·连招伤害增益 等级3",
     "GE_Accessory_Combo_Cooldown_C": "饰品·连招冷却",
-    "GE_Accessory_Counter_Effect_C": "饰品·反击增益 Lv1",
-    "GE_Accessory_Counter_Effect_Lv2_C": "饰品·反击增益 Lv2",
-    "GE_Accessory_Bleed_Lv1_C": "饰品·流血 Lv1",
-    "GE_Accessory_Bleed_Lv2_C": "饰品·流血 Lv2",
+    "GE_Accessory_Counter_Effect_C": "饰品·反击增益 等级1",
+    "GE_Accessory_Counter_Effect_Lv2_C": "饰品·反击增益 等级2",
+    "GE_Accessory_Bleed_Lv1_C": "饰品·流血 等级1",
+    "GE_Accessory_Bleed_Lv2_C": "饰品·流血 等级2",
     "GE_Accessory_TimerEndure_Effect_C": "饰品·限时霸体",
-    "GE_Weapon_Tang_ShunSha_Lv1_C": "唐门·瞬杀 Lv1",
-    "GE_Weapon_Tang_ShunSha_Lv2_C": "唐门·瞬杀 Lv2",
-    "GE_Weapon_Tang_ShunSha_Lv3_C": "唐门·瞬杀 Lv3",
+    "GE_Weapon_Tang_ShunSha_Lv1_C": "唐门·瞬杀 等级1",
+    "GE_Weapon_Tang_ShunSha_Lv2_C": "唐门·瞬杀 等级2",
+    "GE_Weapon_Tang_ShunSha_Lv3_C": "唐门·瞬杀 等级3",
     "GE_InflictionDecrementOffCombat_C": "脱战异常衰减",
     "GE_Weapon_Tang_CanBuff_C": "唐门·武器增益状态",
     "GE_Weapon_Tang_Combo_01_C": "唐门·连招印记 1",
@@ -65,10 +65,10 @@ NAME_MAP = {
     "GE_ShachiWeapon_BrutalAxe_Charge_C": "蛮斧·蓄力",
     "GE_ShachiWeapon_BrutalAxe_RunCharge_C": "蛮斧·奔跑蓄力",
     "GE_ShachiWeapon_BrutalAxe_RunCharge_Combo_C": "蛮斧·奔跑蓄力连招",
-    "GE_Accessory_Attack_Lv1_C": "饰品·攻击 Lv1",
-    "GE_Accessory_ActHit_Lv1_C": "饰品·命中增益 Lv1",
-    "GE_Accessory_BreakAttack_Lv1_C": "饰品·破甲攻击 Lv1",
-    "GE_Accessory_Loot_Lv1_C": "饰品·聚宝盆 Lv1",
+    "GE_Accessory_Attack_Lv1_C": "饰品·攻击 等级1",
+    "GE_Accessory_ActHit_Lv1_C": "饰品·命中增益 等级1",
+    "GE_Accessory_BreakAttack_Lv1_C": "饰品·破甲攻击 等级1",
+    "GE_Accessory_Loot_Lv1_C": "饰品·聚宝盆 等级1",
     "GE_Talent_EnableDashDuringLightAttack_C": "天赋·轻攻击可冲刺",
     "GE_Talent_DecreaseStanceShachiCost_C": "天赋·架势杀气消耗降低",
     "GE_AddMedcineTime_C": "药品时间延长",
@@ -131,7 +131,7 @@ class BuffMixin:
         self.buff_search_var = tk.StringVar(value="")
         self.buff_filter_var = tk.StringVar(value="全部")
         self.buff_count_var = tk.StringVar(value="读取中...")
-        self.buff_detail_var = tk.StringVar(value="选择一个 Buff / 状态")
+        self.buff_detail_var = tk.StringVar(value="选择一个 状态效果")
         self.buff_status_var = tk.StringVar(value="")
 
         f = tk.Frame(self.content, bg=BG)
@@ -169,7 +169,7 @@ class BuffMixin:
         right = tk.Frame(body, bg=CARD, width=380, highlightbackground=BORDER, highlightthickness=1)
         right.pack(side="left", fill="y", padx=(10, 0))
         right.pack_propagate(False)
-        tk.Label(right, text="Buff / 状态", bg=CARD, fg=TEXT, font=(FONT, 11, "bold")).pack(anchor="w", padx=12, pady=(12, 4))
+        tk.Label(right, text="状态效果", bg=CARD, fg=TEXT, font=(FONT, 11, "bold")).pack(anchor="w", padx=12, pady=(12, 4))
         tk.Label(right, textvariable=self.buff_detail_var, bg=CARD, fg=MUTED, font=(FONT, 9),
                  wraplength=350, justify="left").pack(anchor="w", padx=12)
         btns = tk.Frame(right, bg=CARD)
@@ -184,7 +184,7 @@ class BuffMixin:
                  wraplength=350, justify="left").pack(anchor="w", padx=12, pady=(4, 0))
         tk.Button(right, text="查看当前激活状态", command=self._buff_open_active, bg="#e8eefb", fg=TEXT,
                   relief="flat", padx=12, pady=4).pack(anchor="w", padx=12, pady=(8, 0))
-        tk.Label(right, text="从 DT_BuffStatus 读取。只操作运行期已加载的 GE 类。应用走 pawn.ApplyGameplayEffect(Class)；移除走 ASC.RemoveActiveGameplayEffectBySourceEffect(Class, ASC, -1)；层数用 GetGameplayEffectCount(Class, ASC, false)。",
+        tk.Label(right, text="从增益状态数据表读取。只操作运行期已加载的效果类，支持应用效果、移除效果和查询层数。",
                  bg=CARD, fg=MUTED, font=(FONT, 8), wraplength=350, justify="left").pack(anchor="w", padx=12, pady=(8, 0))
         return f
 
@@ -225,14 +225,14 @@ class BuffMixin:
         if not sel or sel[0] >= len(self.buff_filtered):
             return
         rec = self.buff_filtered[sel[0]]
-        self.buff_detail_var.set("名称：%s\n类型：%s\nGE 类：%s\n行：%s\nChargeID：%s\n路径：%s" % (
+        self.buff_detail_var.set("名称：%s\n类型：%s\n效果类：%s\n行：%s\n充能编号：%s\n路径：%s" % (
             rec.get("name"), "减益" if rec.get("debuff") else "增益", rec.get("class_name"),
             rec.get("row"), rec.get("charge") or "-", rec.get("path")))
 
     def _buff_apply_selected(self):
         sel = self.buff_listbox.curselection()
         if not sel or sel[0] >= len(self.buff_filtered):
-            messagebox.showinfo("提示", "先选择一个 Buff 状态")
+            messagebox.showinfo("提示", "先选择一个 状态效果")
             return
         rec = self.buff_filtered[sel[0]]
         cls_name = rec.get("class_name")
@@ -289,7 +289,7 @@ return { ok = true, count = count }
     def _buff_remove_selected(self):
         sel = self.buff_listbox.curselection()
         if not sel or sel[0] >= len(self.buff_filtered):
-            messagebox.showinfo("提示", "先选择一个 Buff 状态")
+            messagebox.showinfo("提示", "先选择一个 状态效果")
             return
         rec = self.buff_filtered[sel[0]]
         cls_name = rec.get("class_name")
@@ -349,7 +349,7 @@ return { ok = true, count_before = cb, count_after = ca }
             self.buff_status_var.set("已发送移除：%s" % name)
 
     def _buff_refresh_loaded(self):
-        self.buff_status_var.set("正在扫描运行期已加载的 GE 类...")
+        self.buff_status_var.set("正在扫描运行期已加载的 效果类...")
         code = r'''
 local loaded = {}
 ForEachUObject(function(obj)
@@ -377,12 +377,12 @@ return loaded
             if loaded:
                 n += 1
         self._refresh_buff_list()
-        self.buff_status_var.set("已刷新：当前 %d 个状态 GE 类已加载" % n)
+        self.buff_status_var.set("已刷新：当前 %d 个状态 效果类已加载" % n)
 
     def _buff_query_selected(self):
         sel = self.buff_listbox.curselection()
         if not sel or sel[0] >= len(self.buff_filtered):
-            messagebox.showinfo("提示", "先选择一个 Buff 状态")
+            messagebox.showinfo("提示", "先选择一个 状态效果")
             return
         rec = self.buff_filtered[sel[0]]
         cls_name = rec.get("class_name")
@@ -449,7 +449,7 @@ return { ok = true, count = okc and c or nil, active_count = active_count }
             except tk.TclError:
                 pass
         win = tk.Toplevel(self.root)
-        win.title("当前激活的 Buff / 状态")
+        win.title("当前激活的 状态效果")
         win.geometry("700x470")
         win.configure(bg=BG)
         self.buff_active_win = win
@@ -465,7 +465,7 @@ return { ok = true, count = okc and c or nil, active_count = active_count }
         filter_box.bind("<<ComboboxSelected>>", lambda _e: self._buff_active_apply_filter())
         tk.Button(top, text="刷新", command=self._buff_active_refresh, bg="#e8eefb", fg=TEXT,
                   relief="flat", padx=10).pack(side="right")
-        tk.Button(top, text="移除所选（按 GE 类）", command=self._buff_active_remove,
+        tk.Button(top, text="移除所选（按 效果类）", command=self._buff_active_remove,
                   bg="#fff1e6", fg=TEXT, relief="flat", padx=10).pack(side="right", padx=6)
         tk.Button(top, text="清除全部临时", command=self._buff_active_remove_temporary,
                   bg="#fff1e6", fg=TEXT, relief="flat", padx=10).pack(side="right", padx=6)
@@ -572,7 +572,7 @@ return { count = n, effects = out }
             if isinstance(dur, (int, float)) and dur < 0:
                 dur_text = "∞"
             elif isinstance(dur, (int, float)):
-                dur_text = "%.2fs" % dur
+                dur_text = "%.2f秒" % dur
             else:
                 dur_text = "?"
             inh = "  [已抑制]" if eff.get("inhibited") else ""

@@ -123,7 +123,7 @@ class CatalogMixin:
                   relief="flat", padx=12, pady=4).pack(anchor="w", padx=12, pady=10)
         tk.Label(right, textvariable=self.catalog_status_var, bg=CARD, fg=MUTED, font=(FONT, 8),
                  wraplength=340, justify="left").pack(anchor="w", padx=12, pady=(4, 0))
-        tk.Label(right, text="图鉴来自游戏 DataTable 与运行期背包 ID；“添加全部”只处理有名称的条目（每种 1 个）。",
+        tk.Label(right, text="图鉴来自游戏数据表与运行期背包编号；可批量添加图鉴物品（每种 1 个），勾选“含无名称条目”后一并添加无名称条目。",
                  bg=CARD, fg=MUTED, font=(FONT, 8), wraplength=340, justify="left").pack(anchor="w", padx=12, pady=(8, 0))
         return f
 
@@ -159,7 +159,7 @@ class CatalogMixin:
         if not sel or sel[0] >= len(self.catalog_filtered):
             return
         rec = self.catalog_filtered[sel[0]]
-        self.catalog_detail_var.set("名称：%s\nID：%s\n分类：%s\n类型：%s / 详情：%s / 材料类型：%s\n名称键：%s" % (
+        self.catalog_detail_var.set('名称：%s\n编号：%s\n分类：%s\n类型：%s / 详情：%s / 材料类型：%s\n名称键：%s' % (
             rec.get("name"), rec.get("id"), rec.get("category"), rec.get("type"),
             rec.get("detail"), rec.get("material"), rec.get("name_key") or "-"))
 

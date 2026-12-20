@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""影之刃零修改器进阶页面：成就、任务、装备强化、外观、召唤/Boss。作为 App 的 mixin 使用。"""
+"""影之刃零修改器进阶页面：成就、任务、装备强化、外观、召唤/首领。作为 App 的 mixin 使用。"""
 import json
 import os
 import time
@@ -88,7 +88,7 @@ class AdvancedPagesMixin:
                     os.remove(os.path.join(self.runtime, "rpc.json"))
                 except OSError:
                     pass
-                cb({"ok": False, "error": "RPC 超时（游戏未运行/暂停或模组未加载）"})
+                cb({"ok": False, "error": "通信 超时（游戏未运行/暂停或模组未加载）"})
             return
         if self.rpc_queue:
             code, cb, timeout = self.rpc_queue.pop(0)
@@ -130,7 +130,7 @@ class AdvancedPagesMixin:
         btns.pack(anchor="w", padx=12, pady=12)
         tk.Button(btns, text="解锁选中", command=lambda: self.ach_action("unlock"), bg=ACCENT, fg="white", relief="flat", padx=12, pady=4).pack(side="left")
         tk.Button(btns, text="移除选中", command=lambda: self.ach_action("remove"), bg="#e8eefb", fg=TEXT, relief="flat", padx=12, pady=4).pack(side="left", padx=6)
-        tk.Label(right, text="可多选。移除会同时清理本地存档与 Steam 缓存进度；若游戏内缓存未刷新，重新读档后一致。",
+        tk.Label(right, text="可多选。移除会同时清理本地存档与 平台 缓存进度；若游戏内缓存未刷新，重新读档后一致。",
                  bg=CARD, fg=MUTED, font=(FONT, 8), wraplength=300, justify="left").pack(anchor="w", padx=12)
         return f
 
@@ -201,7 +201,7 @@ return out
             return
         it, unlocked = self.ach_filtered[sel[0]]
         st = self.ach_states.get(it["id"]) or {}
-        self.ach_detail_var.set("%s\n%s\nID：%s\n状态：%s  进度：%s%%" % (
+        self.ach_detail_var.set('%s\n%s\n编号：%s\n状态：%s  进度：%s%%' % (
             it.get("name"), it.get("desc", ""), it["id"],
             "已解锁" if unlocked else "未解锁", _fmt_num(st.get("progress", 0))))
 
@@ -338,7 +338,7 @@ return { ok = true }
                   relief="flat", padx=12, pady=4).pack(anchor="w", padx=12, pady=(0, 8))
         tk.Button(right, text="重新开始所选任务（实验）", command=self._quest_restart_selected, bg="#fff1e6", fg=TEXT,
                   relief="flat", padx=12, pady=4).pack(anchor="w", padx=12, pady=(0, 8))
-        tk.Label(right, text="整任务走 FinishQuest(QuestClass, true)；分支走 FinishQuestBranch(QuestClass, BranchIDs, true)。完成后刷新。",
+        tk.Label(right, text="整任务与分支分别调用游戏内的完成接口，完成后刷新。",
                  bg=CARD, fg=MUTED, font=(FONT, 8), wraplength=330, justify="left").pack(anchor="w", padx=12, pady=(0, 8))
         return f
 
@@ -377,7 +377,7 @@ for _, q in ipairs(asList(PBZ.safe(function() return comp:GetQuests() end))) do
       if br and PBZ.isValid(br) then
         branch_items[#branch_items + 1] = {
           index = bi,
-          id = PBZ.safe(function() return br.ID:ToString() end) or "",
+          id = PBZ.safe(function() return br.编号:ToString() end) or "",
           desc_key = PBZ.safe(function() return br.FlowLocDesc.Key:ToString() end) or "",
           target_key = PBZ.safe(function() return br.FlowLocTarget.Key:ToString() end) or "",
           state = PBZ.safe(function() return br:GetBranchState() end),
@@ -515,7 +515,7 @@ return out
                  or b.get("id") or "?")
         if not messagebox.askyesno(
                 "确认完成分支",
-                "将完成分支：\n任务：%s\n分支：%s（ID %s）\n\n继续？" % (qdesc, bdesc, b.get("id"))):
+                "将完成分支：\n任务：%s\n分支：%s（编号 %s）\n\n继续？" % (qdesc, bdesc, b.get("id"))):
             self.quest_branch_status_var.set("已取消")
             return
         if not self._quest_take_snapshot("branch"):
@@ -535,7 +535,7 @@ if idx < 1 or idx > n then return { error = "分支索引无效，请刷新" } e
 local raw = arr[idx]
 local br = PBZ.safe(function() return raw:get() end) or raw
 if not br or not PBZ.isValid(br) then return { error = "分支对象无效" } end
-local ids = { br.ID }
+local ids = { br.编号 }
 local ok, err = pcall(function() comp:FinishQuestBranch(q:GetClass(), ids, true) end)
 return { ok = ok, err = err and tostring(err) or nil }
 ''' % (int(q.get("handle") or 0), int(b.get("index") or 0))
@@ -575,7 +575,7 @@ for i = 1, n do
   local br = PBZ.safe(function() return raw:get() end) or raw
   if br and PBZ.isValid(br) then
     local st = PBZ.safe(function() return br:GetBranchState() end)
-    if st ~= 2 then ids[#ids + 1] = br.ID end
+    if st ~= 2 then ids[#ids + 1] = br.编号 end
   end
 end
 if #ids == 0 then return { error = "没有未完成分支" } end
@@ -651,8 +651,8 @@ return { ok = ok, err = err and tostring(err) or nil }
     def _quest_reset_narrative(self):
         if not messagebox.askyesno(
                 "确认重置叙事",
-                "将调用 PBZNarrativeComponent.ResetNarrativeComponent()。\n"
-                "这可能重置全部任务进度；操作前会先尝试创建 pre-quest-reset 存档备份。\n\n继续？"):
+                "将重置游戏叙事进度。\n"
+                "这可能重置全部任务进度；操作前会先尝试创建任务快照。\n\n继续？"):
             return
         safety = None
         if hasattr(self, "_saves_create_backup"):
@@ -668,7 +668,7 @@ if not comp or not comp:IsValid() then return { error = "未找到任务组件" 
 local ok, err = pcall(function() comp:ResetNarrativeComponent() end)
 return { ok = ok, err = err and tostring(err) or nil }
 '''
-        self.quest_detail_var.set("正在重置叙事组件（pre-quest-reset 已备份）...")
+        self.quest_detail_var.set("正在重置叙事组件（已创建任务快照）...")
         self._rpc_enqueue_eval(code, self._quest_reset_done, 15.0)
 
     def _quest_reset_done(self, res):
@@ -691,8 +691,8 @@ return { ok = ok, err = err and tostring(err) or nil }
         qdesc = self.loc.get(q.get("key") or "") or q.get("key") or ("任务 %s" % q.get("handle"))
         if not messagebox.askyesno(
                 "确认重新开始任务",
-                "将调用 BeginQuestAndRandomBranch(QuestClass) 重新开始：\n%s\n\n"
-                "实验功能：可能重置或重新激活该任务的分支；操作前会自动创建 pre-quest-restart 存档备份。\n继续？" % qdesc):
+                "将重新开始以下任务：\n%s\n\n"
+                "实验功能：可能重置或重新激活该任务的分支；操作前会自动创建任务快照。\n继续？" % qdesc):
             return
         safety = None
         if hasattr(self, "_saves_create_backup"):
@@ -711,7 +711,7 @@ local ok, res = pcall(function() return comp:BeginQuestAndRandomBranch(q:GetClas
 if not ok then return { error = tostring(res) } end
 return { ok = true, returned = res and PBZ.safe(function() return res:GetFullName() end) or "" }
 ''' % int(q.get("handle") or 0)
-        self.quest_detail_var.set("正在重新开始所选任务（pre-quest-restart 已备份）...")
+        self.quest_detail_var.set("正在重新开始所选任务（已创建任务快照）...")
         self._rpc_enqueue_eval(code, self._quest_restart_done, 15.0)
 
     def _quest_restart_done(self, res):
@@ -747,17 +747,17 @@ return { ok = true, returned = res and PBZ.safe(function() return res:GetFullNam
                  justify="left").pack(anchor="w", padx=14, pady=12)
         form_card = tk.Frame(f, bg=CARD, highlightbackground=BORDER, highlightthickness=1)
         form_card.pack(fill="x", pady=6)
-        tk.Label(form_card, text="Hun 模型形态（仅 NormalHun / SequenceHun；不是多角色切换）", bg=CARD, fg=TEXT, font=(FONT, 10, "bold")).pack(anchor="w", padx=14, pady=(10, 4))
+        tk.Label(form_card, text="角色模型形态（仅普通形态 / 过场形态；不是多角色切换）", bg=CARD, fg=TEXT, font=(FONT, 10, "bold")).pack(anchor="w", padx=14, pady=(10, 4))
         hunbtns = tk.Frame(form_card, bg=CARD)
         hunbtns.pack(anchor="w", padx=14, pady=(0, 8))
-        tk.Button(hunbtns, text="NormalHun（普通）", command=lambda: self._character_set_hun(0),
+        tk.Button(hunbtns, text="普通形态", command=lambda: self._character_set_hun(0),
                   bg="#e8eefb", fg=TEXT, relief="flat", padx=10, pady=4).pack(side="left")
-        tk.Button(hunbtns, text="SequenceHun（过场）", command=lambda: self._character_set_hun(1),
+        tk.Button(hunbtns, text="过场形态", command=lambda: self._character_set_hun(1),
                   bg="#e8eefb", fg=TEXT, relief="flat", padx=10, pady=4).pack(side="left", padx=6)
         self.character_hun_status_var = tk.StringVar(value="")
         tk.Label(form_card, textvariable=self.character_hun_status_var, bg=CARD, fg=MUTED, font=(FONT, 9)).pack(anchor="w", padx=14, pady=(0, 8))
-        tk.Label(f, text="本构建 EPBZHunType 仅含 NormalHun 与 SequenceHun；SetHunType 只切换 Hun 的模型形态，不切换可玩角色。\n"
-                         "普通形态为 0，过场形态为 1；上方 CurrentHunType 显示当前值。",
+        tk.Label(f, text="本版本仅支持普通形态与过场形态；切换只改变角色的外观形态，不切换可玩角色。\n"
+                         "普通形态为 0，过场形态为 1；上方显示当前值。",
                  bg=BG, fg=MUTED, font=(FONT, 9), justify="left").pack(anchor="w", pady=4)
         poss_card = tk.Frame(f, bg=CARD, highlightbackground=BORDER, highlightthickness=1)
         poss_card.pack(fill="x", pady=6)
@@ -773,12 +773,12 @@ return { ok = true, returned = res and PBZ.safe(function() return res:GetFullNam
                   bg="#e8eefb", fg=TEXT, relief="flat", padx=10).pack(side="left", padx=4)
         tk.Button(prow, text="生成并附身", command=self._possess_spawn,
                   bg="#fff1e6", fg=TEXT, relief="flat", padx=10).pack(side="left", padx=4)
-        tk.Button(prow, text="恢复 Hun", command=self._possess_restore,
+        tk.Button(prow, text="恢复魂", command=self._possess_restore,
                   bg="#fff1e6", fg=TEXT, relief="flat", padx=10).pack(side="left", padx=4)
         self.possess_status_var = tk.StringVar(value="")
         tk.Label(poss_card, textvariable=self.possess_status_var, bg=CARD, fg=MUTED, font=(FONT, 9),
                  justify="left", anchor="w").pack(fill="x", padx=14, pady=(0, 6))
-        tk.Label(poss_card, text="会生成一个已加载角色 Actor，并让 PlayerController 附身它；实验功能，该角色可能没有完整的玩家技能或界面。恢复 Hun 会重新控制原角色并销毁替身。",
+        tk.Label(poss_card, text="会生成一个已加载的角色对象，并让玩家控制器附身它；实验功能，该角色可能没有完整的玩家技能或界面。恢复魂会重新控制原角色并销毁替身。",
                  bg=CARD, fg=MUTED, font=(FONT, 8), justify="left", wraplength=1050).pack(anchor="w", padx=14, pady=(0, 8))
         return f
 
@@ -794,8 +794,8 @@ for _, c in ipairs(comps) do
 end
 if not comp then comp = comps[1] end
 if not comp then return { error = "未找到外观组件" } end
-local cid = PBZ.safe(function() return comp.CharacterId end)
-local hun = PBZ.safe(function() return comp.CurrentHunType end)
+local cid = PBZ.safe(function() return comp.角色标识 end)
+local hun = PBZ.safe(function() return comp.当前形态 end)
 return {
   character_id = PBZ.safe(function() return cid:ToString() end) or tostring(cid),
   hun_type = type(hun) == "number" and hun or -1,
@@ -813,14 +813,14 @@ return {
         if val.get("error"):
             self.character_info_var.set("读取失败：" + str(val.get("error")))
             return
-        names = {0: "NormalHun（普通模型）", 1: "SequenceHun（过场模型）"}
+        names = {0: "普通形态", 1: "过场形态"}
         hun = val.get("hun_type")
         hun_text = names.get(hun) or ("未知（%s）" % val.get("hun_raw"))
         self.character_info_var.set("CharacterId：%s\nCurrentHunType：%s" % (
             val.get("character_id") or "?", hun_text))
 
     def _character_set_hun(self, hun_type):
-        self.character_hun_status_var.set("正在切换 Hun 模型形态...")
+        self.character_hun_status_var.set("正在切换角色模型形态...")
         code = r'''
 local pawn = PBZ.playerPawn()
 if not pawn then return { error = "未进入存档" } end
@@ -832,10 +832,10 @@ for _, c in ipairs(comps) do
 end
 if not comp then comp = comps[1] end
 if not comp then return { error = "未找到外观组件" } end
-local before = PBZ.safe(function() return comp.CurrentHunType end)
-local ok, err = pcall(function() comp:SetHunType(%d) end)
+local before = PBZ.safe(function() return comp.当前形态 end)
+local ok, err = pcall(function() comp:设置形态(%d) end)
 if not ok then return { error = tostring(err) } end
-local after = PBZ.safe(function() return comp.CurrentHunType end)
+local after = PBZ.safe(function() return comp.当前形态 end)
 return { ok = true, before = before, after = after }
 ''' % int(hun_type)
         self._rpc_enqueue_eval(code, self._character_hun_done, 12.0)
@@ -848,7 +848,7 @@ return { ok = true, before = before, after = after }
         if val.get("error"):
             self.character_hun_status_var.set("切换失败：" + str(val.get("error")))
             return
-        names = {0: "NormalHun（普通）", 1: "SequenceHun（过场）"}
+        names = {0: "普通形态", 1: "过场形态"}
         self.character_hun_status_var.set("已切换形态：%s → %s" % (
             names.get(val.get("before"), val.get("before")), names.get(val.get("after"), val.get("after"))))
         self.root.after(300, self.character_refresh)
@@ -879,7 +879,7 @@ return out
         val = res.get("value") or []
         names = [str(x) for x in val if isinstance(x, str)] if isinstance(val, list) else []
         if not names:
-            self.possess_status_var.set("当前没有扫描到已加载的 BP_Monster / BP_NPC 角色类")
+            self.possess_status_var.set("当前没有扫描到已加载的角色类")
             return
         if hasattr(self, "possess_picker"):
             self.possess_picker["values"] = names
@@ -901,7 +901,7 @@ return out
 local UEHelpers = require("UEHelpers")
 local pc = PBZ.safe(function() return UEHelpers.GetPlayerController() end)
 local world = PBZ.safe(function() return UEHelpers.GetWorld() end)
-local original = pc and PBZ.safe(function() return pc.Pawn end) or nil
+local original = pc and PBZ.safe(function() return pc.角色实体 end) or nil
 if not pc or not world or not original then return { error = "未进入存档" } end
 local target = __CLASS__
 local cls = nil
@@ -920,11 +920,11 @@ local to = { X = loc.X + fwd.X * 350, Y = loc.Y + fwd.Y * 350, Z = loc.Z + 20 }
 local okSpawn, actor = pcall(function() return world:SpawnActor(cls, to, { Pitch = 0, Yaw = rot and rot.Yaw or 0, Roll = 0 }) end)
 if not okSpawn or not actor then return { error = okSpawn and "生成返回空对象" or tostring(actor) } end
 local okPos, errPos = pcall(function() return pc:Possess(actor) end)
-local after = PBZ.safe(function() return pc.Pawn:GetFullName() end)
+local after = PBZ.safe(function() return pc.角色实体:GetFullName() end)
 local actorFull = PBZ.safe(function() return actor:GetFullName() end)
 if not okPos or not after or after ~= actorFull then
   pcall(function() actor:K2_DestroyActor() end)
-  return { error = "附身失败：" .. (okPos and "Pawn 未切换" or tostring(errPos)) }
+  return { error = "附身失败：" .. (okPos and "角色实体 未切换" or tostring(errPos)) }
 end
 return { ok = true, original_handle = PBZ.addHandle(original), actor_handle = PBZ.addHandle(actor),
   original = PBZ.safe(function() return original:GetFullName() end), actor = after, class = target }
@@ -952,24 +952,24 @@ return { ok = true, original_handle = PBZ.addHandle(original), actor_handle = PB
         code = r'''
 local UEHelpers = require("UEHelpers")
 local pc = PBZ.safe(function() return UEHelpers.GetPlayerController() end)
-if not pc then return { error = "未找到 PlayerController" } end
-local current = PBZ.safe(function() return pc.Pawn end)
+if not pc then return { error = "未找到 玩家控制器" } end
+local current = PBZ.safe(function() return pc.角色实体 end)
 local original = nil
 local h = __HANDLE__
 if h > 0 then original = PBZ.handles[h] end
 if not original or not PBZ.isValid(original) then
-  for _, a in ipairs(FindAllOf("Actor") or {}) do
+  for _, a in ipairs(FindAllOf("角色对象") or {}) do
     if PBZ.isValid(a) then
       local cname = PBZ.safe(function() return a:GetClass():GetFName():ToString() end) or ""
       if cname == "BP_Renewal_Hun_C" then original = a; break end
     end
   end
 end
-if not original then return { error = "找不到原始 Hun 角色" } end
+if not original then return { error = "找不到原始 魂 角色" } end
 local ok, err = pcall(function() return pc:Possess(original) end)
-local after = PBZ.safe(function() return pc.Pawn:GetFullName() end)
+local after = PBZ.safe(function() return pc.角色实体:GetFullName() end)
 if not ok or not after or after ~= PBZ.safe(function() return original:GetFullName() end) then
-  return { error = "恢复失败：" .. (ok and "Pawn 未切换" or tostring(err)) }
+  return { error = "恢复失败：" .. (ok and "角色实体 未切换" or tostring(err)) }
 end
 local destroyed = false
 if current and current ~= original and PBZ.isValid(current) then
@@ -978,7 +978,7 @@ if current and current ~= original and PBZ.isValid(current) then
 end
 return { ok = true, pawn = after, destroyed = destroyed }
 '''.replace("__HANDLE__", orig_expr)
-        self.possess_status_var.set("正在恢复 Hun 控制...")
+        self.possess_status_var.set("正在恢复 魂 控制...")
         self._rpc_enqueue_eval(code, self._possess_restore_done, 20.0)
 
     def _possess_restore_done(self, res):
@@ -991,13 +991,13 @@ return { ok = true, pawn = after, destroyed = destroyed }
             return
         self.possess_original_handle = None
         self.possess_actor_handle = None
-        self.possess_status_var.set("已恢复 Hun：%s（替身已销毁=%s）" % (
+        self.possess_status_var.set("已恢复魂：%s（替身已销毁=%s）" % (
             val.get("pawn"), "是" if val.get("destroyed") else "否"))
         self.root.after(300, self.character_refresh)
 
     def _page_cheats(self):
         f = tk.Frame(self.content, bg=BG)
-        tk.Label(f, text="以下操作通过游戏内 PBZCheatManager 执行，需要先进入存档。", bg=BG, fg=MUTED, font=(FONT, 9)).pack(anchor="w")
+        tk.Label(f, text="以下操作通过游戏内修改功能执行，需要先进入存档。", bg=BG, fg=MUTED, font=(FONT, 9)).pack(anchor="w")
         groups = [
             ("武器强化", [
                 ("主武器全部满级", "UpgradeAllMainWeaponsMax"),
@@ -1075,7 +1075,7 @@ end
         tk.Label(top, textvariable=self.outfit_count_var, bg=BG, fg=MUTED, font=(FONT, 9)).pack(side="left")
         tk.Button(top, text="刷新", command=self.outfit_refresh, bg="#e8eefb", fg=TEXT, relief="flat", padx=10).pack(side="right")
         tk.Button(top, text="解锁全部", command=self._outfit_unlock_all, bg="#e8eefb", fg=TEXT, relief="flat", padx=10).pack(side="right", padx=6)
-        tk.Label(f, text="解锁 / 装备外观套装；要卸下当前外观，点“装备默认”。ID 来自 PBZAppearanceComponent。", bg=BG, fg=MUTED, font=(FONT, 9)).pack(anchor="w", pady=(4, 0))
+        tk.Label(f, text="解锁 / 装备外观套装；要卸下当前外观，点“装备默认”。编号来自游戏外观组件。", bg=BG, fg=MUTED, font=(FONT, 9)).pack(anchor="w", pady=(4, 0))
         lb = tk.Listbox(f, bg=CARD, fg=TEXT, font=(FONT, 10), activestyle="none", relief="flat", highlightthickness=1)
         sb = ttk.Scrollbar(f, orient="vertical", command=lb.yview)
         lb.config(yscrollcommand=sb.set)
@@ -1208,7 +1208,7 @@ return { ok = ok, err = err and tostring(err) or nil, ret = ret }
             return
         val = res.get("value") or {}
         if isinstance(val, dict) and (val.get("ok") is False or val.get("ret") is False):
-            self.outfit_count_var.set("操作失败：" + str(val.get("err") or "游戏返回 false"))
+            self.outfit_count_var.set("操作失败：" + str(val.get("err") or "游戏返回失败"))
             return
         self.root.after(400, self.outfit_refresh)
 
@@ -1234,7 +1234,7 @@ return { ok = ok, err = err and tostring(err) or nil }
         top.pack(fill="x")
         tk.Label(top, text="搜索", bg=BG, fg=TEXT, font=(FONT, 9)).pack(side="left")
         tk.Entry(top, textvariable=self.summon_search_var, width=22, relief="solid", bd=1).pack(side="left", padx=6)
-        ttk.Combobox(top, textvariable=self.summon_filter_var, values=["全部", "普通敌人", "Boss", "场景内"],
+        ttk.Combobox(top, textvariable=self.summon_filter_var, values=["全部", "普通敌人", "首领", "场景内"],
                      state="readonly", width=8).pack(side="left", padx=6)
         tk.Label(top, textvariable=self.summon_count_var, bg=BG, fg=MUTED, font=(FONT, 9)).pack(side="left", padx=6)
         tk.Button(top, text="扫描场景", command=self._summon_scan_scene, bg="#e8eefb", fg=TEXT,
@@ -1244,7 +1244,7 @@ return { ok = ok, err = err and tostring(err) or nil }
                   relief="flat", padx=8).pack(side="right", padx=4)
         tk.Button(top, text="清除本次生成", command=self._summon_clear, bg="#e8eefb", fg=TEXT,
                   relief="flat", padx=8).pack(side="right", padx=4)
-        tk.Label(f, text="“拉到面前”只从当前场景里找同类型存活敌人并传送到你面前；“直接生成”用运行期已加载的对应 Actor 类调用 World.SpawnActor 创建新对象，类尚未加载时会提示失败。\n"
+        tk.Label(f, text="“拉到面前”只从当前场景里找同类型存活敌人并传送到你面前；“直接生成”用运行期已加载的对应 角色对象 类调用 World.SpawnActor 创建新对象，类尚未加载时会提示失败。\n"
                          "列表里的 [场景×N] 表示当前场景扫描到 N 个该类型敌人；生成后的对象可在“清除本次生成”里销毁。",
                  bg=BG, fg=MUTED, font=(FONT, 9)).pack(anchor="w", pady=(2, 0))
         custom = tk.Frame(f, bg=BG)
@@ -1303,7 +1303,7 @@ return { ok = ok, err = err and tostring(err) or nil }
         present = self._summon_present_counts()
         rows = []
         for it in self.codex_data:
-            if flt == "Boss" and not it.get("boss"):
+            if flt == "首领" and not it.get("boss"):
                 continue
             if flt == "普通敌人" and it.get("boss"):
                 continue
@@ -1339,7 +1339,7 @@ local name = %s
 local loc = pawn:K2_GetActorLocation()
 local fwd = pawn:GetActorForwardVector()
 local best, bestD = nil, nil
-for _, a in ipairs(FindAllOf("Actor") or {}) do
+for _, a in ipairs(FindAllOf("角色对象") or {}) do
   local cls = PBZ.safe(function() return a:GetClass():GetFName():ToString() end)
   if cls == name or cls == name .. "_C" then
     local hp = PBZ.safe(function() return a.AttributeSetBase.Health.CurrentValue end)
@@ -1494,7 +1494,7 @@ return out
         val = res.get("value") or []
         names = [str(x) for x in val if isinstance(x, str)] if isinstance(val, list) else []
         if not names:
-            self.spawn_status_var.set("当前没有扫描到已加载的 BP_Monster / BP_NPC / Boss 类")
+            self.spawn_status_var.set("当前没有扫描到已加载的角色类")
             return
         if hasattr(self, "spawn_class_picker"):
             self.spawn_class_picker["values"] = names

@@ -196,10 +196,10 @@ NAV_ITEMS = [
     ("button", "金币资源", "money", {}),
     ("button", "成就管理", "achievements", {}),
     ("button", "任务管理", "quests", {}),
-    ("button", "Buff管理", "buff", {}),
+    ("button", "状态管理", "buff", {}),
     ("section", "召唤 / 挑战"),
     ("button", "生物召唤", "summon", {}),
-    ("button", "Boss 挑战", "summon", {"boss": True}),
+    ("button", "首领挑战", "summon", {"boss": True}),
     ("section", "物品添加"),
     ("button", "武器", "item", {"filter": "武器"}),
     ("button", "防具", "item", {"filter": "防具"}),
@@ -212,7 +212,7 @@ NAV_ITEMS = [
     ("button", "技能 / 能力", "skills", {}),
     ("section", "辅助"),
     ("button", "常用", "common", {}),
-    ("button", "ESP", "esp", {}),
+    ("button", "透视", "esp", {}),
     ("button", "世界传送", "teleport", {}),
     ("button", "存档备份", "saves", {}),
     ("section", ""),
@@ -313,7 +313,7 @@ def pick_runtime_dir(explicit, root):
     if root is not None:
         chosen = filedialog.askdirectory(
             parent=root,
-            title="选择 PBZTrainer 的 runtime 文件夹（游戏 ...\\ue4ss\\Mods\\PBZTrainer\\runtime）",
+            title="选择游戏模组的运行文件夹（通常位于游戏的 ue4ss\\Mods\\PBZTrainer\\runtime）",
         )
         if chosen:
             save_settings({"runtime_dir": chosen})
@@ -551,7 +551,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         self.probe_title_var = tk.StringVar(value="探测 / 高级")
         self.teleport_info_var = tk.StringVar(value="尚未扫描场景对象")
         self.actor_search_var = tk.StringVar(value="")
-        self.runtime_label_var = tk.StringVar(value="runtime: " + self.runtime)
+        self.runtime_label_var = tk.StringVar(value="运行目录：" + self.runtime)
         self.pos_x = tk.StringVar(value="")
         self.pos_y = tk.StringVar(value="")
         self.pos_z = tk.StringVar(value="")
@@ -629,7 +629,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         brand = tk.Frame(inner, bg=SIDEBAR)
         brand.pack(fill="x", padx=8, pady=(8, 4))
         tk.Label(brand, text="影之刃零", bg=SIDEBAR, fg=ACCENT, font=(FONT, 13, "bold")).pack(anchor="w")
-        tk.Label(brand, text="修改器 v2.4", bg=SIDEBAR, fg=MUTED, font=(FONT, 8)).pack(anchor="w")
+        tk.Label(brand, text="修改器 版本 2.4", bg=SIDEBAR, fg=MUTED, font=(FONT, 8)).pack(anchor="w")
 
         for item in NAV_ITEMS:
             if item[0] == "section":
@@ -658,10 +658,10 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
             "teleport": "世界传送", "probe": "探测 / 高级", "settings": "设置",
             "achievements": "成就管理", "quests": "任务管理", "cheats": "装备强化 / 一键功能",
             "appearance": "外观解锁", "summon": "生物召唤",
-            "weapons": "装备强化", "esp": "ESP 叠加层", "character": "角色信息",
+            "weapons": "装备强化", "esp": "透视叠加层", "character": "角色信息",
             "skills": "技能 / 能力",
             "catalog": "物品图鉴",
-            "buff": "Buff管理",
+            "buff": "状态管理",
             "saves": "存档备份",
         }
         if name == "item":
@@ -690,8 +690,8 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
             self.weapons_refresh()
         elif name == "summon":
             is_boss = bool(kwargs.get("boss"))
-            self.summon_filter_var.set("Boss" if is_boss else "全部")
-            self.page_title.config(text="Boss 挑战" if is_boss else "生物召唤")
+            self.summon_filter_var.set("首领" if is_boss else "全部")
+            self.page_title.config(text="首领挑战" if is_boss else "生物召唤")
             self.refresh_summon_list()
         elif name == "character":
             self.page_title.config(text=titles[name])
@@ -842,7 +842,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         tk.Button(btns, text="设为", command=lambda: self._item_op("set"), bg=ACCENT, fg="white", relief="flat", padx=14, pady=4).pack(side="left")
         tk.Button(btns, text="增加", command=lambda: self._item_op("add"), bg="#e8eefb", fg=TEXT, relief="flat", padx=12, pady=4).pack(side="left", padx=6)
         tk.Button(btns, text="移除", command=lambda: self._item_op("sub"), bg="#e8eefb", fg=TEXT, relief="flat", padx=12, pady=4).pack(side="left")
-        tk.Label(right, text="按 ID 添加未拥有物品", bg=CARD, fg=TEXT, font=(FONT, 9)).pack(anchor="w", padx=12, pady=(6, 2))
+        tk.Label(right, text="按 编号 添加未拥有物品", bg=CARD, fg=TEXT, font=(FONT, 9)).pack(anchor="w", padx=12, pady=(6, 2))
         self.item_add_id_var = tk.StringVar(value="")
         self.item_add_num_var = tk.StringVar(value="1")
         addrow = tk.Frame(right, bg=CARD)
@@ -850,7 +850,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         tk.Entry(addrow, textvariable=self.item_add_id_var, width=16, relief="solid", bd=1).pack(side="left")
         tk.Entry(addrow, textvariable=self.item_add_num_var, width=6, justify="right", relief="solid", bd=1).pack(side="left", padx=(4, 4))
         tk.Button(addrow, text="添加", command=self._add_item_by_id, bg="#e8eefb", fg=TEXT, relief="flat", padx=10).pack(side="left")
-        tk.Label(right, text="说明：已拥有物品走游戏自身加减函数；按 ID 添加走 IsValidItemID + AddPropsToBackPack。", bg=CARD, fg=MUTED,
+        tk.Label(right, text="说明：已拥有物品使用游戏自身的加、减接口；按编号添加未拥有物品使用游戏物品校验与背包添加接口。", bg=CARD, fg=MUTED,
                  font=(FONT, 8), wraplength=270, justify="left").pack(anchor="w", padx=12, pady=(6, 0))
         tk.Label(right, textvariable=self.item_add_status_var, bg=CARD, fg=ACCENT,
                  font=(FONT, 8), wraplength=270, justify="left").pack(anchor="w", padx=12, pady=(4, 0))
@@ -872,8 +872,8 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         tk.Label(t, text="自动弹反 / 闪避", bg=CARD, fg=TEXT, font=(FONT, 11, "bold")).grid(row=0, column=0, columnspan=3, sticky="w", padx=16, pady=(14, 6))
         tk.Checkbutton(t, text="开启自动弹反 / 闪避", variable=self.var_parry, command=self.write_config, bg=CARD, activebackground=CARD, font=(FONT, 10)).grid(row=1, column=0, sticky="w", padx=16, pady=4)
         tk.Checkbutton(t, text="允许弹反（鼠标右键）", variable=self.var_deflect, command=self.write_config, bg=CARD, activebackground=CARD, font=(FONT, 10)).grid(row=2, column=0, sticky="w", padx=16, pady=4)
-        tk.Checkbutton(t, text="允许闪避（Shift）", variable=self.var_dodge, command=self.write_config, bg=CARD, activebackground=CARD, font=(FONT, 10)).grid(row=2, column=1, sticky="w", padx=16, pady=4)
-        tk.Label(t, text="提前量 (ms)", bg=CARD, fg=TEXT, font=(FONT, 9)).grid(row=3, column=0, sticky="w", padx=16, pady=6)
+        tk.Checkbutton(t, text="允许闪避（左 Shift 键）", variable=self.var_dodge, command=self.write_config, bg=CARD, activebackground=CARD, font=(FONT, 10)).grid(row=2, column=1, sticky="w", padx=16, pady=4)
+        tk.Label(t, text="提前量（毫秒）", bg=CARD, fg=TEXT, font=(FONT, 9)).grid(row=3, column=0, sticky="w", padx=16, pady=6)
         self.e_lead = self._make_entry(t, "lead", "120")
         self.e_lead.grid(row=3, column=1, sticky="w", padx=16)
         tk.Label(t, textvariable=self.parry_stat_var, bg=CARD, fg=MUTED, font=(FONT, 9)).grid(row=4, column=0, columnspan=3, sticky="w", padx=16, pady=6)
@@ -884,16 +884,16 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         tk.Label(t, text="受到伤害倍率", bg=CARD, fg=TEXT, font=(FONT, 9)).grid(row=7, column=0, sticky="w", padx=16, pady=4)
         self.e_taken = self._make_entry(t, "taken", "1.0")
         self.e_taken.grid(row=7, column=1, sticky="w", padx=16)
-        self.autoqte_status_var = tk.StringVar(value="自动QTE：未启用")
-        tk.Checkbutton(t, text="自动完成 QTE（试验：FinishQTEObject）", variable=self.var_autoqte, command=self._toggle_autoqte, bg=CARD, activebackground=CARD, font=(FONT, 10)).grid(row=8, column=0, columnspan=3, sticky="w", padx=16, pady=(10, 2))
+        self.autoqte_status_var = tk.StringVar(value="自动快速反应：未启用")
+        tk.Checkbutton(t, text="自动完成快速反应（实验功能）", variable=self.var_autoqte, command=self._toggle_autoqte, bg=CARD, activebackground=CARD, font=(FONT, 10)).grid(row=8, column=0, columnspan=3, sticky="w", padx=16, pady=(10, 2))
         tk.Label(t, textvariable=self.autoqte_status_var, bg=CARD, fg=MUTED, font=(FONT, 8)).grid(row=9, column=0, columnspan=3, sticky="w", padx=16, pady=(0, 8))
-        tk.Checkbutton(t, text="自动处决（战斗中自动按 E，试验）", variable=self.var_autoexec, bg=CARD, activebackground=CARD, font=(FONT, 10)).grid(row=10, column=0, columnspan=3, sticky="w", padx=16, pady=(4, 2))
-        tk.Label(t, text="仅在遥测 inCombat 或 Boss 激活、且游戏位于前台时按 E；不是直接调用处决函数。", bg=CARD, fg=MUTED, font=(FONT, 8)).grid(row=11, column=0, columnspan=3, sticky="w", padx=16, pady=(0, 8))
+        tk.Checkbutton(t, text="自动处决（战斗中自动按 E 键，实验功能）", variable=self.var_autoexec, bg=CARD, activebackground=CARD, font=(FONT, 10)).grid(row=10, column=0, columnspan=3, sticky="w", padx=16, pady=(4, 2))
+        tk.Label(t, text="仅在战斗状态或首领激活、且游戏位于前台时按 E 键；不是直接调用处决函数。", bg=CARD, fg=MUTED, font=(FONT, 8)).grid(row=11, column=0, columnspan=3, sticky="w", padx=16, pady=(0, 8))
         tk.Checkbutton(t, text="自动连招（战斗中连按轻击 / 鼠标左键，试验）", variable=self.var_autocombo, bg=CARD, activebackground=CARD, font=(FONT, 10)).grid(row=12, column=0, columnspan=3, sticky="w", padx=16, pady=(4, 2))
-        tk.Label(t, text="默认键位：轻击=鼠标左键；只在战斗中且游戏位于前台时连按（约 250ms 一次）。", bg=CARD, fg=MUTED, font=(FONT, 8)).grid(row=13, column=0, columnspan=3, sticky="w", padx=16, pady=(0, 8))
+        tk.Label(t, text="默认键位：轻击=鼠标左键；只在战斗中且游戏位于前台时连按（约每 250 毫秒一次）。", bg=CARD, fg=MUTED, font=(FONT, 8)).grid(row=13, column=0, columnspan=3, sticky="w", padx=16, pady=(0, 8))
         self.battle_auto_status_var = tk.StringVar(value="战斗自动：未启用")
         tk.Label(t, textvariable=self.battle_auto_status_var, bg=CARD, fg=MUTED, font=(FONT, 8)).grid(row=14, column=0, columnspan=3, sticky="w", padx=16, pady=(2, 4))
-        tk.Button(t, text="检查当前 QTE 对象", command=self._diag_autoqte, bg="#e8eefb", fg=TEXT,
+        tk.Button(t, text="检查当前快速反应对象", command=self._diag_autoqte, bg="#e8eefb", fg=TEXT,
                   relief="flat", padx=10, pady=3).grid(row=15, column=0, columnspan=2, sticky="w", padx=16, pady=(0, 8))
 
         # 物品
@@ -910,7 +910,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         tk.Button(t2, text="补充全部材料", command=self._fill_materials, bg="#e8eefb", fg=TEXT, relief="flat", padx=10).grid(row=3, column=2, sticky="w", padx=6)
         tk.Label(t2, text="物品数量编辑在左侧“道具/武器/防具/记忆之花”页进行。", bg=CARD, fg=MUTED, font=(FONT, 8)).grid(row=4, column=0, columnspan=3, sticky="w", padx=16, pady=8)
         self.autopickup_status_var = tk.StringVar(value="自动拾取：未启用")
-        tk.Checkbutton(t2, text="自动拾取掉落物（试验：设置 PBZPickupActor.bAutoPickup）", variable=self.var_autopickup, command=self._toggle_autopickup, bg=CARD, activebackground=CARD, font=(FONT, 10)).grid(row=5, column=0, columnspan=3, sticky="w", padx=16, pady=(8, 2))
+        tk.Checkbutton(t2, text="自动拾取掉落物（实验功能：设置掉落物的自动拾取标记）", variable=self.var_autopickup, command=self._toggle_autopickup, bg=CARD, activebackground=CARD, font=(FONT, 10)).grid(row=5, column=0, columnspan=3, sticky="w", padx=16, pady=(8, 2))
         tk.Label(t2, textvariable=self.autopickup_status_var, bg=CARD, fg=MUTED, font=(FONT, 8)).grid(row=6, column=0, columnspan=3, sticky="w", padx=16, pady=(0, 8))
         tk.Button(t2, text="检查当前掉落物", command=self._diag_autopickup, bg="#e8eefb", fg=TEXT,
                   relief="flat", padx=10, pady=3).grid(row=7, column=0, columnspan=2, sticky="w", padx=16, pady=(0, 8))
@@ -935,18 +935,18 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
 
         # 显示
         t5 = tab("显示")
-        self.fov_status_var = tk.StringVar(value="未启用 FOV 覆盖")
+        self.fov_status_var = tk.StringVar(value="未启用视野覆盖")
         tk.Label(t5, text="游戏速度倍率", bg=CARD, fg=TEXT, font=(FONT, 9)).grid(row=0, column=0, sticky="w", padx=16, pady=(14, 6))
         self.e_speed = self._make_entry(t5, "gameSpeed", "1.0")
         self.e_speed.grid(row=0, column=1, sticky="w", padx=16)
         tk.Label(t5, text="游戏自身慢动作结束后会自动补回该倍率。", bg=CARD, fg=MUTED, font=(FONT, 8)).grid(row=1, column=0, columnspan=2, sticky="w", padx=16, pady=8)
-        tk.Label(t5, text="视野 FOV（30-130，持续覆盖）", bg=CARD, fg=TEXT, font=(FONT, 9)).grid(row=2, column=0, sticky="w", padx=16, pady=(12, 4))
+        tk.Label(t5, text="视野范围（30-130，持续覆盖）", bg=CARD, fg=TEXT, font=(FONT, 9)).grid(row=2, column=0, sticky="w", padx=16, pady=(12, 4))
         self.e_fov = self._make_entry(t5, "fov", "75")
         self.e_fov.grid(row=2, column=1, sticky="w", padx=16)
-        tk.Button(t5, text="应用 FOV", command=self._apply_fov, bg="#e8eefb", fg=TEXT, relief="flat", padx=10).grid(row=2, column=2, sticky="w", padx=6)
+        tk.Button(t5, text="应用视野", command=self._apply_fov, bg="#e8eefb", fg=TEXT, relief="flat", padx=10).grid(row=2, column=2, sticky="w", padx=6)
         tk.Button(t5, text="停止覆盖", command=self._stop_fov, bg="#e8eefb", fg=TEXT, relief="flat", padx=10).grid(row=3, column=0, sticky="w", padx=16, pady=(6, 0))
         tk.Label(t5, textvariable=self.fov_status_var, bg=CARD, fg=MUTED, font=(FONT, 8)).grid(row=3, column=1, columnspan=2, sticky="w", padx=16, pady=(6, 0))
-        tk.Label(t5, text="FOV 覆盖需要持续写入相机；关闭或管理器停止后约 8 秒自动恢复游戏动态视野。", bg=CARD, fg=MUTED, font=(FONT, 8)).grid(row=4, column=0, columnspan=3, sticky="w", padx=16, pady=8)
+        tk.Label(t5, text="视野覆盖需要持续写入相机；关闭或管理器停止后约 8 秒自动恢复游戏动态视野。", bg=CARD, fg=MUTED, font=(FONT, 8)).grid(row=4, column=0, columnspan=3, sticky="w", padx=16, pady=8)
         return f
 
     def _page_teleport(self):
@@ -974,7 +974,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         right.pack_propagate(False)
         tk.Label(right, text="传送", bg=CARD, fg=TEXT, font=(FONT, 11, "bold")).pack(anchor="w", padx=12, pady=(12, 4))
         tk.Button(right, text="传送到选中对象", command=self._teleport_actor, bg=ACCENT, fg="white", relief="flat", padx=10, pady=4).pack(anchor="w", padx=12, pady=4)
-        tk.Label(right, text="直接输入坐标 (X / Y / Z)", bg=CARD, fg=TEXT, font=(FONT, 9)).pack(anchor="w", padx=12, pady=(12, 2))
+        tk.Label(right, text="直接输入坐标（横 / 纵 / 高）", bg=CARD, fg=TEXT, font=(FONT, 9)).pack(anchor="w", padx=12, pady=(12, 2))
         row = tk.Frame(right, bg=CARD)
         row.pack(anchor="w", padx=12)
         for var in (self.pos_x, self.pos_y, self.pos_z):
@@ -1004,18 +1004,18 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         tk.Entry(top, textvariable=self.probe_keyword_var, width=28, relief="solid", bd=1).pack(side="left")
         tk.Button(top, text="筛选结果", command=self._refresh_probe_text, bg="#e8eefb", fg=TEXT, relief="flat", padx=10).pack(side="left", padx=6)
         tk.Button(top, text="扫描游戏对象", command=self._scan_discover, bg=ACCENT, fg="white", relief="flat", padx=10).pack(side="right")
-        tk.Label(f, text="成就 / 任务 / Buff / 外观 / 切换角色 / 召唤 / Boss 挑战 / ESP 需要先扫描游戏内部的类、属性与函数；"
-                        "扫描完成后在此按关键词查看，用于继续接入这些模块。", bg=BG, fg=MUTED, font=(FONT, 9),
+        tk.Label(f, text="成就 / 任务 / 状态效果 / 外观 / 切换角色 / 召唤 / 首领挑战 / 透视需要在游戏内先完成对象扫描；"
+                        "扫描完成后可在此按关键词查看，用于继续接入这些模块。", bg=BG, fg=MUTED, font=(FONT, 9),
                  wraplength=900, justify="left").pack(anchor="w", pady=(4, 4))
         bar = tk.Frame(f, bg=BG)
         bar.pack(fill="x")
-        tk.Button(bar, text="打开 discover.txt", command=lambda: self._open_runtime_file("discover.txt"),
+        tk.Button(bar, text="打开发现数据", command=lambda: self._open_runtime_file("discover.txt"),
                   bg="#e8eefb", fg=TEXT, relief="flat", padx=8).pack(side="left")
-        tk.Button(bar, text="打开 attrs.txt", command=lambda: self._open_runtime_file("attrs.txt"),
+        tk.Button(bar, text="打开属性数据", command=lambda: self._open_runtime_file("attrs.txt"),
                   bg="#e8eefb", fg=TEXT, relief="flat", padx=8).pack(side="left", padx=6)
-        tk.Button(bar, text="打开 actors.json", command=lambda: self._open_runtime_file("actors.json"),
+        tk.Button(bar, text="打开角色数据", command=lambda: self._open_runtime_file("actors.json"),
                   bg="#e8eefb", fg=TEXT, relief="flat", padx=8).pack(side="left")
-        tk.Button(bar, text="打开 UE4SS.log", command=self._open_ue4ss_log,
+        tk.Button(bar, text="打开模组日志", command=self._open_ue4ss_log,
                   bg="#e8eefb", fg=TEXT, relief="flat", padx=8).pack(side="left", padx=6)
 
         box = tk.Frame(f, bg=CARD, highlightbackground=BORDER, highlightthickness=1)
@@ -1035,7 +1035,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         card.pack(fill="x", padx=6, pady=6)
         tk.Label(card, textvariable=self.runtime_label_var, bg=CARD, fg=TEXT, font=(FONT, 9), wraplength=800,
                  justify="left").pack(anchor="w", padx=14, pady=(12, 6))
-        tk.Button(card, text="更换 runtime 目录", command=self.change_runtime, bg="#e8eefb", fg=TEXT,
+        tk.Button(card, text="更换游戏模组运行目录", command=self.change_runtime, bg="#e8eefb", fg=TEXT,
                   relief="flat", padx=10, pady=3).pack(anchor="w", padx=14, pady=(0, 10))
         tk.Button(card, text="全部恢复（关闭所有修改并还原倍率）", command=self.reset_all, bg="#fbe9e7", fg="#b33a2b",
                   relief="flat", padx=10, pady=3).pack(anchor="w", padx=14, pady=(0, 12))
@@ -1065,7 +1065,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         it = self._selected_item()
         if not it:
             return
-        self.item_detail_var.set("名称：%s\nID：%s\n当前数量：%s\n类型：%s / %s / 材料类型 %s" % (
+        self.item_detail_var.set('名称：%s\n编号：%s\n当前数量：%s\n类型：%s / %s / 材料类型 %s' % (
             self._item_display_name(it), it.get("id"), fmt_num(it.get("amount")),
             fmt_num(it.get("type")), fmt_num(it.get("detail")), fmt_num(it.get("material"))))
         self.item_amount_var.set(fmt_num(it.get("amount", 0)))
@@ -1223,7 +1223,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
     def _add_item_by_id(self):
         item_id = self.item_add_id_var.get().strip()
         if not item_id:
-            self.item_add_status_var.set("先填写物品 ID")
+            self.item_add_status_var.set("先填写物品 编号")
             return
         try:
             target = int(float(self.item_add_num_var.get()))
@@ -1472,7 +1472,7 @@ return { ok = true }
     def _scan_discover(self):
         self.discover_request += 1
         self.write_config()
-        self._set_probe_text("已请求扫描游戏对象（PBZ 类与子系统），稍后点击“筛选结果 / 刷新”。\n")
+        self._set_probe_text("已请求扫描游戏对象（游戏类与子系统），稍后点击“筛选结果 / 刷新”。\n")
         self.root.after(2500, self._refresh_probe_text)
 
     def _auto_probe(self):
@@ -1497,7 +1497,7 @@ return { ok = true }
     def _refresh_probe_text(self):
         path = os.path.join(self.runtime, "discover.txt")
         if not os.path.exists(path):
-            self._set_probe_text("discover.txt 尚未生成。\n先重启游戏加载新版模块，再点击“扫描游戏对象”。\n")
+            self._set_probe_text("发现数据文件尚未生成。\n先重启游戏加载新版模块，再点击“扫描游戏对象”。\n")
             return
         try:
             with open(path, encoding="utf-8", errors="ignore") as f:
@@ -1509,7 +1509,7 @@ return { ok = true }
             parts = [p.strip().lower() for p in kw.split("|") if p.strip()]
             lines = [l for l in lines if any(p in l.lower() for p in parts)]
         if len(lines) > 2500:
-            lines = lines[:2500] + ["... (截断，完整内容见 discover.txt)"]
+            lines = lines[:2500] + ["...（已截断，完整内容见发现数据文件）"]
         self._set_probe_text("\n".join(lines) if lines else "没有匹配内容。")
 
     def _set_probe_text(self, text):
@@ -1542,12 +1542,12 @@ return { ok = true }
 
     # ---------- 目录 ----------
     def change_runtime(self):
-        chosen = filedialog.askdirectory(parent=self.root, title="选择 PBZTrainer 的 runtime 文件夹")
+        chosen = filedialog.askdirectory(parent=self.root, title="选择游戏模组的运行文件夹")
         if chosen:
             self.runtime = os.path.abspath(chosen)
             os.makedirs(self.runtime, exist_ok=True)
             save_settings({"runtime_dir": self.runtime})
-            self.runtime_label_var.set("runtime: " + self.runtime)
+            self.runtime_label_var.set("运行目录：" + self.runtime)
             self.telemetry_path = None
             self.telemetry_mtime = None
             self.inventory = None
@@ -1690,9 +1690,9 @@ return { ok = true }
         try:
             bits = []
             if self.var_autoexec.get():
-                bits.append("处决:开(已按 E %d 次)" % getattr(self, "autoexec_sent", 0))
+                bits.append("处决：开（已按 E 键 %d 次）" % getattr(self, "autoexec_sent", 0))
             if self.var_autocombo.get():
-                bits.append("连招:开(已点击 %d 次)" % getattr(self, "autocombo_sent", 0))
+                bits.append("连招：开（已点击 %d 次）" % getattr(self, "autocombo_sent", 0))
             if not bits:
                 self.battle_auto_status_var.set("战斗自动：未启用")
                 return
@@ -1702,7 +1702,7 @@ return { ok = true }
             active = bool(combat.get("inCombat") or boss.get("active"))
             mt = getattr(self, "telemetry_mtime", 0.0) or 0.0
             fresh = bool(mt) and time.time() - mt <= 2.0
-            state = "战斗中" if (active and fresh) else ("脱战/待命" if fresh else "遥测过期/待命")
+            state = "战斗中" if (active and fresh) else ("脱战/待命" if fresh else "状态数据过期/待命")
             if not game_foreground():
                 state += "；游戏非前台"
             self.battle_auto_status_var.set("战斗自动：%s；%s" % ("、".join(bits), state))
@@ -1718,12 +1718,12 @@ for _, name in ipairs({"PBZQTEObject", "PBZQTEObject_Hold", "PBZQTEObject_Presse
 end
 return out
 '''
-        self.autoqte_status_var.set("自动QTE：检查中...")
+        self.autoqte_status_var.set("自动快速反应：检查中...")
         self._rpc_enqueue_eval(code, self._diag_autoqte_done, 12.0)
 
     def _diag_autoqte_done(self, res):
         if not res.get("ok"):
-            self.autoqte_status_var.set("自动QTE：检查失败：" + str(res.get("error")))
+            self.autoqte_status_var.set("自动快速反应：检查失败：" + str(res.get("error")))
             return
         val = res.get("value") or []
         total = 0
@@ -1734,7 +1734,7 @@ return out
                     n = int(row.get("count") or 0)
                     total += n
                     parts.append("%s=%d" % (row.get("name"), n))
-        self.autoqte_status_var.set("自动QTE：当前对象 %d 个（%s）%s" % (
+        self.autoqte_status_var.set("自动快速反应：当前对象 %d 个（%s）%s" % (
             total, "，".join(parts) or "无", "；自动循环已开启" if getattr(self, "autoqte_active", False) else "；自动循环未开启"))
 
     def _diag_autopickup(self):
@@ -1767,7 +1767,7 @@ return out
         items = val.get("items") or []
         self.autopickup_status_var.set("自动拾取：当前掉落 %s 个（可拾取 %s，已标记自动 %s）%s" % (
             val.get("total"), val.get("pickable"), val.get("auto"),
-            ("；样本: " + ", ".join(str(x) for x in items)) if items else ""))
+            ("；样本：" + ", ".join(str(x) for x in items)) if items else ""))
 
     def _refresh_telemetry(self):
         files = glob.glob(os.path.join(self.runtime, "telemetry-*.jsonl"))
@@ -1788,7 +1788,7 @@ return out
         lifecycle = t.get("lifecycle")
         suite = str(t.get("suiteVersion") or "")
         if not t:
-            self.status_var.set("未连接游戏（等待 UE4SS 模块写入 telemetry）")
+            self.status_var.set("未连接游戏（等待游戏模组写入状态数据）")
         elif lifecycle == "playing":
             self.status_var.set("游戏已连接 · 世界 %s · 模块版本 %s" % (t.get("player", {}).get("world") or "?", suite or "?"))
         elif lifecycle == "noPlayer":
@@ -1797,7 +1797,7 @@ return out
             self.status_var.set("已连接 · 状态 %s" % lifecycle)
 
         if suite and not suite.startswith("2.4"):
-            self.version_warn.set("游戏内模块 v%s 不是 2.4，请重启游戏" % suite)
+            self.version_warn.set("游戏内模块版本 %s 不是 2.4，请重启游戏" % suite)
         else:
             self.version_warn.set("")
 
@@ -1863,10 +1863,10 @@ return out
         self.autoqte_active = enabled
         if not enabled:
             self._autoqte_write_control(False)
-            self.autoqte_status_var.set("自动QTE：已关闭")
+            self.autoqte_status_var.set("自动快速反应：已关闭")
             return
         self._autoqte_write_control()
-        self.autoqte_status_var.set("自动QTE：正在启动...")
+        self.autoqte_status_var.set("自动快速反应：正在启动...")
         self._rpc_enqueue_eval(AUTOQTE_LOOP_CODE, self._autoqte_loop_started, 15.0)
 
     def _autoqte_loop_started(self, res):
@@ -1876,12 +1876,12 @@ return out
             self.var_autoqte.set(False)
             self.autoqte_active = False
             self._autoqte_write_control(False)
-            self.autoqte_status_var.set("自动QTE启动失败：" + str(res.get("error")))
+            self.autoqte_status_var.set("自动快速反应启动失败：" + str(res.get("error")))
             return
         if res.get("value") == "already":
-            self.autoqte_status_var.set("自动QTE：运行中（出现 QTE 时自动完成）")
+            self.autoqte_status_var.set("自动快速反应：运行中（出现快速反应时自动完成）")
         else:
-            self.autoqte_status_var.set("自动QTE：已启动（出现 QTE 时自动完成）")
+            self.autoqte_status_var.set("自动快速反应：已启动（出现快速反应时自动完成）")
 
     def _autopickup_write_control(self, active=None):
         if active is None:
@@ -1943,34 +1943,34 @@ return out
         try:
             target = float(self.e_fov.get())
         except (AttributeError, ValueError):
-            self.fov_status_var.set("FOV 需要数字")
+            self.fov_status_var.set("视野需要数字")
             return
         target = max(30.0, min(130.0, target))
         self.fov_target = target
         self.fov_override_active = True
         self._fov_write_control(True, target)
-        self.fov_status_var.set("正在启动 FOV 覆盖（%.0f）..." % target)
+        self.fov_status_var.set("正在启动视野覆盖（%.0f）..." % target)
         self._rpc_enqueue_eval(FOV_LOOP_CODE, self._fov_loop_started, 15.0)
 
     def _fov_loop_started(self, res):
         if not res.get("ok"):
             self.fov_override_active = False
             self._fov_write_control(False, None)
-            self.fov_status_var.set("FOV 覆盖启动失败：" + str(res.get("error")))
+            self.fov_status_var.set("视野覆盖启动失败：" + str(res.get("error")))
             return
         target = getattr(self, "fov_target", None)
         label = "%.0f" % target if target else "?"
         if res.get("value") == "already":
-            self.fov_status_var.set("FOV 覆盖运行中（%s）" % label)
+            self.fov_status_var.set("视野覆盖运行中（%s）" % label)
         else:
-            self.fov_status_var.set("FOV 覆盖已启动（%s）" % label)
+            self.fov_status_var.set("视野覆盖已启动（%s）" % label)
 
     def _stop_fov(self):
         self.fov_override_active = False
         self.fov_target = None
         self._fov_write_control(False, None)
         if hasattr(self, "fov_status_var"):
-            self.fov_status_var.set("FOV 覆盖已停止")
+            self.fov_status_var.set("视野覆盖已停止")
 
     def on_close(self):
         try:
@@ -2032,7 +2032,7 @@ def acquire_single_instance():
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--runtime", help="PBZTrainer 的 runtime 目录")
+    parser.add_argument("--runtime", help="游戏模组运行目录")
     args = parser.parse_args()
 
     root = tk.Tk()
@@ -2050,8 +2050,8 @@ def main():
         return 0
     runtime = pick_runtime_dir(args.runtime, root)
     if not runtime:
-        messagebox.showwarning("未找到", "未自动找到 PBZTrainer 的 runtime 目录，请手动选择。")
-        runtime = filedialog.askdirectory(parent=root, title="选择 PBZTrainer 的 runtime 文件夹")
+        messagebox.showwarning("未找到", "未自动找到游戏模组运行目录，请手动选择。")
+        runtime = filedialog.askdirectory(parent=root, title="选择游戏模组的运行文件夹")
     if not runtime:
         root.destroy()
         return 1

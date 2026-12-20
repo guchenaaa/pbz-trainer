@@ -71,7 +71,7 @@ class WeaponsMixin:
                   bg="#fff1e6", fg=TEXT, relief="flat", padx=12, pady=4).pack(side="left", padx=6)
         tk.Label(right, textvariable=self.weapon_status_var, bg=CARD, fg=MUTED, font=(FONT, 8),
                  wraplength=290, justify="left").pack(anchor="w", padx=12)
-        tk.Label(right, text="武器走 UpgradeWeapon / IsWeaponSnapSouled / SnapSoulWeapon；饰品走 UpgradeAccessory。\n"
+        tk.Label(right, text="武器通过强化、铸魂与铸魂状态接口处理；饰品通过饰品强化接口处理。\n"
                              "武器按主武器/杀气武器分开；饰品按精炼等级处理。",
                  bg=CARD, fg=MUTED, font=(FONT, 8), wraplength=290, justify="left").pack(anchor="w", padx=12, pady=(8, 0))
         return f
@@ -209,10 +209,10 @@ return out
                 "是" if it.get("snapped") else "否",
                 "是" if it.get("snap_progress") else "否")
         if name == str(it.get("id")):
-            self.weapon_detail_var.set("%s\nID：%s\n当前等级：%s / %s%s" % (
+            self.weapon_detail_var.set('%s\n编号：%s\n当前等级：%s / %s%s' % (
                 kind, it.get("id"), it.get("level", 0), it.get("max", 0), extra))
         else:
-            self.weapon_detail_var.set("%s\n名称：%s\nID：%s\n当前等级：%s / %s%s" % (
+            self.weapon_detail_var.set('%s\n名称：%s\n编号：%s\n当前等级：%s / %s%s' % (
                 kind, name, it.get("id"), it.get("level", 0), it.get("max", 0), extra))
         self.weapon_level_entry.delete(0, tk.END)
         self.weapon_level_entry.insert(0, str(it.get("max", 1)))
@@ -236,9 +236,9 @@ return out
         current_level = int(it.get("level") or 0)
         delta = target - current_level
         if delta <= 0:
-            self.weapon_status_var.set("%s 当前 Lv.%s，目标 Lv.%s；只做升级，未降低等级" % (it.get("id"), current_level, target))
+            self.weapon_status_var.set("%s 当前等级 %s，目标等级 %s；只做升级，未降低等级" % (it.get("id"), current_level, target))
             return
-        self.weapon_status_var.set("正在强化 %s：Lv.%s -> Lv.%s ..." % (
+        self.weapon_status_var.set("正在强化 %s：等级 %s → 等级 %s ..." % (
             self._weapon_display_name(it), current_level, target))
         if it.get("kind") == "accessory":
             self._enqueue_accessory_upgrade(it, delta)

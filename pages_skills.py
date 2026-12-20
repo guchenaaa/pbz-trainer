@@ -190,7 +190,7 @@ class SkillsMixin:
         if not sel or sel[0] >= len(self.skills_filtered):
             return
         nd = self.skills_filtered[sel[0]]
-        self.skills_detail_var.set("名称：%s\nID：%s\n分类：%s\n状态：%s\n最高等级：%s" % (
+        self.skills_detail_var.set('名称：%s\n编号：%s\n分类：%s\n状态：%s\n最高等级：%s' % (
             nd.get("name") or nd.get("id"), nd.get("id"), nd.get("group"),
             "已激活" if nd.get("active") else "未激活", nd.get("max_level")))
         self.skills_desc_var.set(self._clean_skill_desc(nd.get("desc") or ""))
@@ -221,7 +221,7 @@ class SkillsMixin:
         prefix = r'''
 local UEHelpers = require("UEHelpers")
 local pc = UEHelpers.GetPlayerController()
-local pawn = pc and PBZ.safe(function() return pc.Pawn end) or nil
+local pawn = pc and PBZ.safe(function() return pc.角色实体 end) or nil
 if not pawn then return { ok = false, error = "未进入存档" } end
 local asc = nil
 for _, c in ipairs(FindAllOf("PBZAbilitySystemComponent") or {}) do
