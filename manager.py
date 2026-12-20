@@ -1071,8 +1071,8 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         it = self._selected_item()
         if not it:
             return
-        self.item_detail_var.set('名称：%s\n编号：%s\n当前数量：%s\n类型：%s / %s / 材料类型 %s' % (
-            self._item_display_name(it), it.get("id"), fmt_num(it.get("amount")),
+        self.item_detail_var.set('名称：%s\n当前数量：%s\n类型：%s / %s / 材料类型 %s' % (
+            self._item_display_name(it), fmt_num(it.get("amount")),
             fmt_num(it.get("type")), fmt_num(it.get("detail")), fmt_num(it.get("material"))))
         self.item_amount_var.set(fmt_num(it.get("amount", 0)))
 
@@ -1123,7 +1123,34 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
             return self._inv_iid_names[iid]
         if isinstance(raw, str) and raw in self._inv_iid_names:
             return self._inv_iid_names[raw]
-        return raw or iid or "-"
+        if isinstance(raw, str) and raw and re.search(r"[\u4e00-\u9fff]", raw):
+            return raw
+        for key in (iid, raw):
+            if isinstance(key, str) and key:
+                zh = self._catalog_name_by_key(key)
+                if zh:
+                    return zh
+        return "未命名物品"
+
+    def _catalog_name_by_key(self, key):
+        if not hasattr(self, "_catalog_name_cache"):
+            names = {}
+            try:
+                rows = self._load_catalog()
+                for rec in rows:
+                    name = str(rec.get("name") or "")
+                    if not name:
+                        continue
+                    item_id = str(rec.get("id") or "")
+                    name_key = str(rec.get("name_key") or "")
+                    if item_id:
+                        names.setdefault(item_id, name)
+                    if name_key:
+                        names.setdefault(name_key, name)
+            except Exception:
+                pass
+            self._catalog_name_cache = names
+        return self._catalog_name_cache.get(str(key))
 
     def match_item(self, it, flt):
         name = self._item_display_name(it)
@@ -1457,6 +1484,38 @@ return { ok = true }
             except Exception:
                 pass
 
+    def _actor_name_data(self):
+        if not hasattr(self, "_actor_name_data_cache"):
+            data = read_json(os.path.join(self.data_dir, "actor_names_zh.json"))
+            self._actor_name_data_cache = data if isinstance(data, dict) else {}
+        return self._actor_name_data_cache
+
+    def _world_display(self, world):
+        text = str(world or "").strip()
+        if not text:
+            return "未知世界"
+        worlds = self._actor_name_data().get("worlds") or {}
+        if text in worlds:
+            return str(worlds[text])
+        if not re.search(r"[A-Za-z]", text):
+            return text
+        return "游戏世界"
+
+    def _actor_display_name(self, actor):
+        desc = actor.get("desc")
+        if isinstance(desc, str) and desc.strip():
+            text = desc.strip().replace("TestDescd", "测试交互对象").replace("seq", "序列").replace("Test", "测试")
+            if re.search(r"[\u4e00-\u9fff]", text) and not re.search(r"[A-Za-z]", text):
+                return text
+        cls = str(actor.get("class") or "")
+        mapping = self._actor_name_data().get("classes") or {}
+        cn = mapping.get(cls)
+        if cn:
+            return str(cn)
+        if re.search(r"[\u4e00-\u9fff]", cls) and not re.search(r"[A-Za-z]", cls):
+            return cls
+        return "场景对象"
+
     def refresh_actor_list(self):
         if not hasattr(self, "actor_listbox"):
             return
@@ -1465,16 +1524,16 @@ return { ok = true }
         q = self.actor_search_var.get().strip().lower()
         out = []
         for a in actors:
-            name = str(a.get("desc") or a.get("class") or "")
-            if q and q not in name.lower() and q not in str(a.get("class") or "").lower():
+            name = self._actor_display_name(a)
+            if q and q not in name.lower() and q not in str(a.get("class") or "").lower() and q not in str(a.get("desc") or "").lower():
                 continue
             out.append(a)
         self.actor_current = out
         self.actor_listbox.delete(0, tk.END)
         for a in out[:1500]:
-            name = a.get("desc") or a.get("class") or "?"
-            self.actor_listbox.insert(tk.END, "%s  [%s]  %s米" % (name, a.get("class") or "?", fmt_num(a.get("distance"))))
-        self.teleport_info_var.set("%d 个对象 / 世界 %s" % (len(out), data.get("world") or "?"))
+            name = self._actor_display_name(a)
+            self.actor_listbox.insert(tk.END, "%s  %s米" % (name, fmt_num(a.get("distance"))))
+        self.teleport_info_var.set("%d 个对象 · %s" % (len(out), self._world_display(data.get("world"))))
 
     # ---------- 探测 ----------
     def _scan_discover(self):
@@ -1812,7 +1871,8 @@ return out
         if not t:
             self.status_var.set("未连接游戏（等待游戏模组写入状态数据）")
         elif lifecycle == "playing":
-            self.status_var.set("游戏已连接 · 世界 %s · 模块版本 %s" % (t.get("player", {}).get("world") or "?", suite or "?"))
+            self.status_var.set("游戏已连接 · 世界 %s · 模块版本 %s" % (
+                self._world_display(t.get("player", {}).get("world")), suite or "?"))
         elif lifecycle == "noPlayer":
             self.status_var.set("已连接 · 主菜单或加载中 · 模块版本 %s" % (suite or "?"))
         else:
