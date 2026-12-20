@@ -82,6 +82,67 @@ NAME_MAP = {
     "GE_DodgeInvulnerable_C": "闪避无敌",
     "GE_PerfectDash_C": "完美闪避",
 }
+NAME_MAP.update({
+    "GE_Accessory_BreakDrink_MaxShachi_C": "饰品·饮酒破招·杀气上限",
+    "GE_Accessory_BreakDrink_MaxShachi_Lv2_C": "饰品·饮酒破招·杀气上限 等级2",
+    "GE_Accessory_Drink_EndureTagForBuff_C": "饰品·饮酒获得霸体标记",
+    "GE_Accessory_MartialWeapon_FreeShachiReady_C": "饰品·近战武器·免费杀气就绪",
+    "GE_Accessory_RandomDrink_MaxShachi_Lv1_C": "饰品·随机饮酒·杀气上限 等级1",
+    "GE_Accessory_RandomDrink_MaxShachi_Lv2_C": "饰品·随机饮酒·杀气上限 等级2",
+    "GE_Accessory_RangedWeapon_FreeShachiReady_C": "饰品·远程武器·免费杀气就绪",
+    "GE_Accessory_SwitchEndure_Endure_Lv1_C": "饰品·切换武器霸体 等级1",
+    "GE_Accessory_SwitchEndure_Endure_Lv2_C": "饰品·切换武器霸体 等级2",
+    "GE_Accessory_TimerEndure_Cooldown_Lv1_C": "饰品·限时霸体冷却 等级1",
+    "GE_Accessory_TimerEndure_Cooldown_Lv2_C": "饰品·限时霸体冷却 等级2",
+    "GE_BaiShanFengLeiJian_Thunder_C": "白山风雷剑·雷",
+    "GE_BaiShanFengLeiJian_Unleashed_C": "白山风雷剑·解放",
+    "GE_BaiShanFengLeiJian_Wind_C": "白山风雷剑·风",
+    "GE_Chaos_DamageIncrease_C": "混沌·伤害提升",
+    "GE_Chaos_FireBuff_C": "混沌·火增益",
+    "GE_Chaos_FrostBuff_C": "混沌·冰增益",
+    "GE_Chaos_PhysicsBuff_C": "混沌·物理增益",
+    "GE_ChiRen_FireState_C": "赤刃·火焰状态",
+    "GE_ChiZheCanJian_Prezui_3_C": "赤者残剑·醉意3",
+    "GE_ChiZheCanJian_Zui_C": "赤者残剑·醉意",
+    "GE_DualHook_EnhanceBuff_C": "双钩·强化增益",
+    "GE_Horizontal_Charging": "横斩·蓄力",
+    "GE_Horizontal_Overcharge": "横斩·过载",
+    "GE_Hun_PoJun_Evolution_Active_C": "魂·破军进化激活",
+    "GE_Hun_YuuBlade_Buff_C": "魂·幽刃增益",
+    "GE_JigSaw_BloodSaw_C": "锯刃·血锯",
+    "GE_LuanYing_Buff_C": "乱影增益",
+    "GE_LuanYing_Buff_P2_C": "乱影增益 二阶段",
+    "GE_Medicine_Ghost_Ghost_C": "药品·鬼影",
+    "GE_Medicine_Medicine_02_C": "药品·药剂 02",
+    "GE_Medicine_Medicine_04_C": "药品·药剂 04",
+    "GE_Monster_HuoLiuXing_GreenFire_C": "怪物·火流星·绿火",
+    "GE_ShuangYue_Reinforcement_Phase1_C": "双月·强化一阶段",
+    "GE_ShuangYue_Reinforcement_Phase2_C": "双月·强化二阶段",
+    "GE_TieKuangQuanTao_ChargeMax_C": "铁狂拳套·满蓄力",
+    "GE_TieKuangQuanTao_Charge_C": "铁狂拳套·蓄力",
+    "GE_Water": "水",
+    "GE_Weapon_Iron_BleedBuff_C": "铁兵·流血增益",
+    "GE_Weapon_Iron_ChargeBuff_Lv1_C": "铁兵·蓄力增益 等级1",
+    "GE_Weapon_Iron_ChargeBuff_Lv2_C": "铁兵·蓄力增益 等级2",
+    "GE_Weapon_Iron_ChargeBuff_Lv3_C": "铁兵·蓄力增益 等级3",
+    "GE_Weapon_JueYing_Clone_Cooldown_C": "绝影·分身冷却",
+    "GE_Weapon_SnakeDual_ComboMultiplier_C": "蛇形双刃·连招倍率",
+    "GE_XieShan_Fire": "邪山·火",
+    "GE_XieShan_FireIce_DamageBoost_60s_C": "邪山·冰火伤害提升（60秒）",
+    "GE_XieShan_FireIce_DamageBoost_60s_FullCharge_C": "邪山·冰火伤害提升（60秒·满蓄力）",
+    "GE_XieShan_FireIce_DamageBoost_C": "邪山·冰火伤害提升",
+    "GE_XieShan_FireIce_DamageBoost_FullCharge_C": "邪山·冰火伤害提升（满蓄力）",
+    "GE_XieShan_Ice": "邪山·冰",
+    "GE_XieShan_LightningIce_PerfectDeflect_20s_C": "邪山·雷冰完美格挡（20秒）",
+    "GE_XieShan_LightningIce_PerfectDeflect_20s_FullCharge_C": "邪山·雷冰完美格挡（20秒·满蓄力）",
+    "GE_XieShan_LightningIce_PerfectDeflect_C": "邪山·雷冰完美格挡",
+    "GE_XieShan_LightningIce_PerfectDeflect_FullCharge_C": "邪山·雷冰完美格挡（满蓄力）",
+    "GE_XieShan_Thunder": "邪山·雷",
+    "GE_YanYueDao_SpeicalSkill_CanReinforced_C": "偃月刀·特殊技可强化",
+    "GE_ZhanMa_BloodShield_C": "战马·血盾",
+    "GE_ZhanMa_SustainedBloodMax_C": "战马·持续流血上限",
+    "GE_ZiMingJian_BuJuEnhanced_C": "紫冥剑·强化增益",
+})
 
 
 class BuffMixin:
@@ -90,12 +151,7 @@ class BuffMixin:
 
     @staticmethod
     def _buff_fallback_name(class_name):
-        name = class_name
-        if name.endswith("_C"):
-            name = name[:-2]
-        if name.startswith("GE_"):
-            name = name[3:]
-        return name.replace("_", " ")
+        return "未命名状态效果"
 
     def _load_buff_catalog(self):
         raw = []
@@ -216,8 +272,8 @@ class BuffMixin:
         for rec in out:
             tag = "减益" if rec.get("debuff") else "增益"
             loaded = "已加载" if rec.get("available_initial") else "未加载"
-            self.buff_listbox.insert(tk.END, "%s  [%s·%s]  (%s)" % (
-                rec.get("name"), tag, loaded, rec.get("class_name")))
+            self.buff_listbox.insert(tk.END, "%s  [%s·%s]" % (
+                rec.get("name"), tag, loaded))
         self.buff_count_var.set("状态 %d 条 · 显示 %d 条" % (len(self.buff_catalog_data), len(out)))
 
     def _buff_selected(self, _event=None):
@@ -225,9 +281,9 @@ class BuffMixin:
         if not sel or sel[0] >= len(self.buff_filtered):
             return
         rec = self.buff_filtered[sel[0]]
-        self.buff_detail_var.set("名称：%s\n类型：%s\n效果类：%s\n行：%s\n充能编号：%s\n路径：%s" % (
-            rec.get("name"), "减益" if rec.get("debuff") else "增益", rec.get("class_name"),
-            rec.get("row"), rec.get("charge") or "-", rec.get("path")))
+        loaded = "已加载" if rec.get("available_initial") else "未加载"
+        self.buff_detail_var.set("名称：%s\n类型：%s\n状态：%s" % (
+            rec.get("name"), "减益" if rec.get("debuff") else "增益", loaded))
 
     def _buff_apply_selected(self):
         sel = self.buff_listbox.curselection()
@@ -576,8 +632,8 @@ return { count = n, effects = out }
             else:
                 dur_text = "?"
             inh = "  [已抑制]" if eff.get("inhibited") else ""
-            self.buff_active_listbox.insert(tk.END, "%s  ×%s  持续:%s%s  (%s)" % (
-                name, stack if stack is not None else "?", dur_text, inh, cname))
+            self.buff_active_listbox.insert(tk.END, "%s  ×%s  持续:%s%s" % (
+                name, stack if stack is not None else "?", dur_text, inh))
             self.buff_active_items.append({"class_name": cname, "name": name})
         self.buff_active_status_var.set("共 %s 个激活效果 · 显示 %d 个（含基础 / 装备 / 天赋 / 记忆之花效果）" % (
             getattr(self, "buff_active_total", len(effects)), len(self.buff_active_items)))
