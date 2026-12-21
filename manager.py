@@ -813,7 +813,13 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
                 local = str(json.load(f).get("commit") or "")
         except Exception:
             pass
-        self.root.after(0, lambda: self._check_update_done(latest, error, local))
+        self._update_result = (latest, error, local)
+
+    def _poll_update_result(self):
+        result = getattr(self, "_update_result", None)
+        if result is not None:
+            self._update_result = None
+            self._check_update_done(*result)
 
     def _check_update_done(self, latest, error, local):
         self._update_checking = False
@@ -1841,6 +1847,7 @@ return { ok = true }
     # ---------- 数据轮询 ----------
     def refresh(self):
         self._rpc_process()
+        self._poll_update_result()
         self._refresh_telemetry()
         self._refresh_status()
         self._fov_write_control()
