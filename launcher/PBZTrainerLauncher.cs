@@ -1,7 +1,14 @@
 using System;
 using System.Diagnostics;
 using System.IO;
+using System.Reflection;
 using System.Windows.Forms;
+
+[assembly: AssemblyTitle("影之刃零修改器")]
+[assembly: AssemblyDescription("影之刃零修改器")]
+[assembly: AssemblyCompany("信仰小猪")]
+[assembly: AssemblyProduct("影之刃零修改器")]
+[assembly: AssemblyCopyright("作者：信仰小猪　未经许可禁止私自售卖")]
 
 class PBZTrainerLauncher
 {

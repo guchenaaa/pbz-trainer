@@ -1,5 +1,7 @@
 # 影之刃零 修改器 v2.4
 
+> 作者：信仰小猪　未经许可禁止私自售卖
+
 适配《影之刃零》（Phantom Blade Zero，单机）的 UE4SS Lua 模块 + Python 外部管理器。
 进程：`PBZ.exe`，Windows x64。字段路径来自公开实测（Steam build 26266538 / 26367565，本机为 `CL-302256_JKS-17280`）。
 

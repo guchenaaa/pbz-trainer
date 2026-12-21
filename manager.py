@@ -643,6 +643,8 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         status.pack_propagate(False)
         tk.Label(status, textvariable=self.status_var, bg=SIDEBAR, fg=MUTED,
                  font=(FONT, 9)).pack(side="left", padx=16)
+        tk.Label(status, text="作者：信仰小猪 · 未经许可禁止私自售卖", bg=SIDEBAR,
+                 fg="#b33a2b", font=(FONT, 8)).pack(side="right", padx=16)
 
     def _build_sidebar(self):
         side = tk.Frame(self.root, bg=SIDEBAR, highlightbackground=BORDER, highlightthickness=1)
@@ -673,6 +675,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         brand_text.pack(side="left", padx=10)
         tk.Label(brand_text, text="影之刃零", bg=SIDEBAR, fg=TEXT, font=(FONT, 11, "bold")).pack(anchor="w")
         tk.Label(brand_text, text="修改器 · 版本 2.4", bg=SIDEBAR, fg=ACCENT, font=(FONT, 8)).pack(anchor="w", pady=(2, 0))
+        tk.Label(brand_text, text="作者：信仰小猪", bg=SIDEBAR, fg="#b33a2b", font=(FONT, 8)).pack(anchor="w", pady=(2, 0))
         tk.Frame(inner, bg=BORDER, height=1).pack(fill="x", padx=12, pady=(4, 2))
 
         for item in NAV_ITEMS:
