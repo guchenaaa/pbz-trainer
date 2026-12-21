@@ -157,6 +157,10 @@ python tools\rpc.py eval --code 'return 1 + 1'
 - 重新构建：运行 `build_exe.ps1`（需要 .NET Framework 编译器和本机 Python，用于打包运行环境和启动器）；GitHub Actions 也会在每次推送后自动构建并更新 `latest` Release 的 `PBZTrainer-win64.zip`。
 - `loader/` 下的第三方 UE4SS 文件不纳入 GitHub 仓库。
 
+## 检测更新
+
+- 顶部“检测更新”按钮会查询 GitHub 主分支最新提交，与当前构建信息比较；发现更新后提示并打开 Release 下载页。
+
 ## 自动同步到 GitHub
 
 - 配置 `tools/github_sync.json`（可复制 `tools/github_sync.example.json`），填写 `owner`、`repo`、`branch`、`token_file`；token 也可以来自环境变量 `GITHUB_TOKEN` 或 `GH_TOKEN`。

@@ -63,14 +63,15 @@ Get-ChildItem -LiteralPath $out -Filter "*.py" -File | ForEach-Object {
     if ($LASTEXITCODE -ne 0) { throw "预编译 Python 源文件失败：$($_.Name)" }
 }
 
-$commit = $env:GITHUB_SHA
-if (-not $commit) {
-    try { $commit = (& git -C $root rev-parse HEAD 2>$null).Trim() } catch { $commit = "" }
-}
+$commit = ""
+if ($env:GITHUB_ACTIONS -eq "true" -and $env:GITHUB_SHA) { $commit = $env:GITHUB_SHA }
 if (-not $commit) {
     try {
         $commit = (Invoke-RestMethod -Uri "https://api.github.com/repos/guchenaaa/pbz-trainer/commits/main" -Headers @{"User-Agent"="PBZTrainer-Build"} -TimeoutSec 10).sha
     } catch { $commit = "" }
+}
+if (-not $commit) {
+    try { $commit = (& git -C $root rev-parse HEAD 2>$null).Trim() } catch { $commit = "" }
 }
 if (-not $commit) { $commit = "unknown" }
 $buildInfo = [ordered]@{
