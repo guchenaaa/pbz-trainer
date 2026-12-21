@@ -809,7 +809,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
             error = str(e)
         local = ""
         try:
-            with open(os.path.join(APP_DIR, "build_info.json"), encoding="utf-8") as f:
+            with open(os.path.join(APP_DIR, "build_info.json"), encoding="utf-8-sig") as f:
                 local = str(json.load(f).get("commit") or "")
         except Exception:
             pass

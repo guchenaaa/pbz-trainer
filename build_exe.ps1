@@ -79,6 +79,6 @@ $buildInfo = [ordered]@{
     commit = $commit
     built_at = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")
 } | ConvertTo-Json
-Set-Content -LiteralPath (Join-Path $out "build_info.json") -Value $buildInfo -Encoding UTF8
+[System.IO.File]::WriteAllText((Join-Path $out "build_info.json"), $buildInfo, [System.Text.UTF8Encoding]::new($false))
 
 Write-Host "Built: $launcherOut (commit $commit)"
