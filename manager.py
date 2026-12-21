@@ -798,9 +798,11 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         latest = ""
         error = ""
         try:
+            cache_bust = int(time.time() * 1000)
             req = urllib.request.Request(
-                "https://api.github.com/repos/guchenaaa/pbz-trainer/commits/main",
-                headers={"User-Agent": "PBZTrainer-UpdateCheck", "Accept": "application/vnd.github+json"},
+                "https://api.github.com/repos/guchenaaa/pbz-trainer/commits/main?t=%d" % cache_bust,
+                headers={"User-Agent": "PBZTrainer-UpdateCheck", "Accept": "application/vnd.github+json",
+                         "Cache-Control": "no-cache", "Pragma": "no-cache"},
             )
             with urllib.request.urlopen(req, timeout=10) as r:
                 data = json.loads(r.read().decode("utf-8"))
