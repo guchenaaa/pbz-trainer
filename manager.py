@@ -12,6 +12,7 @@ import json
 import os
 import re
 import sys
+import threading
 import time
 import tkinter as tk
 from tkinter import filedialog, messagebox, ttk
@@ -631,6 +632,11 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         self.page_title.pack(side="left", padx=20)
         tk.Label(header, text="版本 2.4", bg="#e8f1ff", fg=ACCENT,
                  font=(FONT, 9, "bold"), padx=10, pady=3).pack(side="right", padx=20)
+        self.update_btn = tk.Button(header, text="检测更新", command=self.check_update,
+                                    bg="#e8f1ff", fg=ACCENT, activebackground="#dbe9ff",
+                                    activeforeground=ACCENT, relief="flat", bd=0,
+                                    font=(FONT, 9, "bold"), padx=10, pady=3, cursor="hand2")
+        self.update_btn.pack(side="right", padx=(0, 8))
         tk.Label(header, textvariable=self.version_warn, bg=BG, fg="#c0392b",
                  font=(FONT, 9)).pack(side="right", padx=4)
         self.content = tk.Frame(main, bg=BG)
@@ -777,6 +783,65 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
             self.page_title.config(text=titles.get(name, ""))
 
     # ---------- 页面 ----------
+    def check_update(self):
+        if getattr(self, "_update_checking", False):
+            return
+        self._update_checking = True
+        try:
+            self.update_btn.config(state="disabled", text="检测中...")
+        except Exception:
+            pass
+        threading.Thread(target=self._check_update_thread, daemon=True).start()
+
+    def _check_update_thread(self):
+        import urllib.request
+        latest = ""
+        error = ""
+        try:
+            req = urllib.request.Request(
+                "https://api.github.com/repos/guchenaaa/pbz-trainer/commits/main",
+                headers={"User-Agent": "PBZTrainer-UpdateCheck", "Accept": "application/vnd.github+json"},
+            )
+            with urllib.request.urlopen(req, timeout=10) as r:
+                data = json.loads(r.read().decode("utf-8"))
+                latest = str(data.get("sha") or "")
+        except Exception as e:
+            error = str(e)
+        local = ""
+        try:
+            with open(os.path.join(APP_DIR, "build_info.json"), encoding="utf-8") as f:
+                local = str(json.load(f).get("commit") or "")
+        except Exception:
+            pass
+        self.root.after(0, lambda: self._check_update_done(latest, error, local))
+
+    def _check_update_done(self, latest, error, local):
+        self._update_checking = False
+        try:
+            self.update_btn.config(state="normal", text="检测更新")
+        except Exception:
+            pass
+        if error or not latest:
+            messagebox.showwarning("检测更新", "检测失败：无法连接 GitHub 或接口异常。\n" + (error or "未获取到版本信息")[:200])
+            return
+        current = str(local or "").strip().lower()
+        latest_s = str(latest).strip().lower()
+        same = bool(current) and current != "unknown" and (
+            latest_s == current or latest_s.startswith(current) or current.startswith(latest_s))
+        short = lambda x: x[:10] if x else "未知"
+        if same:
+            messagebox.showinfo("检测更新", "当前已是最新版本。\n当前提交：%s\n最新提交：%s" % (short(current), short(latest_s)))
+            return
+        if not current or current == "unknown":
+            messagebox.showinfo("检测更新", "未找到当前版本的构建信息。\n最新提交：%s\n下载页面：https://github.com/guchenaaa/pbz-trainer/releases/tag/latest" % short(latest_s))
+            return
+        if messagebox.askyesno("发现更新", "发现新版本！\n当前提交：%s\n最新提交：%s\n\n是否打开下载页面？" % (short(current), short(latest_s))):
+            try:
+                import webbrowser
+                webbrowser.open("https://github.com/guchenaaa/pbz-trainer/releases/tag/latest")
+            except Exception:
+                pass
+
     def _deferred_startup_backup(self):
         try:
             self._ensure_page("saves")

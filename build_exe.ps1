@@ -63,4 +63,21 @@ Get-ChildItem -LiteralPath $out -Filter "*.py" -File | ForEach-Object {
     if ($LASTEXITCODE -ne 0) { throw "预编译 Python 源文件失败：$($_.Name)" }
 }
 
-Write-Host "Built: $launcherOut"
+$commit = $env:GITHUB_SHA
+if (-not $commit) {
+    try { $commit = (& git -C $root rev-parse HEAD 2>$null).Trim() } catch { $commit = "" }
+}
+if (-not $commit) {
+    try {
+        $commit = (Invoke-RestMethod -Uri "https://api.github.com/repos/guchenaaa/pbz-trainer/commits/main" -Headers @{"User-Agent"="PBZTrainer-Build"} -TimeoutSec 10).sha
+    } catch { $commit = "" }
+}
+if (-not $commit) { $commit = "unknown" }
+$buildInfo = [ordered]@{
+    version = "2.4"
+    commit = $commit
+    built_at = (Get-Date).ToUniversalTime().ToString("yyyy-MM-ddTHH:mm:ssZ")
+} | ConvertTo-Json
+Set-Content -LiteralPath (Join-Path $out "build_info.json") -Value $buildInfo -Encoding UTF8
+
+Write-Host "Built: $launcherOut (commit $commit)"
