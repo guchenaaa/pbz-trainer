@@ -55,7 +55,12 @@ if ($LASTEXITCODE -ge 8) { throw "复制 Python DLLs 失败：$LASTEXITCODE" }
 robocopy (Join-Path $pyHome "tcl") (Join-Path $pyDest "tcl") /E /NFL /NDL /NJH /NJS /NP | Out-Null
 if ($LASTEXITCODE -ge 8) { throw "复制 Tcl/Tk 失败：$LASTEXITCODE" }
 robocopy (Join-Path $pyHome "Lib") (Join-Path $pyDest "Lib") /E /NFL /NDL /NJH /NJS /NP `
-    /XD site-packages test idlelib turtledemo ensurepip venv __pycache__ | Out-Null
+    /XD site-packages test idlelib turtledemo ensurepip venv | Out-Null
 if ($LASTEXITCODE -ge 8) { throw "复制 Python 标准库失败：$LASTEXITCODE" }
+
+Get-ChildItem -LiteralPath $out -Filter "*.py" -File | ForEach-Object {
+    & $Python -m py_compile $_.FullName
+    if ($LASTEXITCODE -ne 0) { throw "预编译 Python 源文件失败：$($_.Name)" }
+}
 
 Write-Host "Built: $launcherOut"

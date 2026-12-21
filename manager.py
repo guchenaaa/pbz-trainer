@@ -514,7 +514,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
         self._make_vars()
         self._build_layout()
         self._build_pages()
-        self._saves_auto_startup()
+        self.root.after(2500, self._deferred_startup_backup)
         self.show_page("attr")
         self.write_config()
         self.root.after(3000, self._auto_probe)
@@ -701,7 +701,7 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
                 btn.config(bg=SIDEBAR, fg=TEXT, font=(FONT, 10))
 
     def show_page(self, name, **kwargs):
-        page = self.pages.get(name)
+        page = self._ensure_page(name)
         if page is None:
             return
         for p in self.pages.values():
@@ -774,28 +774,48 @@ class App(AdvancedPagesMixin, WeaponsMixin, EspMixin, SkillsMixin, CatalogMixin,
             self.page_title.config(text=titles.get(name, ""))
 
     # ---------- 页面 ----------
+    def _deferred_startup_backup(self):
+        try:
+            self._ensure_page("saves")
+            self._saves_auto_startup()
+        except Exception:
+            pass
+
+    def _ensure_page(self, name):
+        page = self.pages.get(name)
+        if page is not None:
+            return page
+        builder = getattr(self, "_page_builders", {}).get(name)
+        if builder is None:
+            return None
+        page = builder()
+        self.pages[name] = page
+        return page
+
     def _build_pages(self):
-        self.pages = {
-            "attr": self._page_attr(),
-            "money": self._page_money(),
-            "item": self._page_item(),
-            "common": self._page_common(),
-            "teleport": self._page_teleport(),
-            "probe": self._page_probe(),
-            "settings": self._page_settings(),
-            "achievements": self._page_achievements(),
-            "quests": self._page_quests(),
-            "cheats": self._page_cheats(),
-            "appearance": self._page_appearance(),
-            "summon": self._page_summon(),
-            "weapons": self._page_weapons(),
-            "esp": self._page_esp(),
-            "character": self._page_character(),
-            "skills": self._page_skills(),
-            "catalog": self._page_catalog(),
-            "buff": self._page_buff(),
-            "saves": self._page_saves(),
+        self.pages = {}
+        self._page_builders = {
+            "attr": self._page_attr,
+            "money": self._page_money,
+            "item": self._page_item,
+            "common": self._page_common,
+            "teleport": self._page_teleport,
+            "probe": self._page_probe,
+            "settings": self._page_settings,
+            "achievements": self._page_achievements,
+            "quests": self._page_quests,
+            "cheats": self._page_cheats,
+            "appearance": self._page_appearance,
+            "summon": self._page_summon,
+            "weapons": self._page_weapons,
+            "esp": self._page_esp,
+            "character": self._page_character,
+            "skills": self._page_skills,
+            "catalog": self._page_catalog,
+            "buff": self._page_buff,
+            "saves": self._page_saves,
         }
+        self._ensure_page("attr")
 
     def _page_attr(self):
         f = tk.Frame(self.content, bg=BG)
