@@ -1564,13 +1564,13 @@ return { ok = true }
         if not slot:
             messagebox.showinfo("提示", "还没有保存位置")
             return
-        self.queue_player("teleport", x=slot["x"], y=slot["y"], z=slot["z"])
+        self._teleport_player(slot["x"], slot["y"], slot["z"])
 
     def _undo_teleport(self):
         pos = self.telemetry.get("player", {}).get("position")
         last = self.positions.get("undo")
         if last:
-            self.queue_player("teleport", x=last["x"], y=last["y"], z=last["z"])
+            self._teleport_player(last["x"], last["y"], last["z"])
             self.positions["undo"] = pos
             self._save_positions()
 
@@ -1588,7 +1588,7 @@ return { ok = true }
         if not p:
             messagebox.showinfo("提示", "这个位置还没保存")
             return
-        self.queue_player("teleport", x=p["x"], y=p["y"], z=p["z"])
+        self._teleport_player(p["x"], p["y"], p["z"])
 
     def _refresh_pos_labels(self):
         for i in range(1, 4):
@@ -1601,8 +1601,17 @@ return { ok = true }
         if not sel:
             return
         it = self.actor_current[sel[0]] if sel[0] < len(self.actor_current) else None
-        if it:
-            self.queue_player("teleport", x=it.get("x"), y=it.get("y"), z=it.get("z"))
+        if not it:
+            return
+        try:
+            x, y, z = float(it["x"]), float(it["y"]), float(it["z"])
+        except (KeyError, TypeError, ValueError):
+            messagebox.showwarning("传送失败", "该对象没有有效坐标")
+            return
+        if not all(math.isfinite(v) for v in (x, y, z)):
+            messagebox.showwarning("传送失败", "该对象没有有效坐标")
+            return
+        self._teleport_player(x, y, z)
 
     def _teleport_coords(self):
         try:
@@ -1610,7 +1619,53 @@ return { ok = true }
         except ValueError:
             messagebox.showinfo("提示", "坐标必须是数字")
             return
-        self.queue_player("teleport", x=x, y=y, z=z)
+        self._teleport_player(x, y, z)
+
+    def _teleport_player(self, x, y, z):
+        try:
+            x, y, z = float(x), float(y), float(z)
+        except (TypeError, ValueError):
+            messagebox.showwarning("传送失败", "目标坐标无效")
+            return
+        if not all(math.isfinite(v) for v in (x, y, z)):
+            messagebox.showwarning("传送失败", "目标坐标无效")
+            return
+        code = (
+            "local UEHelpers = require('UEHelpers')\n"
+            "local pc = UEHelpers.GetPlayerController()\n"
+            "if not pc then return {ok=false, error='未找到玩家控制器'} end\n"
+            "local pawn = pc.Pawn\n"
+            "if not pawn then return {ok=false, error='未找到玩家角色'} end\n"
+            "local before = pawn:K2_GetActorLocation()\n"
+            "local to = {X=%.4f, Y=%.4f, Z=%.4f}\n"
+            "local sweep = {}\n"
+            "local ok, res = pcall(function() return pawn:K2_SetActorLocation(to, false, sweep, true) end)\n"
+            "local after = pawn:K2_GetActorLocation()\n"
+            "if not after then return {ok=false, error='传送后无法读取位置'} end\n"
+            "local close = math.abs(after.X - to.X) + math.abs(after.Y - to.Y) + math.abs(after.Z - to.Z) < 200\n"
+            "return {ok = ok and res == true and close, result = tostring(res), moved = close, before = {x = before.X, y = before.Y, z = before.Z}, after = {x = after.X, y = after.Y, z = after.Z}}\n"
+        ) % (x, y, z)
+        self.teleport_info_var.set("正在传送到目标位置...")
+        self._rpc_enqueue_eval(code, self._teleport_player_done, 8.0)
+
+    def _teleport_player_done(self, res):
+        if not res.get("ok"):
+            msg = res.get("error") or "传送通信失败"
+            self.teleport_info_var.set("传送失败：%s" % msg)
+            messagebox.showwarning("传送失败", msg)
+            return
+        val = res.get("value")
+        if isinstance(val, dict) and val.get("ok"):
+            after = val.get("after") or {}
+            try:
+                x, y, z = float(after.get("x", 0)), float(after.get("y", 0)), float(after.get("z", 0))
+                self.teleport_info_var.set("传送成功 · %.0f / %.0f / %.0f" % (x, y, z))
+            except (TypeError, ValueError):
+                self.teleport_info_var.set("传送成功")
+            return
+        err = (val.get("error") if isinstance(val, dict) else None) or "目标位置无法到达"
+        self.teleport_info_var.set("传送失败：%s" % err)
+        messagebox.showwarning("传送失败", err)
 
     def _scan_actors(self):
         self.actor_request += 1

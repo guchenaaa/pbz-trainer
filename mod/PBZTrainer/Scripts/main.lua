@@ -1296,9 +1296,23 @@ local function applyPlayerOp(pawn, op)
         end
         result.from = { x = l.X, y = l.Y, z = l.Z }
         local rot = safe(function() return pawn:K2_GetActorRotation() end) or { Pitch = 0, Yaw = 0, Roll = 0 }
-        local ok, err = pcall(function() return pawn:K2_TeleportTo(to, rot) end)
+        local ok, err = pcall(function()
+            local sweep = {}
+            return pawn:K2_SetActorLocation(to, false, sweep, true)
+        end)
         local after = safe(function() return pawn:K2_GetActorLocation() end)
-        result.ok = ok and after ~= nil and math.abs(after.X - to.X) + math.abs(after.Y - to.Y) + math.abs(after.Z - to.Z) < 200
+        local close = after ~= nil and math.abs(after.X - to.X) + math.abs(after.Y - to.Y) + math.abs(after.Z - to.Z) < 200
+        if not ok or not close then
+            local ok2, err2 = pcall(function() return pawn:K2_TeleportTo(to, rot) end)
+            local after2 = safe(function() return pawn:K2_GetActorLocation() end)
+            local close2 = after2 ~= nil and math.abs(after2.X - to.X) + math.abs(after2.Y - to.Y) + math.abs(after2.Z - to.Z) < 200
+            if ok2 and close2 then
+                ok, err, after, close = ok2, err2, after2, close2
+            elseif not ok then
+                err = err or err2
+            end
+        end
+        result.ok = ok and close
         if not ok then result.error = tostring(err) elseif not result.ok then result.error = "blocked" end
         return result
     elseif op.kind == "medicineExtra" then
